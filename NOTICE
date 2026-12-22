@@ -1,0 +1,20 @@
+NOTICE
+
+Texts
+The texts in the library archives come from Sefaria's public export (gs://sefaria-export). Every text version keeps
+its own licence, set by its publisher or translator; some are non-commercial, and some carry other conditions.
+Nothing in this repository changes those licences. Before reusing a text, check the licence of that version on
+sefaria.org or in the export. The sidecar files name the version each passage came from (he_version, en_version).
+
+The links and schema files in the archives come from the same export.
+
+Summaries and notes
+"summary" fields are written by language models. "note" fields are catalogue notes about passages. Neither is
+reviewed text and neither is a source.
+
+Third-party code
+vendor/pageindex/ is a cut-down copy of PageIndex by VectifyAI (https://github.com/VectifyAI/PageIndex), MIT
+licence, see vendor/pageindex/LICENSE; the pinned version and commit are in vendor/pageindex/PIN.
+
+Licence of this code
+No licence has been chosen yet.

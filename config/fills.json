@@ -1,0 +1,1022 @@
+{
+"export": "2026-11-30T23:37:23.065078",
+"files": {
+"json/Halakhah/Commentary/Binat Adam/Hebrew/merged.json": "396aec369126c9cef9985c3a19fcb850bc49547ec8a53ae15a2f42f2c7369a3b",
+"json/Halakhah/Commentary/Chayei Adam/Nishmat Adam/Hebrew/merged.json": "d5bd5ffd7c74dbf95109ba3190695ffa31e28d3ab1990114bcfd064dad4f89bc",
+"json/Halakhah/Commentary/Publisher's Haggahot on Sefer HaParnas/Hebrew/merged.json": "7b0bcc1c436110ae510487031f373238e63b98f2f5f496244d77d93057920890",
+"json/Halakhah/Modern/Peninei Halakhah/Peninei Halakhah, Emunah Umitzvoteha/Hebrew/merged.json": "cb384e64dbecd8c885f404dcf6b9f2586f1a80d9212314ca719256c2b879685b",
+"json/Halakhah/Modern/Peninei Halakhah/Peninei Halakhah, Giyur/Hebrew/merged.json": "45c7ea5285dc745886029722e75b6c3e6aeca2d3a493827a752fce9bf5d204d1",
+"json/Halakhah/Modern/She Is Life; Halakha and Women at Life's Crossroads/Hebrew/merged.json": "eec74eb8c1cb333cf547924bd8aab492fca12f0c338504e3c6009ba64b5c32f4",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Be'er HaGolah/Hebrew/merged.json": "bcbbd1e46d1fca1d0985285968d37d890a222d755d76ae0f5db1b596435d0e71",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Derashat Shabbat HaGadol/Hebrew/merged.json": "cdc60e792ca8372cee8218d587a685f1d65a8d64f4cd4859182e6f889728f372",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Derush al HaTorah/Hebrew/merged.json": "b3d6f1c32ee2f5588beb5aacf8620e76ab4db9179ea75b60841da88867f64502",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Gevurot Hashem/Hebrew/merged.json": "e90500abd420f4fb987784015aa92ef21ca51d554b6dce8b1d5ada807d52deba",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Ner Mitzvah/Hebrew/merged.json": "5f346fc49de30ef1f1ef31b44353054de3f94efd570ee12ef22b310dadb82abf",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Netivot Olam/Hebrew/merged.json": "6678d650c435cff9dac9713e0632a5db47a1be7d47c90c277a2f4b920dfd69f9",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Netzach Yisrael/English/merged.json": "d365f731d59bb300de352542ec01372ad239b7a761cb7c65e7498bfdc7393c04",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Netzach Yisrael/Hebrew/merged.json": "ae3033781d759f1f34d084507a2ba1c5dfde59fac7b67ff18492623db7142491",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Ohr Chadash/English/merged.json": "ba0deee67a010144317116ced94b4347c885da035daedcfb297a8c948d53dbd3",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Ohr Chadash/Hebrew/merged.json": "c726f37a0434c5752d04a9b0b611fa82a431d2289c8994c9824296c782425ace",
+"json/Jewish Thought/Acharonim/Maharal/Notes by Rabbi Yehoshua Hartman on Tiferet Yisrael/Hebrew/merged.json": "97a7add1a85b529b3d651eacd185f610235f2c5964d20d84a3ae098fc32ae96b",
+"json/Jewish Thought/Modern/Ali Be'er on Revealment and Concealment in Language/Hebrew/merged.json": "8c3c18f9b8f0e418c9bc7fc67a6a77681272e21e6f9f80d611d6e5a860c22461",
+"json/Jewish Thought/Modern/Bein HaShitin on Halakhah and Aggadah/Hebrew/merged.json": "9033388874cfcf7111da23f2f7b4d949313148d5f398e973e4f17d4393fd6496",
+"json/Jewish Thought/Modern/Commentaries on Revealment and Concealment in Language/Hebrew/merged.json": "987862ed24a84611546e14a92f57a778fc846882c887a1011643b71d7d32db7a",
+"json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Celebrating Life; Finding Happiness in Unexpected Places/Hebrew/merged.json": "5a16de89d6748c2fa94e676bae9b9cf24ec1f8f65d0ab4f22941257177ddc1a8",
+"json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ten Paths to God/Hebrew/merged.json": "763d6bf12f2ff51e341a8a95d8b9845c7d63e8031eadfdaa8aba7ca1ee68f2dd",
+"json/Jewish Thought/Modern/Rav Kook/Commentary on Selected Paragraphs of Arpilei Tohar/English/merged.json": "5981b2a84c9b6b3998503f0876fcaa0192e07cc10be2897f636577f9cdf91cc8",
+"json/Jewish Thought/Modern/Rav Kook/Footnotes on Orot/Hebrew/merged.json": "9cffe08360cd3ae95c115541aeade3ad693c49347a3eb1a7c19c698c9cb6e9a6",
+"json/Midrash/Aggadah/Buber footnotes on Midrash Mishlei/Hebrew/merged.json": "5b67ff5fa87e8636ff2a36a994ee1372f42063a74015ba5fe404bb415c178126",
+"json/Midrash/Aggadah/Notes and Corrections on Midrash Aggadah/Hebrew/merged.json": "23d0924e89087fcde1ec50aabddd441cac57ac27ef304bb3900c07d8c615dc39",
+"json/Midrash/Halakhah/Footnotes on Mekhilta DeRabbi Shimon Ben Yochai/Hebrew/merged.json": "e0fd38710139d7bc2e1081fa6dd965cbe5faa159ae0ca48d4c9e8148370f8d28",
+"json/Mishnah/Modern Commentary on Mishnah/Notes by Rabbi Yehoshua Hartman on Derekh Chayim/Hebrew/merged.json": "5b1e018a28bf459e53cc1f2fe2a0c0caa2837b6801e0bfe6e75e94596992c6d8",
+"json/Musar/Acharonim/Ma'amar Tzipita LeYeshuah/English/merged.json": "8c6068ea89bdce7d240acae649eb1d6df9c19219849a96aa6747906d1fc7bb30",
+"json/Musar/Acharonim/Ma'amar Tzipita LeYeshuah/Hebrew/merged.json": "cb6be2c7417e148e65751d2593c682f4063e658903e00629e70c43f07c8e89b1",
+"json/Responsa/Rishonim/Rashba/Footnotes on Teshuvot haRashba Meyuchas LehaRamban/Hebrew/merged.json": "d047dd5c3fe547ea4ab0b3e5baffc6bf79dc90ff6d4ee254aa63971f8cdf38d4",
+"json/Talmud/Bavli/Modern Commentary on Talmud/Abraham Cohen Footnotes to the English Translation of Masechet Berakhot/English/merged.json": "2c324f7d1de358e83e001f01a41cbb5ea7e2d969a12e0d386e45b5778b08ce52",
+"json/Tanakh/Modern Commentary on Tanakh/Footnotes to Kohelet by Bruce Heitler/English/merged.json": "519d6d81a5874960d180ac1ad1769dd37d37eeffa4a52c2354c10675361d9525"
+},
+"works": {
+"Abarbanel on Ezekiel": {
+"english": {
+"path": "json/Tanakh/Rishonim on Tanakh/Abarbanel/Prophets/Abarbanel on Ezekiel/English/merged.json",
+"sha256": "b84c6887468cf731d50eca14667a91a41d790440bf64d2957ec124990e8851c4"
+}
+},
+"Abarbanel on I Kings": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Abarbanel/Prophets/Abarbanel on I Kings/Hebrew/merged.json",
+"sha256": "6c008116fad7d6d7493f1d56e999085ffc3e0bf34ce1da9d4a63dc8519409d8e"
+}
+},
+"Abarbanel on Joshua": {
+"english": {
+"path": "json/Tanakh/Rishonim on Tanakh/Abarbanel/Prophets/Abarbanel on Joshua/English/merged.json",
+"sha256": "c046673481b3ceb4b8d8d51d1271fcac1145c13a8eea9ca9b92b961b9e18c992"
+}
+},
+"Abarbanel on Torah": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Abarbanel/Abarbanel on Torah/Hebrew/merged.json",
+"sha256": "6e70ab3938ce08753b18b13761985d822188b7fe96b64f426182127002935484"
+}
+},
+"Abudarham": {
+"hebrew": {
+"path": "json/Halakhah/Rishonim/Abudarham/Hebrew/merged.json",
+"sha256": "71142915eb8c38d1001f55fbdb14cb7008ac6dfad2f43cb2f2539a0e0cc63bc5"
+}
+},
+"Arukh HaShulchan": {
+"english": {
+"path": "json/Halakhah/Arukh HaShulchan/English/merged.json",
+"sha256": "eebe53e1f6e31173051f7432b7425ec21a223c426d8817c2b44e6d714dc8fd1f"
+},
+"hebrew": {
+"path": "json/Halakhah/Arukh HaShulchan/Hebrew/merged.json",
+"sha256": "69cbb256f9867c066d3c4de7a1d87c387873d6dc91e65d1f5db7618afa46b39a"
+}
+},
+"Avodat HaKodesh (Ibn Gabbai)": {
+"hebrew": {
+"path": "json/Kabbalah/Other Kabbalah Works/Avodat HaKodesh (Ibn Gabbai)/Hebrew/merged.json",
+"sha256": "71e48520fdaac4f6623db6bbe1db8f9140701c766a3c7ad73b42d34e749ba465"
+}
+},
+"Ba'al HaTurim on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ba'al HaTurim/Torah/Ba'al HaTurim on Genesis/Hebrew/merged.json",
+"sha256": "3f82abae34623ff9060c85ab5224dbf5f5677f9371c1e1a6c9c452a0167e6c86"
+}
+},
+"Bach": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Commentary/Bach/Hebrew/merged.json",
+"sha256": "86112ed50f759f3f79561a92fb7b7ad6f0156e1c75ba791a333874d627a4a2d5"
+}
+},
+"Bartenura on Mishnah Beitzah": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Beitzah/Hebrew/merged.json",
+"sha256": "8d4588e49e9efd46266ceb687dde95cf3613a47bc30bee3994f386a4683fa141"
+}
+},
+"Bartenura on Mishnah Oholot": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Tahorot/Bartenura on Mishnah Oholot/Hebrew/merged.json",
+"sha256": "e225f9ac22cae303334c7f60c1a427e630d3afa5e49336b20cb742f577cedd89"
+}
+},
+"Bartenura on Mishnah Shabbat": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Shabbat/Hebrew/merged.json",
+"sha256": "7993015d13e1a86a862be57ec93d51a9c0a83dfef1e7b3f7d82a17b21849e22b"
+}
+},
+"Bartenura on Mishnah Sheviit": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Sheviit/Hebrew/merged.json",
+"sha256": "51e91ebcc9f7f7b9033c789cee51ef0bed069062e0188a049080f9239954d3af"
+}
+},
+"Bartenura on Mishnah Sukkah": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Moed/Bartenura on Mishnah Sukkah/Hebrew/merged.json",
+"sha256": "eb1644b49c875acc212094eecae672d14684ff56037af0f461c4551190c113a9"
+}
+},
+"Bartenura on Mishnah Terumot": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Bartenura/Seder Zeraim/Bartenura on Mishnah Terumot/Hebrew/merged.json",
+"sha256": "d437909e876b1816d09dfc33febe01c62fcaf199a349bced88c1bae870458527"
+}
+},
+"Bartenura on Torah": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Bartenura on Torah/Hebrew/merged.json",
+"sha256": "295e54143f7e87d4ac0bfa37cce97d42e7f2680eb71b303d2b63c580652425bf"
+}
+},
+"Beit Yosef": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Commentary/Beit Yosef/Hebrew/merged.json",
+"sha256": "6159e6103f48102b40fd729dbc194b9e1ff76bf2bd6361e275de9d9eaf5cd634"
+}
+},
+"Bekhor Shor": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Bekhor Shor/Bekhor Shor/Hebrew/merged.json",
+"sha256": "0c6b84bb05a218253144e51406e82cc01ff1460047bd417a9c6630715afb7e66"
+}
+},
+"Ben Ish Hai": {
+"hebrew": {
+"path": "json/Halakhah/Ben Ish Hai/Hebrew/merged.json",
+"sha256": "62eda77f823b89b1b35974d2d5a801cb08e5dc451902e19aa8069b14445842aa"
+}
+},
+"Ben Sira": {
+"hebrew": {
+"path": "json/Second Temple/Apocrypha/Ben Sira/Hebrew/merged.json",
+"sha256": "34bc6d9882c333cfe1804c2df2c0dba9312ea797efec9ecf21bfc916da7e827f"
+}
+},
+"Book of Judith": {
+"hebrew": {
+"path": "json/Second Temple/Apocrypha/Book of Judith/Hebrew/merged.json",
+"sha256": "ac490714dbfa4ed694271f6bca00ed2db720c830ea44a424f8c6635fdd2b0f6c"
+}
+},
+"Care of the Critically Ill": {
+"hebrew": {
+"path": "json/Halakhah/Modern/Care of the Critically Ill/Hebrew/merged.json",
+"sha256": "3a805fb2d526e17539db33d6c4543b29c70feb4f0684b1559d393ebc5f0159e7"
+}
+},
+"Chafetz Chaim on Sifra": {
+"hebrew": {
+"path": "json/Midrash/Halakhah/Commentary/Chafetz Chaim on Sifra/Hebrew/merged.json",
+"sha256": "f094caf644093a984b21272f958c0cee409ab824ec4face3e32ac8938be186d5"
+}
+},
+"Chayyei Adam": {
+"hebrew": {
+"path": "json/Halakhah/Chayyei Adam/Hebrew/merged.json",
+"sha256": "e3783b06b49a8cea17db34cfe8049fb053d7ba519c30f05ce0618c2b2ce53234"
+}
+},
+"Chiddushei HaRim on Torah": {
+"hebrew": {
+"path": "json/Chasidut/Other Chasidut Works/Chiddushei HaRim on Torah/Hebrew/merged.json",
+"sha256": "91bf26fb6c51c380a9439fe0bca3b0411a192bc79ae43f05f206b6efeed39ba7"
+}
+},
+"Chiddushei Ramban on Kiddushin": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Chiddushei Ramban/Seder Nashim/Chiddushei Ramban on Kiddushin/Hebrew/merged.json",
+"sha256": "2e127ce05c0bee887e1ba99debe8a2f74e5e8218b30ad6963d336dfd0c760f38"
+}
+},
+"Chidushei Agadot on Bava Metzia": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Acharonim on Talmud/Chidushei Agadot/Seder Nezikin/Chidushei Agadot on Bava Metzia/Hebrew/merged.json",
+"sha256": "88393b4c46335d649b27e81009c90ae4abeccf12a51d83e34e27a5f2d14c42b3"
+}
+},
+"Chidushei Agadot on Makkot": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Acharonim on Talmud/Chidushei Agadot/Seder Nezikin/Chidushei Agadot on Makkot/Hebrew/merged.json",
+"sha256": "ae55ebd1c52cb2a7fda2fdd4380b9a3efbe22b5b48af5b2f986ffc2743dc0146"
+}
+},
+"Chokhmat Adam": {
+"hebrew": {
+"path": "json/Halakhah/Chokhmat Adam/Hebrew/merged.json",
+"sha256": "887d55299ae35ea8937caf35d092a165dc4e79ef8614d08b5e4dd6f5d2ee17b9"
+}
+},
+"Commentary on Sefer Hamitzvot of Rasag": {
+"hebrew": {
+"path": "json/Halakhah/Commentary/Commentary on Sefer Hamitzvot of Rasag/Commentary on Sefer Hamitzvot of Rasag/Hebrew/merged.json",
+"sha256": "3bf8b310a9d3ed2e2e6c47f6a8c92ecbc10452cdf98f4680db5fa4bfe31b4169"
+}
+},
+"Darkhei Moshe": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Commentary/Darkhei Moshe/Hebrew/merged.json",
+"sha256": "78544b56dc028286681de991fc02fbfa43155b5fe18f5eb8924c0bb02c1e7322"
+}
+},
+"Dirshuni II": {
+"english": {
+"path": "json/Jewish Thought/Modern/Dirshuni II/English/merged.json",
+"sha256": "399d27bc019093287f1555ff323d9039137e39605edc72856ca55c62cba0618c"
+}
+},
+"Drisha": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Commentary/Drisha/Hebrew/merged.json",
+"sha256": "1c88f9fe69166021513824ed55b8d0e98bfed2069fec5f81c3010cd5937b0108"
+}
+},
+"Duties of the Heart": {
+"hebrew": {
+"path": "json/Jewish Thought/Rishonim/Duties of the Heart/Duties of the Heart/Hebrew/merged.json",
+"sha256": "a26f401a6a29d96d3d72b647e312fb733515e7040cc84c20721c23e81e485391"
+}
+},
+"Ein Ayah": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Acharonim on Talmud/Ein Ayah/Hebrew/merged.json",
+"sha256": "2e46c287894fc7f448f7282f0b577498ee082fcebd233c7dd4eee80183e6a4ac"
+}
+},
+"Guide for the Perplexed": {
+"hebrew": {
+"path": "json/Jewish Thought/Rishonim/Guide for the Perplexed/Hebrew/merged.json",
+"sha256": "3ed41c3f08f1cdff5bafbe53902d288b2b801a5c674ede4e0f7117b88a4ef20a"
+}
+},
+"Haamek Sheilah on Sheiltot d'Rav Achai Gaon": {
+"hebrew": {
+"path": "json/Halakhah/Commentary/Haamek Sheilah on Sheiltot d'Rav Achai Gaon/Hebrew/merged.json",
+"sha256": "3b16b15596f6f0b546ae7cad436176dcb068a84b3c5fd4a086ee80b10af508f1"
+}
+},
+"Hafla'ah ShebaArakhin on Sefer HeArukh": {
+"hebrew": {
+"path": "json/Reference/Dictionary/Hafla'ah ShebaArakhin on Sefer HeArukh/Hebrew/merged.json",
+"sha256": "4654e0e2f1f1871c804280a8f6b8025b20cd3775d3f822f2bd074881629a5d03"
+}
+},
+"Ibn Ezra HaKatzar on Exodus": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Torah/Ibn Ezra HaKatzar on Exodus/Hebrew/merged.json",
+"sha256": "b4e53c3f1b36bd20847632b552bf2a8e8e9c6fa656af7a226cd0ed0e02f953c2"
+}
+},
+"Ibn Ezra on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Torah/Ibn Ezra on Genesis/Hebrew/merged.json",
+"sha256": "a13be9c048fb6e98afeaf96d6c38cdd030e67de10ece69af0e554fcb3088a15e"
+}
+},
+"Ibn Ezra on Habakkuk": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets/Ibn Ezra on Habakkuk/Hebrew/merged.json",
+"sha256": "c22596f505018149f8ccfc8465a28bbe74518de65dd8f2c35c196792c6456834"
+}
+},
+"Ibn Ezra on Haggai": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets/Ibn Ezra on Haggai/Hebrew/merged.json",
+"sha256": "57d2dc6ffcfe6fa014fb6490ffb0c11350785b5064de2f5390fb2cf628acc097"
+}
+},
+"Ibn Ezra on Psalms": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Writings/Ibn Ezra on Psalms/Hebrew/merged.json",
+"sha256": "c9a6455f03fd39ef875a0773bfb4525400663631b14c20e4e8554b144904ca75"
+}
+},
+"Ibn Ezra on Zechariah": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets/Ibn Ezra on Zechariah/Hebrew/merged.json",
+"sha256": "e639306edf911bb11d8e44f1f586a3763014d03ced731061be79789822125873"
+}
+},
+"Ikar Tosafot Yom Tov on Pirkei Avot": {
+"hebrew": {
+"path": "json/Mishnah/Acharonim on Mishnah/Ikar Tosafot Yom Tov/Seder Nezikin/Ikar Tosafot Yom Tov on Pirkei Avot/Hebrew/merged.json",
+"sha256": "af06c78021e41f3955b9642f06a2a19a9d0da966d7dac438f1eaf074d3b2ac0e"
+}
+},
+"Jerusalem Talmud Niddah": {
+"hebrew": {
+"path": "json/Talmud/Yerushalmi/Seder Tahorot/Jerusalem Talmud Niddah/Hebrew/merged.json",
+"sha256": "622c75aa52b51f9887a397e061779b2a316b5a921ea5d78cd63a755455169088"
+}
+},
+"Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible": {
+"hebrew": {
+"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/Hebrew/merged.json",
+"sha256": "8eb5a4e286fd59eb6a1d37f696631fa1b200c1bb75efe12077b289048603080c"
+}
+},
+"Kaf HaChayim on Shulchan Arukh, Orach Chayim": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Kaf HaChayim/Kaf HaChayim on Shulchan Arukh, Orach Chayim/Hebrew/merged.json",
+"sha256": "5100f4c288a52b691c1a1c2b3550ecc7d2d1786ffdb979b99cfb79dc6b8656f9"
+}
+},
+"Kaf HaChayim on Shulchan Arukh, Yoreh De'ah": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Kaf HaChayim/Kaf HaChayim on Shulchan Arukh, Yoreh De'ah/Hebrew/merged.json",
+"sha256": "a347f859bcf11f8b2942d87a4be6de76cc70ef01001ad2a6b1ef3be28472837f"
+}
+},
+"Karati Bekhol Lev": {
+"hebrew": {
+"path": "json/Tanakh/Modern Commentary on Tanakh/Karati Bekhol Lev/Hebrew/merged.json",
+"sha256": "900d5c79f9118b74b8f8dc6a0663936d6b3b292a9be17e43a7c41d4f983c80dc"
+}
+},
+"Kav HaYashar": {
+"hebrew": {
+"path": "json/Musar/Acharonim/Kav HaYashar/Hebrew/merged.json",
+"sha256": "653b5e217e5eefe0e548271d61e872cdb4750849e34400055513072d77ce5b24"
+}
+},
+"Kinnot for Tisha B'Av (Ashkenaz)": {
+"hebrew": {
+"path": "json/Liturgy/Other Liturgy Works/Kinnot for Tisha B'Av (Ashkenaz)/Hebrew/merged.json",
+"sha256": "5611e4891a052c9d2e0d298c1ce5ca3f66141bd11beb0cdbedafd0bb5b7dcbd3"
+}
+},
+"Kitzur Ba'al HaTurim on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Kitzur Ba'al HaTurim/Torah/Kitzur Ba'al HaTurim on Genesis/Hebrew/merged.json",
+"sha256": "b24c0b56217101a4b75798e8b0da1ad88011e9963b97769750b45b038435a714"
+}
+},
+"Kol HaTor": {
+"hebrew": {
+"path": "json/Jewish Thought/Acharonim/Kol HaTor/Hebrew/merged.json",
+"sha256": "d51cddec0c605fdfd9ec39020019deab3d9a593e9d0d136dc078a528ed39b9ab"
+}
+},
+"Lechem Mishneh on Mishneh Torah, Prayer and the Priestly Blessing": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Lechem Mishneh/Sefer Ahavah/Lechem Mishneh on Mishneh Torah, Prayer and the Priestly Blessing/Hebrew/merged.json",
+"sha256": "6c2435fc0b98a5482ef3e753778ffa7bffba22c13a0afd8fee72fcb07337626a"
+}
+},
+"Likutei Halakhot": {
+"hebrew": {
+"path": "json/Chasidut/Breslov/Likutei Halakhot/Hebrew/merged.json",
+"sha256": "11fa40de0027f875bf105b06198197f7883838e8518e887d2fed65050c9dacde"
+}
+},
+"Likutei Moharan": {
+"hebrew": {
+"path": "json/Chasidut/Breslov/Likutei Moharan/Hebrew/merged.json",
+"sha256": "30f49bec707749e898d72a4f9dc08d39addbb0aba213ad6001be2d38966ad953"
+}
+},
+"Ma'asai LaMelekh on Mishneh Torah, Admission into the Sanctuary": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Ma'asai LaMelekh/Sefer Avodah/Ma'asai LaMelekh on Mishneh Torah, Admission into the Sanctuary/Hebrew/merged.json",
+"sha256": "31ea993c674239a944584e30587c64d7fa1824656ccbd716d93df270e13b68cf"
+}
+},
+"Ma'asai LaMelekh on Mishneh Torah, Sacrificial Procedure": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Ma'asai LaMelekh/Sefer Avodah/Ma'asai LaMelekh on Mishneh Torah, Sacrificial Procedure/Hebrew/merged.json",
+"sha256": "023135a414e7ab6a77d0fd9cd0d5f25be1524062904d3b47a2e891be8d0370bf"
+}
+},
+"Ma'asai LaMelekh on Mishneh Torah, The Chosen Temple": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Ma'asai LaMelekh/Sefer Avodah/Ma'asai LaMelekh on Mishneh Torah, The Chosen Temple/Hebrew/merged.json",
+"sha256": "1fa2e8c58e70e32c6042bc2f0a24b30e765e04e4ef85739a7e5372364e5954a2"
+}
+},
+"Ma'asai LaMelekh on Mishneh Torah, Things Forbidden on the Altar": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Ma'asai LaMelekh/Sefer Avodah/Ma'asai LaMelekh on Mishneh Torah, Things Forbidden on the Altar/Hebrew/merged.json",
+"sha256": "1e3bdbbb20e325dcf9f3ae7081925d16599f0c4509629bb3783b73074adfe8e0"
+}
+},
+"Ma'asai LaMelekh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Commentary/Ma'asai LaMelekh/Sefer Avodah/Ma'asai LaMelekh on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein/Hebrew/merged.json",
+"sha256": "7982a7294f2a99f01b461327678f04a73412ea0f948f41efc356b52f4a1cba66"
+}
+},
+"Machatzit HaShekel on Orach Chayim": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Machatzit HaShekel/Machatzit HaShekel on Orach Chayim/Hebrew/merged.json",
+"sha256": "97495d38da48504b36b89c519c29a32a068b773a854d8a3eb11ddf3a2d485dd2"
+}
+},
+"Magen Avraham": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Magen Avraham/Magen Avraham/Hebrew/merged.json",
+"sha256": "787b8abce31bd74018bbca540657a0e4aa9c3b3764ce1c287af3f5aeaa321b62"
+}
+},
+"Malbim on Deuteronomy": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Torah/Malbim on Deuteronomy/Hebrew/merged.json",
+"sha256": "a0d32f6e31ffbd1f2a535f9f0206be3b488dfb5ff1cae24126471d3bcaae83b5"
+}
+},
+"Malbim on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Torah/Malbim on Genesis/Hebrew/merged.json",
+"sha256": "49a35a8b0e272025d22d295f0b248cb9e4b8e0076dabca9c2afe8af40543dfe9"
+}
+},
+"Malbim on I Kings": {
+"english": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Prophets/Malbim on I Kings/English/merged.json",
+"sha256": "0d1a84f746775187b5f8a01181a4aa65aa1fcbb483d0184111f1db4cf07a9825"
+}
+},
+"Malbim on I Samuel": {
+"english": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Prophets/Malbim on I Samuel/English/merged.json",
+"sha256": "6bbffa34cb287efea2e116b49ae66852aca0ea8c91d39010b04e3f595a892edc"
+}
+},
+"Malbim on II Samuel": {
+"english": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Prophets/Malbim on II Samuel/English/merged.json",
+"sha256": "8b19db07876d5a69dd5c57f1988373bd5d643b2518c5b1b08af323a69bed8470"
+}
+},
+"Malbim on Psalms": {
+"english": {
+"path": "json/Tanakh/Acharonim on Tanakh/Malbim/Writings/Malbim on Psalms/English/merged.json",
+"sha256": "97dbd14886db7a76283bd4c1b86e1963ff13ac1974d411941ba20c943a421616"
+}
+},
+"Maor VaShemesh": {
+"english": {
+"path": "json/Chasidut/Other Chasidut Works/Maor VaShemesh/English/merged.json",
+"sha256": "6752541b2226c308f6daa11a2e0d1c89decb0ea1d6d12c917d89e6227b903d81"
+}
+},
+"Me'or Einayim": {
+"english": {
+"path": "json/Chasidut/Early Works/Me'or Einayim/English/merged.json",
+"sha256": "5f13a079d6aa7aea70a005d47fd5890a37e18c0c3f7d598e5c9977e727819846"
+}
+},
+"Metzudat David on Amos": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on Amos/Hebrew/merged.json",
+"sha256": "ef1859c54ddb201c9fb6cd378223acbf100a5823158b75dbd97bfef105ede249"
+}
+},
+"Metzudat David on Ezekiel": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on Ezekiel/Hebrew/merged.json",
+"sha256": "be5e57a9067e6dfb4a4ce351405f6f6289f0e959ebd5de16df255ab9c64883af"
+}
+},
+"Metzudat David on II Kings": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/Hebrew/merged.json",
+"sha256": "6ac88f9bebd8725c5cca48014588c696e6f3ac4f548d8e848c87c87964ddcdbe"
+}
+},
+"Midrash Tanchuma": {
+"hebrew": {
+"path": "json/Midrash/Aggadah/Midrash Tanchuma/Hebrew/merged.json",
+"sha256": "405492175a59c1203a25a45df91877c695b99a8894e7daafa0140ea2ae8e8481"
+}
+},
+"Mishnah Berurah": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Mishnah Berurah/Mishnah Berurah/Hebrew/merged.json",
+"sha256": "de72b85480c63c7b8fae9727b5e70fd17890b4bd6ce4c1ace7eeb59d9e3d868f"
+}
+},
+"Mishnah Bikkurim": {
+"hebrew": {
+"path": "json/Mishnah/Seder Zeraim/Mishnah Bikkurim/Hebrew/merged.json",
+"sha256": "d249e7f64870426d8ae1305c3a5cd6c4d63e30bb9a925079eaa27ef22bed466d"
+}
+},
+"Mishneh Torah, Leavened and Unleavened Bread": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Sefer Zemanim/Mishneh Torah, Leavened and Unleavened Bread/Hebrew/merged.json",
+"sha256": "3a3f9ece58693cb636ef69f637046558dc7f31f5b7aaa5c83f23dc77656a95e6"
+}
+},
+"Mishneh Torah, Repentance": {
+"hebrew": {
+"path": "json/Halakhah/Mishneh Torah/Sefer Madda/Mishneh Torah, Repentance/Hebrew/merged.json",
+"sha256": "94ed4364e4b342b19538068df6ea9acc7471438aeb4df801ec5204e0dd7b470b"
+}
+},
+"Mitpachat Sefarim": {
+"hebrew": {
+"path": "json/Kabbalah/Other Kabbalah Works/Mitpachat Sefarim/Hebrew/merged.json",
+"sha256": "81cc43937827ba14f726b847f42296bd135717f7d64e63dfd73932171f2e1f7b"
+}
+},
+"Netivot Olam": {
+"hebrew": {
+"path": "json/Jewish Thought/Acharonim/Maharal/Netivot Olam/Hebrew/merged.json",
+"sha256": "cf81bcafdacbe395b7a15794fafdf4266fab09d86ec914ddb4dd074acda36814"
+}
+},
+"Ohr Ne'erav": {
+"hebrew": {
+"path": "json/Kabbalah/Ramak/Ohr Ne'erav/Hebrew/merged.json",
+"sha256": "62833dfcda7d920a1bfb3cee10812736e6fff9482e2ea4d910a3960d3ef56f77"
+}
+},
+"Olat Reiyah": {
+"hebrew": {
+"path": "json/Jewish Thought/Modern/Rav Kook/Olat Reiyah/Hebrew/merged.json",
+"sha256": "2ff6876e0ce1a63262e977a7a331240ab48ef6ef8bf290130f904537c6e4ff0c"
+}
+},
+"Or HaChaim on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Or HaChaim/Torah/Or HaChaim on Genesis/Hebrew/merged.json",
+"sha256": "cd611d57f0147ca36e5c6728e727c1407463aca2359896752ea87707dcf6fc52"
+}
+},
+"Orchot Tzadikim": {
+"hebrew": {
+"path": "json/Musar/Rishonim/Orchot Tzadikim/Hebrew/merged.json",
+"sha256": "377fbb369bd050fccdcc801900c984d4f5b5801e3020fa6cabff588acc99281e"
+}
+},
+"Otzar Midrashim": {
+"hebrew": {
+"path": "json/Midrash/Aggadah/Otzar Midrashim/Hebrew/merged.json",
+"sha256": "fb875f25f02f816deb6ee2028c255dc9bf69ec3428c6b99b95fc0b6a818dcea9"
+}
+},
+"Pardes Rimmonim": {
+"hebrew": {
+"path": "json/Kabbalah/Ramak/Pardes Rimmonim/Hebrew/merged.json",
+"sha256": "e58e027bba2f5cd15293128ed42b45c691474b229af50e456fb1282a463c7a30"
+}
+},
+"Pe'er HaDor Teshuvot HaRambam": {
+"hebrew": {
+"path": "json/Responsa/Rishonim/Rambam/Pe'er HaDor Teshuvot HaRambam/Hebrew/merged.json",
+"sha256": "4850c8e94ffe9bded75447607fc4fa6f46ec6b26ce13efb314d249ff2310fea2"
+}
+},
+"Perek Shirah": {
+"hebrew": {
+"path": "json/Liturgy/Other Liturgy Works/Perek Shirah/Hebrew/merged.json",
+"sha256": "62d7682f3eabd1669952f7a6895586a39330237a4377b53b0c69e572c71dc94a"
+}
+},
+"Peri HaAretz": {
+"hebrew": {
+"path": "json/Chasidut/Early Works/Peri HaAretz/Hebrew/merged.json",
+"sha256": "230751c9c7990c223b143b81700fa382dd537598fcff6acdb08c3e218d0056e0"
+}
+},
+"Pesach Haggadah Edot Hamizrah": {
+"hebrew": {
+"path": "json/Liturgy/Haggadah/Pesach Haggadah Edot Hamizrah/Hebrew/merged.json",
+"sha256": "2b1fafa896323bd9c98371e795df6b2512fbdf0b1b54eeb1808958af5b503906"
+}
+},
+"Prisha": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Commentary/Prisha/Hebrew/merged.json",
+"sha256": "c71e3d90d7c70da53cca5830e442a7afa527ef5363aeb93260ebf3f39355c279"
+}
+},
+"Rabbeinu Bahya": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rabbeinu Bahya/Rabbeinu Bahya/Hebrew/merged.json",
+"sha256": "c39e6d2f9681ec19d8775d96fba451acdb6e27ef169127220f0661a05aaf55a7"
+}
+},
+"Radak on I Chronicles": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Radak/Writings/Radak on I Chronicles/Hebrew/merged.json",
+"sha256": "dda3a18f6cc335c038e17a40ffa3422e60a8e28b146319710acd749977f2b034"
+}
+},
+"Radak on I Samuel": {
+"english": {
+"path": "json/Tanakh/Rishonim on Tanakh/Radak/Prophets/Radak on I Samuel/English/merged.json",
+"sha256": "0e17326af67987c9ca3895243f57cf4eadf08bcc09715b66181bcfa498443e37"
+}
+},
+"Radak on II Chronicles": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Radak/Writings/Radak on II Chronicles/Hebrew/merged.json",
+"sha256": "8b68db6f2299af1a324806d518c8829d238269920d1f2fc713c22d273ffd9def"
+}
+},
+"Radak on Psalms": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Radak/Writings/Radak on Psalms/Hebrew/merged.json",
+"sha256": "ee6d455aa795b367b5e0327d9f29a771a345fbdc4bb251c778bc588409ab3c37"
+}
+},
+"Ramban on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ramban/Torah/Ramban on Genesis/Hebrew/merged.json",
+"sha256": "85d16a2c4e95b62dce30e66794d06d63822ee4fdfdc049066e51b37b7f3090be"
+}
+},
+"Ramban on Leviticus": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Ramban/Torah/Ramban on Leviticus/Hebrew/merged.json",
+"sha256": "955fa604422e5453493210a35af2ac57d5ae71282b3028942f5a5afc61687b4a"
+}
+},
+"Ran on Nedarim": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Ran/Seder Nashim/Ran on Nedarim/Hebrew/merged.json",
+"sha256": "0898b6b96a3f6f07268016601a055173fddbff92ebb193f5f288c3decdb8f886"
+}
+},
+"Rashba on Gittin": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/Hebrew/merged.json",
+"sha256": "e5c9d6a62f528cf5a1358e2eb492256c99a41eb46897a6bc1f6f5f4a3c2827f4"
+}
+},
+"Rashbam on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashbam/Torah/Rashbam on Genesis/Hebrew/merged.json",
+"sha256": "7bb9ede12d8efb990c5a47f0a3c8c33eb611f198a2ae3627f982c410a523874f"
+}
+},
+"Rashi on Avot": {
+"hebrew": {
+"path": "json/Mishnah/Rishonim on Mishnah/Rashi/Seder Nezikin/Rashi on Avot/Hebrew/merged.json",
+"sha256": "836364cbf75087e81e40d1feda0e0440451191bff148a026bb72930aed4d0f69"
+}
+},
+"Rashi on Bava Kamma": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Nezikin/Rashi on Bava Kamma/Hebrew/merged.json",
+"sha256": "47ec4c23480476abb60bf08a4d5bef86bf0b018bd2f05b4143667294211ea6d7"
+}
+},
+"Rashi on Deuteronomy": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Torah/Rashi on Deuteronomy/Hebrew/merged.json",
+"sha256": "a84598a7af45b9886829339e82e5349d19ba5608565d0b071e2988bb535e8225"
+}
+},
+"Rashi on Eruvin": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Eruvin/Hebrew/merged.json",
+"sha256": "b9f30c341420b4c88124a7579aa60abd9fab8533abacc4bba2aea94d100a0020"
+}
+},
+"Rashi on Exodus": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Torah/Rashi on Exodus/Hebrew/merged.json",
+"sha256": "1dd5ba0eff87b871ae257bd07f4190fedf0c4632475d95e5fbe33145d3ccdebf"
+}
+},
+"Rashi on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Torah/Rashi on Genesis/Hebrew/merged.json",
+"sha256": "43e996af92ad0c0848efff43c9ce6d7059b012e1a7fc542ec04e0d1aa6029d2f"
+}
+},
+"Rashi on Leviticus": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Torah/Rashi on Leviticus/Hebrew/merged.json",
+"sha256": "b37778548d532d1c4a3f5293869e29ea71eb019bd99c06e1740b0b7962770f0d"
+}
+},
+"Rashi on Menachot": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Kodashim/Rashi on Menachot/Hebrew/merged.json",
+"sha256": "49b640156283084fcdf782249669e248779790a230ec8974633266bc49f716d5"
+}
+},
+"Rashi on Nazir": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Nashim/Rashi on Nazir/Hebrew/merged.json",
+"sha256": "87a2d8ddae91c26b06c91533bb86b01cb49969aaa141c6aee8ae435b4cefdc59"
+}
+},
+"Rashi on Pesachim": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Pesachim/Hebrew/merged.json",
+"sha256": "8596e415b96d7418bdad787b10e12af19207d608ca60fb39c7771536445adfd4"
+}
+},
+"Rashi on Shabbat": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Shabbat/Hebrew/merged.json",
+"sha256": "f028d4a9205bad86092d87d36d58e187afdf1cd8ee4569629a6abec2c47eae51"
+}
+},
+"Rashi on Song of Songs": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Writings/Rashi on Song of Songs/Hebrew/merged.json",
+"sha256": "0508b60c8492d7c6dec71497e270847448500f93a0756ab22b58cc8cc759b4fc"
+}
+},
+"Rashi on Sotah": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Nashim/Rashi on Sotah/Hebrew/merged.json",
+"sha256": "ded36c4cbde47a5af0fa28a59e62440b26ee792ed3a01faf17eec03c9f09d155"
+}
+},
+"Rashi on Yoma": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Moed/Rashi on Yoma/Hebrew/merged.json",
+"sha256": "afad7c4e202ddaf64273705cdfc5761e2971e4fd8e1694e5377a6f1a497d5b0d"
+}
+},
+"Ritva on Sukkah": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Ritva/Seder Moed/Ritva on Sukkah/Hebrew/merged.json",
+"sha256": "4ae19e582534eae71d1db5bc5e6a1f9f41147c860461c85ad7441fc9fbe0db91"
+}
+},
+"Sefer HaMiddot": {
+"hebrew": {
+"path": "json/Chasidut/Breslov/Sefer HaMiddot/Hebrew/merged.json",
+"sha256": "d21b52ccab5c3af05456f3f423af437b2306e468c050fa5c475303b4e9239fa7"
+}
+},
+"Selichot Nusach Ashkenaz Lita": {
+"hebrew": {
+"path": "json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/Hebrew/merged.json",
+"sha256": "886bb1f4bd28807d59e57f4915b5e82d8505c6eee82f9abf133c617cb83f7bdb"
+}
+},
+"Sha'arei Teshuvah": {
+"hebrew": {
+"path": "json/Musar/Rishonim/Sha'arei Teshuvah/Hebrew/merged.json",
+"sha256": "2130d94792dec589d2d16e8ac609e78048eb28fbb7a1ea5265f4c15c0ddfd503"
+}
+},
+"Shabbat HaAretz": {
+"hebrew": {
+"path": "json/Halakhah/Acharonim/Shabbat HaAretz/Hebrew/merged.json",
+"sha256": "0666b9993928aa2978bf58dccc4855978a73f9a89f7cd61d3ccbbc475f6be453"
+}
+},
+"Shadal on Genesis": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Shadal/Torah/Shadal on Genesis/Hebrew/merged.json",
+"sha256": "32a861d7f7ad777eb3dbecfacd8718f5b15a6d0d249253257d2cf5c0f25cabbf"
+}
+},
+"Shemonah Kevatzim": {
+"hebrew": {
+"path": "json/Jewish Thought/Modern/Rav Kook/Shemonah Kevatzim/Hebrew/merged.json",
+"sha256": "db3393a114b48abaa15d97b4e73836cdc0f1b019688d0a1a93747c30bddeb2a6"
+}
+},
+"Shenei Luchot HaBerit": {
+"hebrew": {
+"path": "json/Musar/Acharonim/Shenei Luchot HaBerit/Hebrew/merged.json",
+"sha256": "e60208cde47d2dd2bbd135d8bf3f4770e4f0d562ff41ac593fad25be97ee560c"
+}
+},
+"Shevet Musar": {
+"hebrew": {
+"path": "json/Musar/Acharonim/Shevet Musar/Hebrew/merged.json",
+"sha256": "29b0388f8b37b43cd2d5174c74ced7ad9afaa60781328632d7d32a832f162f3e"
+}
+},
+"Shulchan Arukh HaRav": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh HaRav/Shulchan Arukh HaRav/Hebrew/merged.json",
+"sha256": "7b0090d19d4e8681f400f663987d4b14441261b97de439a04137a4a782a60d00"
+}
+},
+"Shulchan Arukh, Choshen Mishpat": {
+"english": {
+"path": "json/Halakhah/Shulchan Arukh/Shulchan Arukh, Choshen Mishpat/English/merged.json",
+"sha256": "ea5b045492f6bf03259388f64891b1a7e7913aa7004cf0036c3a45df537eb8b6"
+}
+},
+"Siddur Ashkenaz": {
+"hebrew": {
+"path": "json/Liturgy/Siddur/Siddur Ashkenaz/Hebrew/merged.json",
+"sha256": "23919cca83ea6023defe12e9f89588ca053eb5138574bc3b2a4f984eb61ff990"
+}
+},
+"Siddur Edot HaMizrach": {
+"hebrew": {
+"path": "json/Liturgy/Siddur/Siddur Edot HaMizrach/Hebrew/merged.json",
+"sha256": "710245179441113a62a94c639b42a157daae3064c9de71e5fc0fbf511d5a09f7"
+}
+},
+"Siddur Sefard": {
+"hebrew": {
+"path": "json/Liturgy/Siddur/Siddur Sefard/Hebrew/merged.json",
+"sha256": "0c5dd02018c6ed7cec8386bc079174072eebb0fe9b9bce3fa69186c4f76fea04"
+}
+},
+"Sifrei Devarim": {
+"hebrew": {
+"path": "json/Midrash/Halakhah/Sifrei Devarim/Hebrew/merged.json",
+"sha256": "43a04df5e07770696671a83e18e0f4f6efd43d49506546ef3fd7ffa44c1d236c"
+}
+},
+"Siftei Chakhamim": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Siftei Chakhamim/Siftei Chakhamim/Hebrew/merged.json",
+"sha256": "996326e8957c600dff12a86ced8734f50a9717c5e1fc98c37fbc277dc1f09a09"
+}
+},
+"Targum Jonathan on I Kings": {
+"english": {
+"path": "json/Tanakh/Targum/Targum Jonathan/Prophets/Targum Jonathan on I Kings/English/merged.json",
+"sha256": "75ac8d07dea0d81d8fb34a23c2f39946b08b024307e201bcf34aaca8d8a3ec9f"
+}
+},
+"Targum Jonathan on II Kings": {
+"english": {
+"path": "json/Tanakh/Targum/Targum Jonathan/Prophets/Targum Jonathan on II Kings/English/merged.json",
+"sha256": "32dbacac59328b66e8afccb96070adcf240a9304049c4ec6ad606e815328329a"
+}
+},
+"Targum Jonathan on Joshua": {
+"english": {
+"path": "json/Tanakh/Targum/Targum Jonathan/Prophets/Targum Jonathan on Joshua/English/merged.json",
+"sha256": "dd84926a2bf51113442d33d59aeaab3c49d258a04d15d232e9544f36c8abfd02"
+}
+},
+"Targum Jonathan on Judges": {
+"english": {
+"path": "json/Tanakh/Targum/Targum Jonathan/Prophets/Targum Jonathan on Judges/English/merged.json",
+"sha256": "025da3df0792ec26cc922cfd0266b70bc576b9349bde20dc43a6c6f2c5c46d59"
+}
+},
+"Terumat HaDeshen": {
+"english": {
+"path": "json/Responsa/Rishonim/Terumat HaDeshen/English/merged.json",
+"sha256": "f3307f3cc92bd7be7e0856296486183b7725352688e6ba015d671abfe68b268f"
+}
+},
+"Teshuvot Bayit Chadash": {
+"hebrew": {
+"path": "json/Responsa/Acharonim/Teshuvot Bayit Chadash/Hebrew/merged.json",
+"sha256": "8f4e86454dcf76a4ac4ab5618794fb6fc6af32c297cfddcd1a6f6d3c25ecee99"
+}
+},
+"Teshuvot HaRadbaz Volume 3": {
+"hebrew": {
+"path": "json/Responsa/Acharonim/Radbaz/Teshuvot HaRadbaz Volume 3/Hebrew/merged.json",
+"sha256": "7520be929160bcff35a959508930284a00736b84f7477083f7152595b24a8c26"
+}
+},
+"Teshuvot Maharam": {
+"hebrew": {
+"path": "json/Responsa/Rishonim/Teshuvot Maharam/Hebrew/merged.json",
+"sha256": "3ae8dfae00a4a9b7a3721dd3994f7444a5882a266f64666a52e307cf19d30b42"
+}
+},
+"Teshuvot Maharshal": {
+"hebrew": {
+"path": "json/Responsa/Acharonim/Teshuvot Maharshal/Hebrew/merged.json",
+"sha256": "83c9577d16fcf46b6a5afdcdfdd014cf7ee596d2fa2c9651d50e0cb0ee216dd9"
+}
+},
+"Teshuvot haRashba part I": {
+"hebrew": {
+"path": "json/Responsa/Rishonim/Rashba/Teshuvot haRashba part I/Hebrew/merged.json",
+"sha256": "538bd8292e479c897f8ad0b8073cfc2c53bd4e23c28d5dbd80509ade78b1cc63"
+}
+},
+"The Antiquities of the Jews": {
+"hebrew": {
+"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/merged.json",
+"sha256": "24b74731a88e65aa7d677ccfd88db665d1ed740f5775ac6be2c2dead94679d6f"
+}
+},
+"The Wars of God": {
+"hebrew": {
+"path": "json/Kabbalah/Other Kabbalah Works/The Wars of God/Hebrew/merged.json",
+"sha256": "d4049a86083efb426373b97c119b1e9219da62d8bc3e6f5b8cd832a845e7ffa0"
+}
+},
+"Tikkunei Zohar": {
+"hebrew": {
+"path": "json/Kabbalah/Zohar/Tikkunei Zohar/Hebrew/merged.json",
+"sha256": "4aafe1167e22fc46563601d2f81cae45fb54e7a8522b18aafd0000d444a3f67f"
+}
+},
+"Toldot Yaakov Yosef": {
+"hebrew": {
+"path": "json/Chasidut/Early Works/Toldot Yaakov Yosef/Hebrew/merged.json",
+"sha256": "ba9ecf6151f9bb28f27adabb067090a8c8bf114e07fe004c66cfac71c28fe9c9"
+}
+},
+"Torah Ohr": {
+"english": {
+"path": "json/Chasidut/Chabad/Torah Ohr/English/merged.json",
+"sha256": "41fa41bfbac0f1dfcb353e2face986871d78d9027aca9e897f25d610d9d0fe1b"
+}
+},
+"Torah Temimah on Torah": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Torah Temimah/Torah/Torah Temimah on Torah/Hebrew/merged.json",
+"sha256": "f51b1859d9a42dfc476f97f1040e1ad7d097627a8a4784ee4997a2cf151af829"
+}
+},
+"Tosafot on Bava Kamma": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nezikin/Tosafot on Bava Kamma/Hebrew/merged.json",
+"sha256": "f42a57906ba985135ff8a65fe1ef76e3b3f5d28ef5d23a764c863d3d66a7d4ab"
+}
+},
+"Tosafot on Chagigah": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Chagigah/Hebrew/merged.json",
+"sha256": "a66cbbe8cbbf7b5735297a65e8d9d9a04a2322b217f0e08257b0fb6e8ae995d2"
+}
+},
+"Tosafot on Eruvin": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Eruvin/Hebrew/merged.json",
+"sha256": "c53c200eae35cd73c2953b0938b88ea3ed6bee617358810c426a77b9517c745e"
+}
+},
+"Tosafot on Makkot": {
+"english": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nezikin/Tosafot on Makkot/English/merged.json",
+"sha256": "01105b0b994ebe2afb0eee6e85c948e2e36f84a9001c65e11eca6bb729fa5a29"
+}
+},
+"Tosafot on Nazir": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Nashim/Tosafot on Nazir/Hebrew/merged.json",
+"sha256": "47018bea73ce4e3f2528e1a03ca66fd0ce74c080ca381ce343a81667f1182758"
+}
+},
+"Tosafot on Pesachim": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Pesachim/Hebrew/merged.json",
+"sha256": "6d4b07ea80ee42e9224555c4b00c034cf24eeb466bd2c447cf1b6478fb321534"
+}
+},
+"Tosafot on Shabbat": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Moed/Tosafot on Shabbat/Hebrew/merged.json",
+"sha256": "5202ebcc97bd8cec40fafe799463be44d69187d44233d6d7c87006b5b5050979"
+}
+},
+"Tosafot on Zevachim": {
+"hebrew": {
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Tosafot/Seder Kodashim/Tosafot on Zevachim/Hebrew/merged.json",
+"sha256": "e0c44f27fa006c878268d1531627142adf3255bf3d56622859f205aac2194b2c"
+}
+},
+"Tosefta Menachot": {
+"hebrew": {
+"path": "json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/Hebrew/merged.json",
+"sha256": "d5cce68aae54ee6059ea46c952cfbd26a1892f09ce03957858235f40bd04da2d"
+}
+},
+"Tur": {
+"hebrew": {
+"path": "json/Halakhah/Tur/Tur/Hebrew/merged.json",
+"sha256": "201f9bd13c3d65daee521ea7de5ee796e5c92efa89889bd56ce2bef5f1172433"
+}
+},
+"Tze'enah Ure'enah": {
+"hebrew": {
+"path": "json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/Hebrew/merged.json",
+"sha256": "b08a72f3be933215e49553b997aa8b254ff42c98de6973b60073f37269641036"
+}
+},
+"Urim VeTumim, Tumim": {
+"hebrew": {
+"path": "json/Halakhah/Shulchan Arukh/Commentary/Urim VeTumim/Urim VeTumim, Tumim/Hebrew/merged.json",
+"sha256": "b096378038a749cbd51b73b7aa0a89c847d286eca022e626f2178a1a5d25465f"
+}
+},
+"Yachin on Mishnah Chullin": {
+"hebrew": {
+"path": "json/Mishnah/Acharonim on Mishnah/Yachin/Seder Kodashim/Yachin on Mishnah Chullin/Hebrew/merged.json",
+"sha256": "017e34122a2c4eeb89dbdb6ac4b05cfcaf7a61c7dd04f41785d1f97718ac3a44"
+}
+},
+"Yakar MiPaz": {
+"hebrew": {
+"path": "json/Chasidut/Other Chasidut Works/Yakar MiPaz/Hebrew/merged.json",
+"sha256": "48efa76c0890696e873b0c12549f532a51bddbc3c07e926f6bb7976999ce8bf0"
+}
+}
+}
+}

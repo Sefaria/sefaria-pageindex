@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+# the downloaded library, the indexes and the archives
+/data/
+# no trailing slash: build may be a symlink
+/build

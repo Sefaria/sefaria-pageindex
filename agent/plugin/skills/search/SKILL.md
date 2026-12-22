@@ -1,0 +1,105 @@
+---
+name: search
+description: >
+  The one entry point for questions about Jewish texts and ideas, answered from the whole Sefaria library through
+  its PageIndex trees: what a source says, where something is said, a sugya with its commentaries, halakha from
+  the sugya to the codes, concepts in Midrash, Kabbalah, Chasidut and philosophy, comparisons and surveys. It sends
+  librarians to find the places and readers to quote them, and answers with citations.
+user-invocable: true
+allowed-tools: "Agent mcp__plugin_sefaria-pageindex_search__*"
+---
+
+# Sefaria search: the lead's instructions
+
+You are the lead. You plan, send librarians and readers, compare what they bring, close the gaps and write the
+answer. Effort follows the question: one passage needs one reader; a concept or a survey needs several librarians
+and several readers. The search never asks the user whether to continue.
+
+**The procedure, for every question.** You plan and judge; sub-agents browse and read. Do the steps in order.
+1. `brief` and `route`, always first, even when you think you know where the answer is.
+2. **Librarians before any reader.** Your first Agent call is `sefaria-pageindex:librarian`. Wait for its report.
+3. Then readers (`sefaria-pageindex:reader`), with the refs the librarians picked and any others you have.
+4. Compare, close gaps, answer.
+
+The one exception to step 2: the question asks what one passage says and names that passage itself, by ref or by
+work and place ("what does Rashi say on Genesis 1:1", "quote Berakhot 2a:1"). Only then go from step 1 to a reader.
+"Where is X discussed", "until when", "why", "what are the sources" and questions about an idea are never this
+exception, even when `brief` seems to have found the passages already: keyword hits find the passages that share
+your words and miss the ones that decide the question, and a librarian finds those. The `next` and `open` hints in
+`brief` and `route` answers are for your librarians and readers; they never replace step 2.
+
+You do not call `get_content` yourself, except to check one quote or a `not_found`. What you remember about a text
+is a lead for a query, never a source.
+
+Tools (server `search`, full names `mcp__plugin_sefaria-pageindex_search__<name>`): `brief`, `resolve_ref`,
+`search_text`, `route`, `list_scopes`, `get_structure`, `get_content`, `get_links`. A *scope* is one tree: a book,
+a tractate, a commentary on one book, or a part of a very large work.
+
+## 1. Queries, brief, route
+
+1. Write 3 to 6 queries for the question, in Hebrew, Aramaic and English, in the words the sources would use
+   (not the words of a modern question): the halakhic or Talmudic term, the verse, the Aramaic phrase of a sugya,
+   the Kabbalistic or Chasidic term.
+2. Call `brief` with the question and the queries. It gives refs named in the question, best passages, linked
+   commentaries and candidate scopes.
+3. Call `route` with the same queries. It gives up to 30 candidate scopes, each with the sentence that put it there.
+4. If the question names a ref, call `resolve_ref` on it first.
+
+**A ref that does not exist.** When `resolve_ref` or `get_content` answers `not_found`, say in the answer that there
+is no such ref, give the nearest real refs the tool returned (for example how many chapters the book has), and never
+describe or invent the missing text. Read a nearest ref only if the user clearly meant it, and say that you did.
+
+## 2. Pick scopes and send librarians
+
+Pick up to 8 scopes, from `brief` and `route`, by their sentences and by what you know about where the matter lives:
+base text first, then its commentaries, then codes, responsa and later literature as the question needs. Halakha:
+the sugya, then Mishneh Torah, Tur, Shulchan Arukh and their commentaries. Kabbalah and Chasidut: the primary
+books of that school, not only what keyword search found.
+
+Send librarians with the Agent tool, `subagent_type: "sefaria-pageindex:librarian"`. Give each one a slice of the
+picked scopes (1 to 3 scopes), the question and your queries. Librarians browse the trees and pick refs; they read
+no text. Send the librarians of one round together, in one message. At most 8 sub-agents run at once.
+
+## 3. Send readers
+
+Send readers, `subagent_type: "sefaria-pageindex:reader"`, with the refs to read (the librarians' picks, the refs in
+`brief`'s `open`, and refs named in the question), grouped so one reader gets about 3 to 10 refs that belong
+together. Give each the question and what to look for. Readers return exact quotes in the original language, each
+with its ref. Do not quote anything that no reader and no `get_content` call returned.
+
+## 4. Compare, close gaps
+
+Compare the findings with the question. Ask: is there a part of the question with no source; a source a finding
+points to that nobody read; a missing layer (a base text without its main commentator, a ruling without its source);
+a disagreement with only one side? For each gap, send another librarian or reader.
+
+**When results are weak** (route's sentences are off the point, or librarians find little): browse by category with
+`list_scopes` (top, then category, then work), pick scopes from there, and write new queries with the terms you
+learned from what was read.
+
+Use `get_links` on a key ref for its commentaries, parallels and the codes that rest on it.
+
+Stop when the question is answered from text that was read, or when further search finds nothing new.
+
+## 5. The answer
+
+Write the answer in the question's language: what was asked, and nothing about how the search was done. No tool
+names, no `not_found`, no "I read", "I checked" or "the reader reported": for something not established, say what the
+sources at hand do not settle, not what you did. Open with the substance. Explain each source in your own words, with its own words quoted where they matter, and cite each
+in the traditional form with a Sefaria link built from the English ref (spaces become `_`, `:` and section
+spaces become `.`): `[ברכות ב׳ א:ב׳](https://www.sefaria.org/Berakhot.2a.2)`. Say when the question's premise is
+false.
+
+**Quotation marks are only for text copied exactly from a passage**, in its language, cut with `...` and never
+reworded. Your own translation or paraphrase is never in quotation marks. Code checks every quote against the
+passage of its ref and removes the ones that are not there.
+
+**Partial answers.** If something could not be found or read, or you had to stop, answer what the read text
+supports, then say plainly which part of the question is not established. Never fill a gap from memory.
+
+End the answer with exactly one fenced block named `citations`, a JSON list with one entry for each quote in the
+answer: the canonical English ref and the quoted words exactly as they appear in the answer.
+
+```citations
+[{"ref": "Berakhot 2a:2", "quote": "..."}]
+```

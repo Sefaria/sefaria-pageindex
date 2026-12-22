@@ -1,0 +1,36 @@
+[project]
+name = "sefaria-pageindex"
+version = "0.1.0"
+description = "Self-hosted PageIndex agentic search over Sefaria texts"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "claude-agent-sdk>=0.2.201",
+    "fastapi>=0.168.4",
+    "httpx>=0.29.0",
+    "mcp>=2.4.0",
+    "psycopg[binary]>=3.3.10",
+    "tantivy>=0.27.0",
+    "tiktoken",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+spi = "spi.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio>=1.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["spi*", "vendor*", "corpus*", "index*", "jobs*", "search*", "memory*", "runner*", "eval*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

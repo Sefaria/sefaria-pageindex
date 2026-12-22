@@ -1,0 +1,4 @@
+d6edcddf39900033d955002a8afb56d9347b58a3
+upstream: https://github.com/VectifyAI/PageIndex
+version: v0.8.13
+files: pageindex/page_index_md.py, pageindex/utils.py (cut down), LICENSE

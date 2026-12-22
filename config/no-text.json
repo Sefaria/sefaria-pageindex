@@ -1,0 +1,2771 @@
+{
+ "generated_by": "scripts/coverage.py",
+ "listing": "cache/json-listing.txt (export 2026-11-01)",
+ "listing_objects": 19865,
+ "empty": [
+  {
+   "title": "Steinsaltz on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Vessels of the Sanctuary and Those who Serve Therein/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Shoftim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Shoftim/Steinsaltz on Mishneh Torah, The Sanhedrin and the Penalties within their Jurisdiction/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Blessings",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Blessings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Circumcision",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Circumcision/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Fringes",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Fringes/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Prayer and the Priestly Blessing",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Prayer and the Priestly Blessing/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Reading the Shema",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Reading the Shema/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, The Order of Prayer",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Ahavah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Ahavah/Steinsaltz on Mishneh Torah, The Order of Prayer/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Admission into the Sanctuary",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Admission into the Sanctuary/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Daily Offerings and Additional Offerings",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Daily Offerings and Additional Offerings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sacrifices Rendered Unfit",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Sacrifices Rendered Unfit/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sacrificial Procedure",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Sacrificial Procedure/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Service on the Day of Atonement",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Service on the Day of Atonement/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, The Chosen Temple",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, The Chosen Temple/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Things Forbidden on the Altar",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Things Forbidden on the Altar/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Trespass",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Avodah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Avodah/Steinsaltz on Mishneh Torah, Trespass/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Appraisals and Devoted Property",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Haflaah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Haflaah/Steinsaltz on Mishneh Torah, Appraisals and Devoted Property/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Nazariteship",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Haflaah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Haflaah/Steinsaltz on Mishneh Torah, Nazariteship/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Oaths",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Haflaah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Haflaah/Steinsaltz on Mishneh Torah, Oaths/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Vows",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Haflaah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Haflaah/Steinsaltz on Mishneh Torah, Vows/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Forbidden Foods",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kedushah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kedushah/Steinsaltz on Mishneh Torah, Forbidden Foods/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Forbidden Intercourse",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kedushah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kedushah/Steinsaltz on Mishneh Torah, Forbidden Intercourse/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Ritual Slaughter",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kedushah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kedushah/Steinsaltz on Mishneh Torah, Ritual Slaughter/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Agents and Partners",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kinyan"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kinyan/Steinsaltz on Mishneh Torah, Agents and Partners/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Neighbors",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kinyan"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kinyan/Steinsaltz on Mishneh Torah, Neighbors/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Ownerless Property and Gifts",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kinyan"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kinyan/Steinsaltz on Mishneh Torah, Ownerless Property and Gifts/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sales",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kinyan"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kinyan/Steinsaltz on Mishneh Torah, Sales/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Slaves",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Kinyan"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Kinyan/Steinsaltz on Mishneh Torah, Slaves/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Festival Offering",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Festival Offering/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Firstlings",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Firstlings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Offerings for Those with Incomplete Atonement",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Offerings for Those with Incomplete Atonement/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Offerings for Unintentional Transgressions",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Offerings for Unintentional Transgressions/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Paschal Offering",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Paschal Offering/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Substitution",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Korbanot"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Korbanot/Steinsaltz on Mishneh Torah, Substitution/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Foreign Worship and Customs of the Nations",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Madda"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Madda/Steinsaltz on Mishneh Torah, Foreign Worship and Customs of the Nations/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Foundations of the Torah",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Madda"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Madda/Steinsaltz on Mishneh Torah, Foundations of the Torah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Human Dispositions",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Madda"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Madda/Steinsaltz on Mishneh Torah, Human Dispositions/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Repentance",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Madda"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Madda/Steinsaltz on Mishneh Torah, Repentance/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Torah Study",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Madda"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Madda/Steinsaltz on Mishneh Torah, Torah Study/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Borrowing and Deposit",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Mishpatim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Mishpatim/Steinsaltz on Mishneh Torah, Borrowing and Deposit/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Creditor and Debtor",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Mishpatim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Mishpatim/Steinsaltz on Mishneh Torah, Creditor and Debtor/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Hiring",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Mishpatim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Mishpatim/Steinsaltz on Mishneh Torah, Hiring/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Inheritances",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Mishpatim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Mishpatim/Steinsaltz on Mishneh Torah, Inheritances/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Plaintiff and Defendant",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Mishpatim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Mishpatim/Steinsaltz on Mishneh Torah, Plaintiff and Defendant/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Divorce",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nashim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nashim/Steinsaltz on Mishneh Torah, Divorce/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Levirate Marriage and Release",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nashim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nashim/Steinsaltz on Mishneh Torah, Levirate Marriage and Release/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Marriage",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nashim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nashim/Steinsaltz on Mishneh Torah, Marriage/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Virgin Maiden",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nashim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nashim/Steinsaltz on Mishneh Torah, Virgin Maiden/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Woman Suspected of Infidelity",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nashim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nashim/Steinsaltz on Mishneh Torah, Woman Suspected of Infidelity/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Damages to Property",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nezikim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nezikim/Steinsaltz on Mishneh Torah, Damages to Property/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Murderer and the Preservation of Life",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nezikim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nezikim/Steinsaltz on Mishneh Torah, Murderer and the Preservation of Life/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, One Who Injures a Person or Property",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nezikim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nezikim/Steinsaltz on Mishneh Torah, One Who Injures a Person or Property/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Robbery and Lost Property",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nezikim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nezikim/Steinsaltz on Mishneh Torah, Robbery and Lost Property/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Theft",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Nezikim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Nezikim/Steinsaltz on Mishneh Torah, Theft/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Kings and Wars",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Shoftim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Shoftim/Steinsaltz on Mishneh Torah, Kings and Wars/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Mourning",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Shoftim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Shoftim/Steinsaltz on Mishneh Torah, Mourning/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Rebels",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Shoftim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Shoftim/Steinsaltz on Mishneh Torah, Rebels/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Testimony",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Shoftim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Shoftim/Steinsaltz on Mishneh Torah, Testimony/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Defilement by Leprosy",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Defilement by Leprosy/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Defilement by a Corpse",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Defilement by a Corpse/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Defilement of Foods",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Defilement of Foods/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Immersion Pools",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Immersion Pools/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Other Sources of Defilement",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Other Sources of Defilement/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Red Heifer",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Red Heifer/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Those Who Defile Bed or Seat",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Those Who Defile Bed or Seat/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Vessels",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Taharah"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Taharah/Steinsaltz on Mishneh Torah, Vessels/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Eruvin",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Eruvin/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Fasts",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Fasts/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Leavened and Unleavened Bread",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Leavened and Unleavened Bread/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Rest on a Holiday",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Rest on a Holiday/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Rest on the Tenth of Tishrei",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Rest on the Tenth of Tishrei/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sabbath",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Sabbath/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sanctification of the New Month",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Sanctification of the New Month/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Scroll of Esther and Hanukkah",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Scroll of Esther and Hanukkah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sheqel Dues",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Sheqel Dues/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Shofar, Sukkah and Lulav",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zemanim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zemanim/Steinsaltz on Mishneh Torah, Shofar, Sukkah and Lulav/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Diverse Species",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Diverse Species/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Gifts to the Poor",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Gifts to the Poor/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Heave Offerings",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Heave Offerings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Sabbatical Year and the Jubilee",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Sabbatical Year and the Jubilee/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Second Tithes and Fourth Year's Fruit",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Second Tithes and Fourth Year's Fruit/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Mishneh Torah, Tithes",
+   "categories": [
+    "Halakhah",
+    "Mishneh Torah",
+    "Commentary",
+    "Steinsaltz",
+    "Sefer Zeraim"
+   ],
+   "prefix": "json/Halakhah/Mishneh Torah/Commentary/Steinsaltz/Sefer Zeraim/Steinsaltz on Mishneh Torah, Tithes/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "The Early Prophets, by Everett Fox",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/The Early Prophets, by Everett Fox/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "The Five Books of Moses, by Everett Fox",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/The Five Books of Moses, by Everett Fox/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Amos",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Amos/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Ezekiel",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Ezekiel/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Habakkuk",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Habakkuk/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Haggai",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Haggai/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Hosea",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Hosea/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on I Kings",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on I Kings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on I Samuel",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on I Samuel/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on II Kings",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on II Kings/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on II Samuel",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on II Samuel/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Isaiah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Isaiah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Jeremiah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Jeremiah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Joel",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Joel/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Jonah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Jonah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Joshua",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Joshua/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Judges",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Judges/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Malachi",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Malachi/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Micah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Micah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Nahum",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Nahum/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Obadiah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Obadiah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Zechariah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Zechariah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Zephaniah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Prophets"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Prophets/Steinsaltz on Zephaniah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Deuteronomy",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Torah"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Torah/Steinsaltz on Deuteronomy/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Exodus",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Torah"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Torah/Steinsaltz on Exodus/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Leviticus",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Torah"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Torah/Steinsaltz on Leviticus/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Numbers",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Torah"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Torah/Steinsaltz on Numbers/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Daniel",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Daniel/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Ecclesiastes",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Ecclesiastes/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Esther",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Esther/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Ezra",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Ezra/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on I Chronicles",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on I Chronicles/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on II Chronicles",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on II Chronicles/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Job",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Job/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Lamentations",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Lamentations/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Nehemiah",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Nehemiah/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Proverbs",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Proverbs/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Psalms",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Psalms/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Ruth",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Ruth/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz on Song of Songs",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz",
+    "Writings"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Writings/Steinsaltz on Song of Songs/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Steinsaltz Introductions to Tanakh",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh",
+    "Steinsaltz"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/Steinsaltz/Steinsaltz Introductions to Tanakh/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "The Kehot Chumash; A Chasidic Commentary",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh"
+   ],
+   "prefix": "json/Tanakh/Modern Commentary on Tanakh/The Kehot Chumash; A Chasidic Commentary/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Jastrow",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/Jastrow/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Klein Dictionary",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/Klein Dictionary/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Sefer HaShorashim",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/Sefer HaShorashim/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Animadversions by Elias Levita on Sefer HaShorashim",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/Animadversions by Elias Levita on Sefer HaShorashim/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "A Lifetime Companion to the Laws of Jewish Family Life",
+   "categories": [
+    "Halakhah",
+    "Modern"
+   ],
+   "prefix": "json/Halakhah/Modern/A Lifetime Companion to the Laws of Jewish Family Life/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Standing Again at Sinai; Judaism from a Feminist Perspective",
+   "categories": [
+    "Jewish Thought",
+    "Modern"
+   ],
+   "prefix": "json/Jewish Thought/Modern/Standing Again at Sinai; Judaism from a Feminist Perspective/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Torah of the Mothers",
+   "categories": [
+    "Jewish Thought",
+    "Modern"
+   ],
+   "prefix": "json/Jewish Thought/Modern/Torah of the Mothers/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "A Dictionary of the Talmud",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/A Dictionary of the Talmud/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "BDB",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/BDB/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "BDB Aramaic",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "prefix": "json/Reference/Dictionary/BDB Aramaic/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Kovetz Yesodot VaChakirot",
+   "categories": [
+    "Reference",
+    "Encyclopedic Works"
+   ],
+   "prefix": "json/Reference/Encyclopedic Works/Kovetz Yesodot VaChakirot/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  },
+  {
+   "title": "Sheet",
+   "categories": [
+    "_unlisted"
+   ],
+   "prefix": "json/_unlisted/Sheet/",
+   "kind": "empty",
+   "reason": "export has no version: no file under the prefix and no path names the title",
+   "fault": false,
+   "evidence": [
+    "listing objects searched: 19865",
+    "paths under prefix: 0",
+    "paths naming the title: 0"
+   ],
+   "text_we_could_add": false
+  }
+ ],
+ "absent": [
+  {
+   "title": "Ben Yehuda Dictionary",
+   "categories": [
+    "Reference",
+    "Dictionary"
+   ],
+   "kind": "absent",
+   "is_collection": false,
+   "export_paths": 0,
+   "snapshot_paths": 0,
+   "evidence": [
+    "export paths naming the title: 0",
+    "snapshot paths naming the title: 0"
+   ],
+   "reason": "not in works.all.txt; no text in the export",
+   "text_we_could_add": false
+  },
+  {
+   "title": "Lindenbaum Center",
+   "categories": [
+    "Responsa",
+    "Modern"
+   ],
+   "kind": "absent",
+   "is_collection": true,
+   "export_paths": 0,
+   "snapshot_paths": 0,
+   "evidence": [
+    "export paths naming the title: 0",
+    "snapshot paths naming the title: 0"
+   ],
+   "reason": "table-of-contents collection node; no text of its own in the export",
+   "text_we_could_add": false
+  },
+  {
+   "title": "Machzor Yom Ha'atzmaut & Yom Yerushalyim",
+   "categories": [
+    "Liturgy",
+    "Other Liturgy Works"
+   ],
+   "kind": "absent",
+   "is_collection": true,
+   "export_paths": 0,
+   "snapshot_paths": 0,
+   "evidence": [
+    "export paths naming the title: 0",
+    "snapshot paths naming the title: 0"
+   ],
+   "reason": "table-of-contents collection node; no text of its own in the export",
+   "text_we_could_add": false
+  },
+  {
+   "title": "Minchah Chadashah",
+   "categories": [
+    "Reference",
+    "Encyclopedic Works"
+   ],
+   "kind": "absent",
+   "is_collection": true,
+   "export_paths": 0,
+   "snapshot_paths": 0,
+   "evidence": [
+    "export paths naming the title: 0",
+    "snapshot paths naming the title: 0"
+   ],
+   "reason": "table-of-contents collection node; no text of its own in the export",
+   "text_we_could_add": false
+  },
+  {
+   "title": "Nechama Leibowitz",
+   "categories": [
+    "Tanakh",
+    "Modern Commentary on Tanakh"
+   ],
+   "kind": "absent",
+   "is_collection": true,
+   "export_paths": 0,
+   "snapshot_paths": 0,
+   "evidence": [
+    "export paths naming the title: 0",
+    "snapshot paths naming the title: 0"
+   ],
+   "reason": "table-of-contents collection node; no text of its own in the export",
+   "text_we_could_add": false
+  }
+ ],
+ "work_without_toc_entry": [
+  "Sheet"
+ ]
+}

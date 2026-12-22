@@ -1,0 +1,24 @@
+{
+  "name": "sefaria-pageindex",
+  "version": "0.1.0",
+  "description": "Search the whole Sefaria library through its PageIndex trees, without vectors. A lead writes queries, Sonnet librarians pick places in the trees, Haiku readers quote them, and the answer is cited.",
+  "author": {"name": "Sefaria", "url": "https://github.com/Sefaria"},
+  "keywords": ["sefaria", "library", "research", "citations", "pageindex"],
+  "userConfig": {
+    "search_url": {
+      "type": "string",
+      "title": "Search service URL (HTTP mode)",
+      "description": "The /mcp URL of a hosted search service. Leave empty to run the search on this machine from the repository (stdio mode; needs uv and the downloaded library).",
+      "default": "",
+      "required": false
+    },
+    "search_token": {
+      "type": "string",
+      "title": "Search service token (HTTP mode)",
+      "description": "Bearer token of the hosted search service. Not used in stdio mode.",
+      "sensitive": true,
+      "default": "",
+      "required": false
+    }
+  }
+}

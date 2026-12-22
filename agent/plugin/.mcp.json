@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "search": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/search_server.py"],
+      "env": {
+        "SPI_SEARCH_URL": "${user_config.search_url}",
+        "SPI_SEARCH_TOKEN": "${user_config.search_token}"
+      }
+    }
+  }
+}
