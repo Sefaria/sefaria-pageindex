@@ -119,5 +119,4 @@ uv run pytest --ignore=tests/test_agent_live.py
 
 ## Licences
 
-See [NOTICE](NOTICE). The texts keep their own licences, some of them non-commercial. No licence has been chosen
-for the code yet.
+See [NOTICE](NOTICE). The texts keep their own licences, some of them non-commercial. The code is free to use under the [MIT licence](LICENSE).

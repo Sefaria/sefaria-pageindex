@@ -17,4 +17,4 @@ vendor/pageindex/ is a cut-down copy of PageIndex by VectifyAI (https://github.c
 licence, see vendor/pageindex/LICENSE; the pinned version and commit are in vendor/pageindex/PIN.
 
 Licence of this code
-No licence has been chosen yet.
+MIT, see LICENSE. It covers the code only, not the texts.
