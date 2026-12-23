@@ -187,7 +187,8 @@ class Service:
                                              category=category.strip("/") or None, kind=kind or None)
         pages = max(1, -(-total // size))
         if page > pages:
-            raise NotFound(f"page {page} of {pages} does not exist")
+            why = f"; only the best {total} matches are ranked" if capped else ""
+            raise NotFound(f"page {page} of {pages} does not exist{why}")
         keep = ("ref", "he_ref", "scope", "title", "category", "kind", "score")
         out = {"query": query, "page": page, "total": total, "more": page < pages,
                "hits": [dict({k: h[k] for k in keep}, sentence=h["snippet"]) for h in hits]}

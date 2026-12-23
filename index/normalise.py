@@ -109,14 +109,15 @@ def root_letters_cut(word: str) -> str:
     return "".join(c for c in ROOT_PREFIXES if c in cut)
 
 
-def query_forms(word: str) -> tuple:
+def query_forms(word: str, root: int = None) -> tuple:
     """(same, variants): the written forms of a query word that are matched whole, without stemming.
 
-    `same` is the word without its article, with the ה, ת and ות endings; `variants` are the plene and defective
-    spellings of those. Both carry every usual attached prefix. A spelling shorter than 4 letters is left out:
+    `same` is the word without its article (from `root` on, when the caller knows where the root starts), with the
+    ה, ת and ות endings; `variants` are the plene and defective spellings of those. Both carry every usual attached
+    prefix. A spelling shorter than 4 letters is left out:
     dropping a ו or י there makes another word (מצוה and מצה, שיטה and שטה)."""
-    base = word
-    while len(base) > MIN_LETTERS + 1 and base[0] in ARTICLES:
+    base = word[root or 0:]
+    while root is None and len(base) > MIN_LETTERS + 1 and base[0] in ARTICLES:
         base = base[1:]
     bases = [base]
     if base.endswith("ה") and len(base) > MIN_LETTERS:

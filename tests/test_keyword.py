@@ -232,8 +232,8 @@ def test_a_root_mem_ranks_the_word_above_its_bare_stem(roots):
 
 
 def test_a_page_with_only_another_spelling_never_passes_one_with_the_word(roots):
-    got = found(roots, "משכן")
-    assert "pledge" not in got or got.index("pledge") > max(got.index("tent"), got.index("tabernacle"))
+    # the word's own forms, then another spelling, then what only the stem matches
+    assert found(roots, "משכן") == ["tabernacle", "tent", "pledge", "neighbour", "on_neighbour"]
     as_written = {"plene", "late"} | {f"full{i}" for i in range(5)}
     assert set(found(roots, "שמיטה")[:len(as_written)]) == as_written
 
@@ -272,3 +272,25 @@ def test_a_word_the_corpus_does_not_hold_finds_nothing(roots):
 def test_a_page_and_its_size_start_at_one(roots, size, number):
     with pytest.raises(ValueError):
         kw.Searcher(roots[1]).page("שמטה", size, number)
+
+
+@pytest.mark.parametrize("query", ["דשמיטה", "שבשמיטה", "שהשמטה", "כשהשמטה"])
+def test_prefixes_before_a_root_shin_are_taken_off(roots, query):
+    assert sorted(found(roots, query)) == SHEMITA_LEAVES
+
+
+def test_every_own_form_is_matched_beyond_the_cap(roots, monkeypatch):
+    every = found(roots, "שמטה")
+    monkeypatch.setattr(kw, "MAX_FORMS", 1)
+    capped = found(roots, "שמטה")
+    own = {"article", "plural"} | {f"art{i}" for i in range(5)}
+    assert own <= set(capped) <= set(every)
+
+
+def test_the_forms_of_a_word_are_looked_up_once_per_searcher(roots, monkeypatch):
+    calls, real = [], kw.nz.query_forms
+    monkeypatch.setattr(kw.nz, "query_forms", lambda *a: calls.append(a[0]) or real(*a))
+    searcher = kw.Searcher(roots[1])
+    first = searcher.search("שמטה")
+    assert searcher.search("שמטה") == first and len(calls) == 1
+    assert kw.Searcher(roots[1]).search("שמטה") == first and len(calls) == 2
