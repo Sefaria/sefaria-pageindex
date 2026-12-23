@@ -41,10 +41,9 @@ the text: the original first (Hebrew or Aramaic in nearly every book), then a tr
 - **Notes**: 98,552 tree nodes carry a catalogue note. `notes.jsonl` holds 103,223 notes, one per line, with the
   fields `ref`, `note`, `level` and `work` (several notes can share a ref). The notes are not reviewed either.
 - **An answer must quote the source text.** A summary or a note is never a source.
-- Measured results are in [reports/acceptance.md](reports/acceptance.md): known-phrase search finds the passage in
-  the top 10 for 98.1% of 6,435 works; routing puts a right scope among the candidates for 55 of 60 questions
-  (Hebrew 26 of 30, English 29 of 30). These were measured on the maintainers' build before most summaries were
-  added, and were not measured again on these archives.
+- Measured on release v0.2.0 with `scripts/accept.py`: known-phrase search finds the passage in the top 10 for 98.1% of
+  6,465 works; routing puts a right scope among the candidates for 56 of 60 questions (Hebrew 27 of 30, English 29 of
+  30). [reports/acceptance.md](reports/acceptance.md) explains the checks and holds the first run.
 - **Which version is the main text:** the original, in the version Sefaria shows first among its primary ones, never a
   machine translation. [config/main-text.json](config/main-text.json) lists the corrections and the accepted
   exceptions with their reasons. `python scripts/main_text.py check` compares every work that has one chosen
