@@ -19,6 +19,10 @@ BOOKS = {  # slug: (title, author, passages)
     "code-b": ("Big Code, Part B", "Codifier", ["דין הגלגול במועד"] * 4),
     "code-c": ("Big Code, Part C", "Codifier", ["דין הגלגול ביובל"] * 4),
     "letters": ("Letters", "Codifier", ["אגרת על הגלגול"]),
+    "vast": ("Vast Book", "Triple", ["הגלגול והנשמה"] * 9),
+    "wide": ("Wide Book", "Triple", ["הגלגול והנשמה"] * 9),
+    "slim": ("Slim Book", "Triple", ["דברים רבים ושונים על ענין הגלגול בספר הזה", "ועוד דברים אחרים על הגלגול"]),
+    "triple": ("Triple Book", "Triple", ["ספר השאלה"]),
     "lonely": ("Lonely Book", "Only One", ["הגלגול בספר יחיד"]),
 }
 
@@ -101,3 +105,19 @@ def test_a_very_long_book_does_not_hide_a_short_one(service, monkeypatch):
 def test_places_left_over_go_to_the_next_best_hits(service):
     hits = service.call("other_works", {"work": "Letters", "queries": ["גלגול"]})["hits"]
     assert len(hits) == author.MAX_HITS and all(h["title"].startswith("Big Code") for h in hits)
+
+
+def test_two_very_long_books_do_not_hide_a_third(service, monkeypatch):
+    monkeypatch.setattr(author, "POOL", 6)
+    hits = service.call("other_works", {"work": "triple", "queries": ["הגלגול והנשמה"]})["hits"]
+    titles = [h["title"] for h in hits]
+    assert titles.count("Slim Book") == 2 and len({h["ref"] for h in hits}) == len(hits)
+    assert {titles[:8].count(t) for t in ("Vast Book", "Wide Book")} == {author.PER_BOOK}
+
+
+def test_one_search_is_enough_when_no_pool_is_full(service, monkeypatch):
+    asked = []
+    real = type(service.lib.searcher).page
+    monkeypatch.setattr(type(service.lib.searcher), "page", lambda self, q, *a, **k: asked.append(q) or real(self, q, *a, **k))
+    service.call("other_works", {"work": "asked", "queries": ["גלגול", "נשמה"]})
+    assert asked == ["גלגול", "נשמה"]

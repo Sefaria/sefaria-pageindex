@@ -1,10 +1,13 @@
 """other_works: the best passages in the other works by the author of one work. Found by the index alone, no model."""
+import collections
+
 from index import keyword as kw
 from search.library import NotFound
 
 PER_BOOK = 3          # so that one long book does not hide the others
 MAX_HITS = 12         # what one reader opens in a turn or two
 POOL = 100            # hits of one query that are looked at
+ROUNDS = 4            # searches, each without the books that have their places: long books can fill several pools
 MAX_QUERIES = 6
 QUERY_CHARS = 400
 
@@ -18,15 +21,16 @@ def _book(title: str) -> str:
     return title.split(",")[0]
 
 
-def _search(lib, queries: list, authors: list, skip: list) -> list:
-    """The hits of all queries, by reciprocal rank."""
-    scores, found = {}, {}
+def _search(lib, queries: list, authors: list, skip: list) -> tuple:
+    """(the hits of all queries by reciprocal rank, whether a query found more than its pool holds)."""
+    scores, found, full = {}, {}, False
     for query in queries:
         hits, _, _ = lib.searcher.page(query, POOL, author=authors, not_work=skip, kind="leaf")
+        full = full or len(hits) == POOL
         for rank, hit in enumerate(hits):
             scores[hit["ref"]] = scores.get(hit["ref"], 0) + 1 / (60 + rank)
             found.setdefault(hit["ref"], hit)
-    return [found[ref] for ref in sorted(scores, key=lambda r: -scores[r])]
+    return [found[ref] for ref in sorted(scores, key=lambda r: -scores[r])], full
 
 
 def other_works(lib, slug: str, queries: list) -> dict:
@@ -48,16 +52,17 @@ def other_works(lib, slug: str, queries: list) -> dict:
     def book(hit):
         return _book(works[hit["work"]]["en_title"]) if hit["work"] in works else hit["work"]
 
-    authors, skip = sorted(set(others)), [slug]
-    ranked = _search(lib, queries, authors, skip)
-    books = {book(h) for h in ranked}
-    if len(ranked) >= POOL:                 # a very long book can fill the pool: look once more without what came up
-        skip += [s for s, c in works.items() if names & _names(c.get("author")) and _book(c["en_title"]) in books]
-        ranked += _search(lib, queries, authors, skip)
-    first, rest, taken = [], [], {}
-    for hit in ranked:
-        taken[book(hit)] = taken.get(book(hit), 0) + 1
-        (first if taken[book(hit)] <= PER_BOOK else rest).append(hit)
+    first, rest, taken, seen, skip = [], [], collections.Counter(), set(), [slug]
+    for _ in range(ROUNDS):
+        hits, full = _search(lib, queries, sorted(set(others)), skip)
+        for hit in hits:
+            if hit["ref"] not in seen:
+                seen.add(hit["ref"])
+                taken[book(hit)] += 1
+                (first if taken[book(hit)] <= PER_BOOK else rest).append(hit)
+        if not full or len(first) >= MAX_HITS:
+            break
+        skip = [slug] + [s for s, c in works.items() if taken[_book(c["en_title"])] >= PER_BOOK]
     # every book its places first, then the next best, best first within each
     out["hits"] = [{"ref": h["ref"], "he_ref": h["he_ref"], "title": h["title"], "sentence": h["snippet"]}
                    for h in (first + rest)[:MAX_HITS]]
