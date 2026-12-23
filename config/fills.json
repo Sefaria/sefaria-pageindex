@@ -1,9 +1,12 @@
 {
 "export": "2026-11-30T23:37:23.065078",
 "files": {
+"json/Chasidut/Early Works/Peri HaAretz/Hebrew/Pri Haaretz, Kopyst 1814.json": "67750384c41afe6c1dc43f64c9bebaa0b958b722377971cbe4a1a6d1397fa9dc",
 "json/Halakhah/Commentary/Binat Adam/Hebrew/merged.json": "396aec369126c9cef9985c3a19fcb850bc49547ec8a53ae15a2f42f2c7369a3b",
 "json/Halakhah/Commentary/Chayei Adam/Nishmat Adam/Hebrew/merged.json": "d5bd5ffd7c74dbf95109ba3190695ffa31e28d3ab1990114bcfd064dad4f89bc",
 "json/Halakhah/Commentary/Publisher's Haggahot on Sefer HaParnas/Hebrew/merged.json": "7b0bcc1c436110ae510487031f373238e63b98f2f5f496244d77d93057920890",
+"json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Positive Mitzvot/Hebrew/Wikisource Mishneh Torah.json": "9377b46b092a001f8967335598e31a5f2891bafdc35ac0fa1918fe16bd96af68",
+"json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Transmission of the Oral Law/Hebrew/Wikisource Mishneh Torah.json": "153f4a4f4ee3739328c01b54e7fe0a2184c91c566e2553aea1aadade986ab34f",
 "json/Halakhah/Modern/Peninei Halakhah/Peninei Halakhah, Emunah Umitzvoteha/Hebrew/merged.json": "cb384e64dbecd8c885f404dcf6b9f2586f1a80d9212314ca719256c2b879685b",
 "json/Halakhah/Modern/Peninei Halakhah/Peninei Halakhah, Giyur/Hebrew/merged.json": "45c7ea5285dc745886029722e75b6c3e6aeca2d3a493827a752fce9bf5d204d1",
 "json/Halakhah/Modern/She Is Life; Halakha and Women at Life's Crossroads/Hebrew/merged.json": "eec74eb8c1cb333cf547924bd8aab492fca12f0c338504e3c6009ba64b5c32f4",
@@ -21,10 +24,18 @@
 "json/Jewish Thought/Modern/Ali Be'er on Revealment and Concealment in Language/Hebrew/merged.json": "8c3c18f9b8f0e418c9bc7fc67a6a77681272e21e6f9f80d611d6e5a860c22461",
 "json/Jewish Thought/Modern/Bein HaShitin on Halakhah and Aggadah/Hebrew/merged.json": "9033388874cfcf7111da23f2f7b4d949313148d5f398e973e4f17d4393fd6496",
 "json/Jewish Thought/Modern/Commentaries on Revealment and Concealment in Language/Hebrew/merged.json": "987862ed24a84611546e14a92f57a778fc846882c887a1011643b71d7d32db7a",
+"json/Jewish Thought/Modern/Eliezer Berkovits/What is the Talmud/English/Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de].json": "9347a6c689f107aefeb03317035b9719297d993c58c245a04332bf890660a9b1",
 "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Celebrating Life; Finding Happiness in Unexpected Places/Hebrew/merged.json": "5a16de89d6748c2fa94e676bae9b9cf24ec1f8f65d0ab4f22941257177ddc1a8",
+"json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/English/Maggid Books, 2017.json": "931a314a3042fc7acb586145c5078da5997c13c26c7dd6501a325cbcb133cfd1",
+"json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/Hebrew/merged.json": "33b98ec7a66bba66c6b89bd8eaa72287a0f115969bc568d66b76d9894cff3d9d",
 "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ten Paths to God/Hebrew/merged.json": "763d6bf12f2ff51e341a8a95d8b9845c7d63e8031eadfdaa8aba7ca1ee68f2dd",
 "json/Jewish Thought/Modern/Rav Kook/Commentary on Selected Paragraphs of Arpilei Tohar/English/merged.json": "5981b2a84c9b6b3998503f0876fcaa0192e07cc10be2897f636577f9cdf91cc8",
 "json/Jewish Thought/Modern/Rav Kook/Footnotes on Orot/Hebrew/merged.json": "9cffe08360cd3ae95c115541aeade3ad693c49347a3eb1a7c19c698c9cb6e9a6",
+"json/Jewish Thought/Rishonim/Eight Chapters/Hebrew/The Eight Chapters of Maimonides on Ethics, by Joseph I Gorfinkle.json": "15a0420121828eea15161acd362a0b8a7a71e5a62190e308bf8cba1d4f62e787",
+"json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/Hebrew/Selichot Nusach Lita -- Wikisource.json": "6dcaf489ffdf23aca56b3c6ad8e25eb919b8e04c2dbc374d5f9a709abf24e53b",
+"json/Liturgy/High Holidays/Unetaneh Tokef/Hebrew/מבוססים על המחזור של קורן בהגהותיו ובביאוריו של דניאל גולדשמידט .json": "a95237b5b5550f1d009a10bbbcda9e1b30256e8805312c9706ed55a036da7d56",
+"json/Liturgy/Other Liturgy Works/Birkat Hamazon/Hebrew/Birkat Hamazon -- Ashkenaz.json": "c0e7212d53cb77d7df7ae870d84533914284087e3627f7f90fcb11d7a933b322",
+"json/Liturgy/Piyutim/Yedid Nefesh/Hebrew/Original version.json": "d06e854eadcd22e2001217dcf21cbcf57152da144f475b195edbb2b11f27ca24",
 "json/Midrash/Aggadah/Buber footnotes on Midrash Mishlei/Hebrew/merged.json": "5b67ff5fa87e8636ff2a36a994ee1372f42063a74015ba5fe404bb415c178126",
 "json/Midrash/Aggadah/Notes and Corrections on Midrash Aggadah/Hebrew/merged.json": "23d0924e89087fcde1ec50aabddd441cac57ac27ef304bb3900c07d8c615dc39",
 "json/Midrash/Halakhah/Footnotes on Mekhilta DeRabbi Shimon Ben Yochai/Hebrew/merged.json": "e0fd38710139d7bc2e1081fa6dd965cbe5faa159ae0ca48d4c9e8148370f8d28",
@@ -32,8 +43,24 @@
 "json/Musar/Acharonim/Ma'amar Tzipita LeYeshuah/English/merged.json": "8c6068ea89bdce7d240acae649eb1d6df9c19219849a96aa6747906d1fc7bb30",
 "json/Musar/Acharonim/Ma'amar Tzipita LeYeshuah/Hebrew/merged.json": "cb6be2c7417e148e65751d2593c682f4063e658903e00629e70c43f07c8e89b1",
 "json/Responsa/Rishonim/Rashba/Footnotes on Teshuvot haRashba Meyuchas LehaRamban/Hebrew/merged.json": "d047dd5c3fe547ea4ab0b3e5baffc6bf79dc90ff6d4ee254aa63971f8cdf38d4",
+"json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/Yemei am olam, trans. Kalman Schulman. Vilna, 1886.json": "97d0a3cc35ec01c733690f714a6fa8fdb6ce83e135dc09de97b1c5270fa1ad5a",
+"json/Talmud/Bavli/Minor Tractates/Avot DeRabbi Natan/Hebrew/Talmud Bavli, Vilna 1883 ed..json": "26f1c942869195fa62dc37345ba73a826bee2ecf014f96abc9453be53840b45b",
 "json/Talmud/Bavli/Modern Commentary on Talmud/Abraham Cohen Footnotes to the English Translation of Masechet Berakhot/English/merged.json": "2c324f7d1de358e83e001f01a41cbb5ea7e2d969a12e0d386e45b5778b08ce52",
-"json/Tanakh/Modern Commentary on Tanakh/Footnotes to Kohelet by Bruce Heitler/English/merged.json": "519d6d81a5874960d180ac1ad1769dd37d37eeffa4a52c2354c10675361d9525"
+"json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/Hebrew/Gerlitz edition, published by Oraita.json": "4bbaea23d77aa41af5719eb724125839b4314b63493415025363b9700b08a5f6",
+"json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shabbat/Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json": "5f17489e6e60dd050aac9c95989e587638faaa6680fdfeb73f798b18d0da427e",
+"json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shekalim/Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json": "704e5a4488435814633d9bdd3e76e91d426dd28e7c99ddd432108fa07a97cfb2",
+"json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/Hebrew/On Your Way.json": "04c3321ea9476ff2121fed828c217feb4db24519c606dba2e10d7f9287b9bcd6",
+"json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de].json": "578587381e24ac7cd50ae12f33ed0791bc8fead81f6cf54ad296c1d0bf720274",
+"json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989.json": "ee23389305374261d5561f2eb99888a06c0c5fb116492a48e0417169850ae1ad",
+"json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/Hebrew/Vilna, 1895.json": "ada826154e2131b7d21a7ec513d6f45bd6792b6d833c5ecaaba8a3fb5a45d4ce",
+"json/Tanakh/Modern Commentary on Tanakh/Footnotes to Kohelet by Bruce Heitler/English/merged.json": "519d6d81a5874960d180ac1ad1769dd37d37eeffa4a52c2354c10675361d9525",
+"json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/English/OU Press, The Rabbi Sacks Legacy, Maggid Books, 2022.json": "48a6fd9a43572e4957eba0b2bce70a64b92845f23d389d29ae11f529ecdd8bfa",
+"json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/Hebrew/merged.json": "e46256db201567cad937179b597b104ebb38ca70bb08ef617d344d1e744a1094",
+"json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/English/The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020.json": "fc953e11ead73de3c1e570562f325f011c8c8b1b96570f94b60098c88141ed97",
+"json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/Hebrew/merged.json": "8eb5a4e286fd59eb6a1d37f696631fa1b200c1bb75efe12077b289048603080c",
+"json/Tanakh/Rishonim on Tanakh/Rabbeinu Bahya/Rabbeinu Bahya/Hebrew/Sefaria Vocalized Edition.json": "b35a36338512f30748c1aab85529af42892f57070aa457e33ca02be1bbcebdcd",
+"json/Tanakh/Rishonim on Tanakh/Rashi/Prophets/Rashi on I Kings/Hebrew/The Metsudah Tanach series, Lakewood, N.J .json": "a7af0ed83fc2975bc62b934869b289265ec7cb42378fbf1539238d210cc7a1a8",
+"json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/Hebrew/Tosefta Menahot - Machon Mamre.json": "74a38458a24031660ef522bed966adff580ab39b7bb1ca247677b7956556e049"
 },
 "works": {
 "Abarbanel on Ezekiel": {
@@ -159,6 +186,20 @@
 "path": "json/Second Temple/Apocrypha/Ben Sira/Hebrew/merged.json",
 "sha256": "34bc6d9882c333cfe1804c2df2c0dba9312ea797efec9ecf21bfc916da7e827f"
 }
+},
+"Birkat Hamazon": {
+"hebrew": [
+{
+"path": "json/Liturgy/Other Liturgy Works/Birkat Hamazon/Hebrew/Brit Mila Additions .json",
+"sha256": "de1246e70758af07f039cf186fa794adc2bdf9ef06fc3a921be845798c50b5bb",
+"version": "Brit Mila Additions "
+},
+{
+"path": "json/Liturgy/Other Liturgy Works/Birkat Hamazon/Hebrew/Sheva Brachot.json",
+"sha256": "cdd047aacd79f58bc728915c451902e93c636a1a64aacf13e000bf717c59050d",
+"version": "Sheva Brachot"
+}
+]
 },
 "Book of Judith": {
 "hebrew": {
@@ -314,12 +355,6 @@
 "hebrew": {
 "path": "json/Talmud/Yerushalmi/Seder Tahorot/Jerusalem Talmud Niddah/Hebrew/merged.json",
 "sha256": "622c75aa52b51f9887a397e061779b2a316b5a921ea5d78cd63a755455169088"
-}
-},
-"Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible": {
-"hebrew": {
-"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/Hebrew/merged.json",
-"sha256": "8eb5a4e286fd59eb6a1d37f696631fa1b200c1bb75efe12077b289048603080c"
 }
 },
 "Kaf HaChayim on Shulchan Arukh, Orach Chayim": {
@@ -484,12 +519,6 @@
 "sha256": "be5e57a9067e6dfb4a4ce351405f6f6289f0e959ebd5de16df255ab9c64883af"
 }
 },
-"Metzudat David on II Kings": {
-"hebrew": {
-"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/Hebrew/merged.json",
-"sha256": "6ac88f9bebd8725c5cca48014588c696e6f3ac4f548d8e848c87c87964ddcdbe"
-}
-},
 "Midrash Tanchuma": {
 "hebrew": {
 "path": "json/Midrash/Aggadah/Midrash Tanchuma/Hebrew/merged.json",
@@ -646,12 +675,6 @@
 "sha256": "0898b6b96a3f6f07268016601a055173fddbff92ebb193f5f288c3decdb8f886"
 }
 },
-"Rashba on Gittin": {
-"hebrew": {
-"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/Hebrew/merged.json",
-"sha256": "e5c9d6a62f528cf5a1358e2eb492256c99a41eb46897a6bc1f6f5f4a3c2827f4"
-}
-},
 "Rashbam on Genesis": {
 "hebrew": {
 "path": "json/Tanakh/Rishonim on Tanakh/Rashbam/Torah/Rashbam on Genesis/Hebrew/merged.json",
@@ -692,6 +715,12 @@
 "hebrew": {
 "path": "json/Tanakh/Rishonim on Tanakh/Rashi/Torah/Rashi on Genesis/Hebrew/merged.json",
 "sha256": "43e996af92ad0c0848efff43c9ce6d7059b012e1a7fc542ec04e0d1aa6029d2f"
+}
+},
+"Rashi on I Kings": {
+"hebrew": {
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Prophets/Rashi on I Kings/Hebrew/merged.json",
+"sha256": "f530217efc0fe8634fdcefebab3f079ed548fb57e4b3034a8fd82a984dbb0be1"
 }
 },
 "Rashi on Leviticus": {
@@ -752,12 +781,6 @@
 "hebrew": {
 "path": "json/Chasidut/Breslov/Sefer HaMiddot/Hebrew/merged.json",
 "sha256": "d21b52ccab5c3af05456f3f423af437b2306e468c050fa5c475303b4e9239fa7"
-}
-},
-"Selichot Nusach Ashkenaz Lita": {
-"hebrew": {
-"path": "json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/Hebrew/merged.json",
-"sha256": "886bb1f4bd28807d59e57f4915b5e82d8505c6eee82f9abf133c617cb83f7bdb"
 }
 },
 "Sha'arei Teshuvah": {
@@ -899,10 +922,18 @@
 }
 },
 "The Antiquities of the Jews": {
-"hebrew": {
-"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/merged.json",
-"sha256": "24b74731a88e65aa7d677ccfd88db665d1ed740f5775ac6be2c2dead94679d6f"
+"hebrew": [
+{
+"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/קדמניות היהודים, תרגום קלמן שולמן.json",
+"sha256": "6364a303392dc5282b8fcc3ec0065cfa5946ed0bd64e6cacc9aae4bddcb25d79",
+"version": "קדמניות היהודים, תרגום קלמן שולמן"
+},
+{
+"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/מעובד מהתרגום של צ. ה. פיליפובסקי, בתשלום יוחסין.json",
+"sha256": "48361bb2d69c050bd4448431c161994ba72920e185c5dc5e9aecb86f0b54e979",
+"version": "מעובד מהתרגום של צ. ה. פיליפובסקי, בתשלום יוחסין"
 }
+]
 },
 "The Wars of God": {
 "hebrew": {
@@ -982,22 +1013,10 @@
 "sha256": "e0c44f27fa006c878268d1531627142adf3255bf3d56622859f205aac2194b2c"
 }
 },
-"Tosefta Menachot": {
-"hebrew": {
-"path": "json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/Hebrew/merged.json",
-"sha256": "d5cce68aae54ee6059ea46c952cfbd26a1892f09ce03957858235f40bd04da2d"
-}
-},
 "Tur": {
 "hebrew": {
 "path": "json/Halakhah/Tur/Tur/Hebrew/merged.json",
 "sha256": "201f9bd13c3d65daee521ea7de5ee796e5c92efa89889bd56ce2bef5f1172433"
-}
-},
-"Tze'enah Ure'enah": {
-"hebrew": {
-"path": "json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/Hebrew/merged.json",
-"sha256": "b08a72f3be933215e49553b997aa8b254ff42c98de6973b60073f37269641036"
 }
 },
 "Urim VeTumim, Tumim": {

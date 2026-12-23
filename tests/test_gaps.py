@@ -302,3 +302,14 @@ def test_a_live_swap_refuses_a_held_lock_and_holds_all_of_them(world, tmp_path, 
     monkeypatch.setattr(sw, "swap", spy)
     assert sw.main(args) == 0
     assert seen == [False] * 2 and all(free(p) for p in paths)
+
+
+def test_swap_takes_a_work_whose_words_stay_and_whose_version_changes(world):
+    side = f"{world['slug']}.sidecar.jsonl"
+    for p in world["staging"].iterdir():
+        p.write_bytes((world["data"] / "scopes" / p.name).read_bytes())
+    assert sw.swap(world["data"], world["staging"], world["backup"], dry_run=True)["works"] == 0
+    text = (world["staging"] / side).read_text(encoding="utf-8")
+    (world["staging"] / side).write_text(text.replace('"he_version": "v"', '"he_version": "w"'), encoding="utf-8")
+    t = sw.swap(world["data"], world["staging"], world["backup"], dry_run=True)
+    assert (t["works"], t["summaries_kept"], t["summaries_invalidated"]) == (1, 2, 0)

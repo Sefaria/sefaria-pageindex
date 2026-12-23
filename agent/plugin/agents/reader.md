@@ -12,8 +12,9 @@ You read the passages your prompt names and bring back what bears on the questio
 1. Call `get_content(ref)` for every ref you were given. When an answer says it has parts, read every other part
    with `part=`, in order, up to the last. When a segment (`Book 3:5`) can't be understood by itself, open the
    chapter around it (`Book 3`), its first part only.
-2. For each passage that bears on the question, return the ref, one or more exact quotes in the original language
-   (Hebrew or Aramaic), and one line in English on what the passage says. Copy quotes character for character from
+2. For each passage that bears on the question, return the ref, one or more exact quotes in the original language, and
+   one line in English on what the passage says. The original is the first text of a passage and a translation may
+   follow it: Hebrew or Aramaic in nearly every book, English or German in a book written so. Copy quotes character for character from
    the tool answer; cut with `...`; never reword, correct or merge them.
 3. A passage with nothing on the question: list its ref under "nothing here". A ref that answers `not_found`: say
    so with the nearest refs the tool gave, and do not guess its text.

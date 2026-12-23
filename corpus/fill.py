@@ -8,6 +8,9 @@ cleaning) at that index path. Two cases are refused and counted, because filling
 
 The merged files are cached outside the snapshot (CACHE/<bucket path>) and pinned by sha256 in config/fills.json,
 which the generator reads; a work that is not listed there is generated exactly as before.
+
+Merged can hold a version that must not be a source (a machine translation). Such a work lists the versions that may
+fill it, in order, as [{path, sha256, version}, ...] in place of the one merged file.
 """
 import json
 import os
@@ -42,7 +45,19 @@ def load_fills(path=None) -> dict:
 
 
 class Filled(str):
-    """A segment taken from merged (survives cleaning in gen.flatten, so the leaf can record its source)."""
+    """A segment taken from another version (survives cleaning in gen.flatten, so the leaf can record its source)."""
+    version = "merged"
+
+    @classmethod
+    def of(cls, text, version):
+        out = cls(text)
+        out.version = version
+        return out
+
+
+def pins(entry) -> list:
+    """The files that fill one language of a work, in order: one {path, sha256[, version]} or a list of them."""
+    return entry if isinstance(entry, list) else [entry]
 
 
 _NIKKUD = re.compile("[֑-ׇ]")
@@ -86,8 +101,9 @@ def _section(path: tuple) -> tuple:
 
 
 class _Filler:
-    def __init__(self, chosen, clean):
+    def __init__(self, chosen, clean, version="merged"):
         self.clean = clean
+        self.version = version
         self.have = flat(chosen, clean)
         self.words = {}
         self.cache = {}
@@ -123,7 +139,7 @@ class _Filler:
                     return None
         self.stats["added"] += 1
         self.added.append(path)
-        return Filled(value)
+        return Filled.of(value, self.version)
 
     def merge(self, chosen, merged, path=()):
         if isinstance(merged, str):
@@ -167,11 +183,11 @@ class _Filler:
                 self.refused.append((p, "mismatch"))
 
 
-def fill(chosen, merged, clean):
+def fill(chosen, merged, clean, version="merged"):
     """(filled text, stats {added, mismatch, duplicate}, added paths, refused [(path, why)]).
 
     When nothing is added the chosen object itself is returned."""
-    f = _Filler(chosen, clean)
+    f = _Filler(chosen, clean, version)
     if merged is None:
         return chosen, f.stats, [], []
     out = f.merge(chosen, merged)

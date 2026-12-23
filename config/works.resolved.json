@@ -2689,8 +2689,8 @@
 "prefix": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Transmission of the Oral Law/",
 "core": true,
 "hebrew": {
-"versionTitle": "Mechon Mamre Mishneh Torah",
-"path": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Transmission of the Oral Law/Hebrew/Mechon Mamre Mishneh Torah.json",
+"versionTitle": "Wikisource Mishneh Torah",
+"path": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Transmission of the Oral Law/Hebrew/Wikisource Mishneh Torah.json",
 "source": "pinned",
 "exists": true
 },
@@ -2709,8 +2709,8 @@
 "prefix": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Positive Mitzvot/",
 "core": true,
 "hebrew": {
-"versionTitle": "Mechon-mamre Mishneh Torah",
-"path": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Positive Mitzvot/Hebrew/Mechon-mamre Mishneh Torah.json",
+"versionTitle": "Wikisource Mishneh Torah",
+"path": "json/Halakhah/Mishneh Torah/Introduction/Mishneh Torah, Positive Mitzvot/Hebrew/Wikisource Mishneh Torah.json",
 "source": "pinned",
 "exists": true
 },
@@ -22591,8 +22591,8 @@
 "prefix": "json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/",
 "core": true,
 "hebrew": {
-"versionTitle": "Chidushei HaRashba. Warsaw 1883.",
-"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/Hebrew/Chidushei HaRashba. Warsaw 1883..json",
+"versionTitle": "Gerlitz edition, published by Oraita",
+"path": "json/Talmud/Bavli/Rishonim on Talmud/Rashba/Seder Nashim/Rashba on Gittin/Hebrew/Gerlitz edition, published by Oraita.json",
 "source": "pinned",
 "exists": true
 },
@@ -98746,8 +98746,8 @@
 "prefix": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/",
 "core": true,
 "hebrew": {
-"versionTitle": "On Your Way ",
-"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/Hebrew/On Your Way .json",
+"versionTitle": "On Your Way",
+"path": "json/Tanakh/Acharonim on Tanakh/Metzudat David/Prophets/Metzudat David on II Kings/Hebrew/On Your Way.json",
 "source": "pinned",
 "exists": true
 },
@@ -101107,8 +101107,8 @@
 "prefix": "json/Tanakh/Rishonim on Tanakh/Rabbeinu Bahya/Rabbeinu Bahya/",
 "core": true,
 "hebrew": {
-"versionTitle": "Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878",
-"path": "json/Tanakh/Rishonim on Tanakh/Rabbeinu Bahya/Rabbeinu Bahya/Hebrew/Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878.json",
+"versionTitle": "Sefaria Vocalized Edition",
+"path": "json/Tanakh/Rishonim on Tanakh/Rabbeinu Bahya/Rabbeinu Bahya/Hebrew/Sefaria Vocalized Edition.json",
 "source": "pinned",
 "exists": true
 },
@@ -102455,8 +102455,8 @@
 "prefix": "json/Tanakh/Rishonim on Tanakh/Rashi/Prophets/Rashi on I Kings/",
 "core": true,
 "hebrew": {
-"versionTitle": "On Your Way -- new",
-"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Prophets/Rashi on I Kings/Hebrew/On Your Way -- new.json",
+"versionTitle": "The Metsudah Tanach series, Lakewood, N.J ",
+"path": "json/Tanakh/Rishonim on Tanakh/Rashi/Prophets/Rashi on I Kings/Hebrew/The Metsudah Tanach series, Lakewood, N.J .json",
 "source": "pinned",
 "exists": true
 },
@@ -103188,14 +103188,17 @@
 "prefix": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/",
 "core": true,
 "hebrew": {
-"versionTitle": "try hebrew",
-"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/Hebrew/try hebrew.json",
+"versionTitle": "Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de]",
+"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de].json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "de"
 },
 "english": {
-"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/merged.json",
-"source": "merged"
+"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989.json",
+"source": "pinned",
+"versionTitle": "The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989",
+"lang": "en"
 }
 },
 {
@@ -106181,8 +106184,8 @@
 "prefix": "json/Talmud/Bavli/Minor Tractates/Avot DeRabbi Natan/",
 "core": true,
 "hebrew": {
-"versionTitle": "Schechter edition, Recension A, Vienna, 1887",
-"path": "json/Talmud/Bavli/Minor Tractates/Avot DeRabbi Natan/Hebrew/Schechter edition, Recension A, Vienna, 1887.json",
+"versionTitle": "Talmud Bavli, Vilna 1883 ed.",
+"path": "json/Talmud/Bavli/Minor Tractates/Avot DeRabbi Natan/Hebrew/Talmud Bavli, Vilna 1883 ed..json",
 "source": "pinned",
 "exists": true
 },
@@ -106831,8 +106834,8 @@
 "prefix": "json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/",
 "core": true,
 "hebrew": {
-"versionTitle": "AI-assisted translation",
-"path": "json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/Hebrew/AI-assisted translation.json",
+"versionTitle": "Vilna, 1895",
+"path": "json/Tanakh/Acharonim on Tanakh/Tze'enah Ure'enah/Hebrew/Vilna, 1895.json",
 "source": "pinned",
 "exists": true
 },
@@ -107240,14 +107243,16 @@
 "prefix": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/",
 "core": true,
 "hebrew": {
-"versionTitle": "Ani Ma'amin, trans. by Tsur Ehrlich, Maggid Books, 2024",
-"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/Hebrew/Ani Ma'amin, trans. by Tsur Ehrlich, Maggid Books, 2024.json",
+"versionTitle": "OU Press, The Rabbi Sacks Legacy, Maggid Books, 2022",
+"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/English/OU Press, The Rabbi Sacks Legacy, Maggid Books, 2022.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/English/merged.json",
-"source": "merged"
+"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/I Believe; A Weekly Reading of the Jewish Bible/Hebrew/merged.json",
+"source": "merged",
+"lang": "he"
 }
 },
 {
@@ -107260,14 +107265,16 @@
 "prefix": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/",
 "core": true,
 "hebrew": {
-"versionTitle": "Sefaria Community Translation [he]",
-"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/Hebrew/Sefaria Community Translation [he].json",
+"versionTitle": "The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020",
+"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/English/The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/English/merged.json",
-"source": "merged"
+"path": "json/Tanakh/Modern Commentary on Tanakh/Jonathan Sacks/Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible/Hebrew/merged.json",
+"source": "merged",
+"lang": "he"
 }
 },
 {
@@ -107775,8 +107782,8 @@
 "prefix": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shabbat/",
 "core": false,
 "hebrew": {
-"versionTitle": "Mechon-Mamre",
-"path": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shabbat/Hebrew/Mechon-Mamre.json",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"path": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shabbat/Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json",
 "source": "pinned",
 "exists": true
 },
@@ -107855,8 +107862,8 @@
 "prefix": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shekalim/",
 "core": false,
 "hebrew": {
-"versionTitle": "Mechon-Mamre",
-"path": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shekalim/Hebrew/Mechon-Mamre.json",
+"versionTitle": "The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+"path": "json/Talmud/Yerushalmi/Seder Moed/Jerusalem Talmud Shekalim/Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json",
 "source": "pinned",
 "exists": true
 },
@@ -108635,8 +108642,8 @@
 "prefix": "json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/",
 "core": false,
 "hebrew": {
-"versionTitle": "Rabbi Mike Feuer",
-"path": "json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/Hebrew/Rabbi Mike Feuer.json",
+"versionTitle": "Tosefta Menahot - Machon Mamre",
+"path": "json/Tosefta/Vilna Edition/Seder Kodashim/Tosefta Menachot/Hebrew/Tosefta Menahot - Machon Mamre.json",
 "source": "pinned",
 "exists": true
 },
@@ -110252,8 +110259,8 @@
 "prefix": "json/Jewish Thought/Rishonim/Eight Chapters/",
 "core": false,
 "hebrew": {
-"versionTitle": "Wikisource",
-"path": "json/Jewish Thought/Rishonim/Eight Chapters/Hebrew/Wikisource.json",
+"versionTitle": "The Eight Chapters of Maimonides on Ethics, by Joseph I Gorfinkle",
+"path": "json/Jewish Thought/Rishonim/Eight Chapters/Hebrew/The Eight Chapters of Maimonides on Ethics, by Joseph I Gorfinkle.json",
 "source": "pinned",
 "exists": true
 },
@@ -128509,8 +128516,8 @@
 "prefix": "json/Chasidut/Early Works/Peri HaAretz/",
 "core": false,
 "hebrew": {
-"versionTitle": "Pri Haaretz -- wikisource",
-"path": "json/Chasidut/Early Works/Peri HaAretz/Hebrew/Pri Haaretz -- wikisource.json",
+"versionTitle": "Pri Haaretz, Kopyst 1814",
+"path": "json/Chasidut/Early Works/Peri HaAretz/Hebrew/Pri Haaretz, Kopyst 1814.json",
 "source": "pinned",
 "exists": true
 },
@@ -132505,11 +132512,12 @@
 "versionTitle": "In the narrow places, Erica Brown. New Milford, CT. Maggid Books, 2011",
 "path": "json/Jewish Thought/Modern/In the Narrow Places; Daily Inspiration for the Three Weeks/English/In the narrow places, Erica Brown. New Milford, CT. Maggid Books, 2011.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/In the Narrow Places; Daily Inspiration for the Three Weeks/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132543,11 +132551,12 @@
 "versionTitle": "Jerusalem. Maggid Books, 2013",
 "path": "json/Jewish Thought/Modern/Leadership in the Wilderness; Authority and Anarchy in the Book of Numbers/English/Jerusalem. Maggid Books, 2013.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Leadership in the Wilderness; Authority and Anarchy in the Book of Numbers/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132600,11 +132609,12 @@
 "versionTitle": "Return, daily inspiration for the Days of Awe, Erica Brown. Jerusalem, Maggid Books, 2012",
 "path": "json/Jewish Thought/Modern/Return; Daily Inspiration for the Days of Awe/English/Return, daily inspiration for the Days of Awe, Erica Brown. Jerusalem, Maggid Books, 2012.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Return; Daily Inspiration for the Days of Awe/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132734,11 +132744,12 @@
 "versionTitle": "New York: Yeshiva University, 1962",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/A Jewish Critique of the Philosophy of Martin Buber/English/New York Yeshiva University, 1962.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/A Jewish Critique of the Philosophy of Martin Buber/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132754,11 +132765,12 @@
 "versionTitle": "Oxford: The East and West library, 1945",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Between Yesterday and Tomorrow/English/Oxford The East and West library, 1945.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Between Yesterday and Tomorrow/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132774,11 +132786,12 @@
 "versionTitle": "Conversion \"According to Halakhah\" - What Is It: Judaism 23 (Fall 1974): 467-78",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Conversion \"According to Halakhah\"; What Is It/English/Conversion According to Halakhah - What Is It Judaism 23 Fall 1974 467-78.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Conversion \"According to Halakhah\"; What Is It/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132794,11 +132807,12 @@
 "versionTitle": "New York: Sanhedrin Press, c1976",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Crisis and Faith/English/New York Sanhedrin Press, c1976.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Crisis and Faith/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132814,11 +132828,12 @@
 "versionTitle": "Hoboken, N.J, Ktav Pub. House, 1990",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Jewish Women in Time and Torah/English/Hoboken, N.J, Ktav Pub. House, 1990.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Jewish Women in Time and Torah/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132834,11 +132849,12 @@
 "versionTitle": "New York: Philosophical Library, 1956",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Judaism; Fossil or Ferment/English/New York Philosophical Library, 1956.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Judaism; Fossil or Ferment/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132854,11 +132870,12 @@
 "versionTitle": "Ktav Pub. House, NY, 1974",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Major Themes in Modern Philosophies of Judaism/English/Ktav Pub. House, NY, 1974.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Major Themes in Modern Philosophies of Judaism/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132874,11 +132891,12 @@
 "versionTitle": "Detroit: Wayne State University Press, 1969",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Man and God/English/Detroit Wayne State University Press, 1969.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Man and God/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132894,11 +132912,12 @@
 "versionTitle": "The Scientific and the Religious World View",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/The Scientific and the Religious World View/English/The Scientific and the Religious World View.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/The Scientific and the Religious World View/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132914,11 +132933,12 @@
 "versionTitle": "Oxford: East and West Library, 1943",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Towards Historic Judaism/English/Oxford East and West Library, 1943.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Towards Historic Judaism/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132934,11 +132954,12 @@
 "versionTitle": "Jewish perspectives, Jewish communal Affairs Department, NY. 1986",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/Unity in Judaism/English/Jewish perspectives, Jewish communal Affairs Department, NY. 1986.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/Unity in Judaism/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132951,10 +132972,11 @@
 "prefix": "json/Jewish Thought/Modern/Eliezer Berkovits/What is the Talmud/",
 "core": false,
 "hebrew": {
-"versionTitle": "Translated from the English by Avraham Berkovits, Jerusalem, 2013",
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/What is the Talmud/Hebrew/Translated from the English by Avraham Berkovits, Jerusalem, 2013.json",
+"versionTitle": "Berlin: Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]",
+"path": "json/Jewish Thought/Modern/Eliezer Berkovits/What is the Talmud/English/Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de].json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "de"
 },
 "english": {
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/What is the Talmud/English/merged.json",
@@ -132974,11 +132996,12 @@
 "versionTitle": "New York: Sanhedrin Press, c1979",
 "path": "json/Jewish Thought/Modern/Eliezer Berkovits/With God in Hell/English/New York Sanhedrin Press, c1979.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Eliezer Berkovits/With God in Hell/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -132994,11 +133017,12 @@
 "versionTitle": "Arguments for the Sake of Heaven, Maggid Books, 2023",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Arguments for the Sake of Heaven/English/Arguments for the Sake of Heaven, Maggid Books, 2023.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Arguments for the Sake of Heaven/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133014,11 +133038,12 @@
 "versionTitle": "Ceremony & Celebration Family Edition, Maggid Books, 2023",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration Family Edition, The Hagim/English/Ceremony & Celebration Family Edition, Maggid Books, 2023.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration Family Edition, The Hagim/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133031,14 +133056,16 @@
 "prefix": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/",
 "core": false,
 "hebrew": {
-"versionTitle": "Moadim Lesicha, trans. by Tsur Ehrlich, Maggid Books, 2019",
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/Hebrew/Moadim Lesicha, trans. by Tsur Ehrlich, Maggid Books, 2019.json",
+"versionTitle": "Maggid Books, 2017",
+"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/English/Maggid Books, 2017.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/English/merged.json",
-"source": "merged"
+"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Ceremony and Celebration; Introduction to the Holidays/Hebrew/merged.json",
+"source": "merged",
+"lang": "he"
 }
 },
 {
@@ -133054,11 +133081,12 @@
 "versionTitle": "Maggid Books, 2024",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Community of Faith/English/Maggid Books, 2024.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Community of Faith/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133074,11 +133102,12 @@
 "versionTitle": "Crisis and Covenant, Maggid Books, 2023",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Crisis and Covenant; Jewish Thought after the Holocaust/English/Crisis and Covenant, Maggid Books, 2023.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Crisis and Covenant; Jewish Thought after the Holocaust/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133094,11 +133123,12 @@
 "versionTitle": "Maggid Books, 2024",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Faith in the Future/English/Maggid Books, 2024.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Faith in the Future/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133274,11 +133304,12 @@
 "versionTitle": "Koren Publishers, Jerusalem, 2013",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/The Jonathan Sacks Haggadah; Essays/English/Koren Publishers, Jerusalem, 2013.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/The Jonathan Sacks Haggadah; Essays/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133314,11 +133345,12 @@
 "versionTitle": "Tradition in an Untraditional Age, Maggid Books, 2023",
 "path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Tradition in an Untraditional Age/English/Tradition in an Untraditional Age, Maggid Books, 2023.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Modern/Rabbi Lord Jonathan Sacks/Tradition in an Untraditional Age/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -133942,11 +133974,12 @@
 "versionTitle": "Duties of the Heart, translated by Edwin Collins, 1909",
 "path": "json/Jewish Thought/Rishonim/Duties of the Heart/Duties of the Heart (abridged)/English/Duties of the Heart, translated by Edwin Collins, 1909.json",
 "source": "pinned",
-"exists": true
+"exists": true,
+"lang": "en"
 },
 "english": {
-"path": "json/Jewish Thought/Rishonim/Duties of the Heart/Duties of the Heart (abridged)/English/merged.json",
-"source": "merged"
+"path": null,
+"source": "none"
 }
 },
 {
@@ -135061,8 +135094,8 @@
 "prefix": "json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/",
 "core": false,
 "hebrew": {
-"versionTitle": "Nusach Chabad -- Based on text from Wikisource",
-"path": "json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/Hebrew/Nusach Chabad -- Based on text from Wikisource.json",
+"versionTitle": "Selichot Nusach Lita -- Wikisource",
+"path": "json/Liturgy/High Holidays/Selichot Nusach Ashkenaz Lita/Hebrew/Selichot Nusach Lita -- Wikisource.json",
 "source": "pinned",
 "exists": true
 },
@@ -135156,8 +135189,8 @@
 "prefix": "json/Liturgy/High Holidays/Unetaneh Tokef/",
 "core": false,
 "hebrew": {
-"versionTitle": "Goldshmidt with ms emendation",
-"path": "json/Liturgy/High Holidays/Unetaneh Tokef/Hebrew/Goldshmidt with ms emendation.json",
+"versionTitle": "מבוססים על המחזור של קורן בהגהותיו ובביאוריו של דניאל גולדשמידט ",
+"path": "json/Liturgy/High Holidays/Unetaneh Tokef/Hebrew/מבוססים על המחזור של קורן בהגהותיו ובביאוריו של דניאל גולדשמידט .json",
 "source": "pinned",
 "exists": true
 },
@@ -135194,8 +135227,8 @@
 "prefix": "json/Liturgy/Other Liturgy Works/Birkat Hamazon/",
 "core": false,
 "hebrew": {
-"versionTitle": "Birkat Hamazon -- Ari",
-"path": "json/Liturgy/Other Liturgy Works/Birkat Hamazon/Hebrew/Birkat Hamazon -- Ari.json",
+"versionTitle": "Birkat Hamazon -- Ashkenaz",
+"path": "json/Liturgy/Other Liturgy Works/Birkat Hamazon/Hebrew/Birkat Hamazon -- Ashkenaz.json",
 "source": "pinned",
 "exists": true
 },
@@ -135574,8 +135607,8 @@
 "prefix": "json/Liturgy/Piyutim/Yedid Nefesh/",
 "core": false,
 "hebrew": {
-"versionTitle": "Contemporary Version ",
-"path": "json/Liturgy/Piyutim/Yedid Nefesh/Hebrew/Contemporary Version .json",
+"versionTitle": "Original version",
+"path": "json/Liturgy/Piyutim/Yedid Nefesh/Hebrew/Original version.json",
 "source": "pinned",
 "exists": true
 },
@@ -139065,8 +139098,8 @@
 "prefix": "json/Second Temple/Josephus/The Antiquities of the Jews/",
 "core": false,
 "hebrew": {
-"versionTitle": "AI Translation",
-"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/AI Translation.json",
+"versionTitle": "Yemei am olam, trans. Kalman Schulman. Vilna, 1886",
+"path": "json/Second Temple/Josephus/The Antiquities of the Jews/Hebrew/Yemei am olam, trans. Kalman Schulman. Vilna, 1886.json",
 "source": "pinned",
 "exists": true
 },

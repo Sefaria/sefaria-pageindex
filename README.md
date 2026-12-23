@@ -31,20 +31,23 @@ The start of `data/scopes/jonah.tree.json`, cut short:
 ```
 
 A node can carry a `summary`, a catalogue `note`, both, or neither. `line_num` points into `jonah.md`, which holds
-the Hebrew and English text.
+the text: the original first (Hebrew or Aramaic in nearly every book), then a translation where Sefaria has one.
 
 ## State
 
 - 6,606 works, 13,143 scopes, about 4.8 million tree nodes.
-- **Summaries cover only part of the nodes**: 85,962 nodes (about 8% of the 1.07 million nodes that have children).
+- **Summaries cover only part of the nodes**: 85,909 nodes (about 8% of the 1.07 million nodes that have children).
   They are machine-written and not reviewed. They are only for finding passages.
-- **Notes**: 98,572 tree nodes carry a catalogue note. `notes.jsonl` holds 103,243 notes, one per line, with the
+- **Notes**: 98,552 tree nodes carry a catalogue note. `notes.jsonl` holds 103,223 notes, one per line, with the
   fields `ref`, `note`, `level` and `work` (several notes can share a ref). The notes are not reviewed either.
 - **An answer must quote the source text.** A summary or a note is never a source.
-- Measured results are in [reports/acceptance.md](reports/acceptance.md): known-phrase search finds the passage in
-  the top 10 for 98.1% of 6,435 works; routing puts a right scope among the candidates for 55 of 60 questions
-  (Hebrew 26 of 30, English 29 of 30). These were measured on the maintainers' build before most summaries were
-  added, and were not measured again on these archives.
+- Measured on release v0.2.0 with `scripts/accept.py`: known-phrase search finds the passage in the top 10 for 98.1% of
+  6,465 works; routing puts a right scope among the candidates for 56 of 60 questions (Hebrew 27 of 30, English 29 of
+  30). [reports/acceptance.md](reports/acceptance.md) explains the checks and holds the first run.
+- **Which version is the main text:** the original, in the version Sefaria shows first among its primary ones, never a
+  machine translation. [config/main-text.json](config/main-text.json) lists the corrections and the accepted
+  exceptions with their reasons. `python scripts/main_text.py check` compares every work that has one chosen
+  version with sefaria.org; run it before a library release. A few second texts (translations) in Sefaria's export are machine-made.
 - **Known weak spot: topic questions in Hebrew.** A question that describes a subject in other words than the
   text's often does not reach the passage.
 

@@ -262,9 +262,9 @@ def work_card(work, schema, toc_work, scopes_rec, sums, cat_idx, catalog_by_he=N
     desc, src = work_description(he_title, schema.get("enDesc"), toc_work.get("enShortDesc"), cat_idx)
     langs = []
     if scopes_rec.get("he_version"):
-        langs.append("he")
+        langs.append(scopes_rec.get("main_lang") or "he")
     if scopes_rec.get("en_version"):
-        langs.append("en")
+        langs.append(scopes_rec.get("other_lang") or "en")
     top_sections = []
     for sm in sums:
         top_sections += sm.get("top_sections", [])

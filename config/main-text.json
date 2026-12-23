@@ -1,0 +1,460 @@
+{
+ "rule": "The main text of a work is its original, in the version Sefaria shows first among its primary versions. A machine translation is never a main text. Where Sefaria's first version is a fragment or is not in the export, the next one is used and the reason is listed under accepted.",
+ "works": {
+  "Avot DeRabbi Natan": {
+   "main": "Hebrew/Talmud Bavli, Vilna 1883 ed..json"
+  },
+  "Birkat Hamazon": {
+   "main": "Hebrew/Birkat Hamazon -- Ashkenaz.json",
+   "fills": [
+    "Hebrew/Brit Mila Additions .json",
+    "Hebrew/Sheva Brachot.json"
+   ],
+   "why": "Several rites are primary without a priority; Sefaria shows Ashkenaz first. Rites are not mixed: only the two additions, which have versions of their own, are filled."
+  },
+  "Jerusalem Talmud Shabbat": {
+   "main": "Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json"
+  },
+  "Jerusalem Talmud Shekalim": {
+   "main": "Hebrew/The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015.json"
+  },
+  "Mishneh Torah, Positive Mitzvot": {
+   "main": "Hebrew/Wikisource Mishneh Torah.json"
+  },
+  "Mishneh Torah, Transmission of the Oral Law": {
+   "main": "Hebrew/Wikisource Mishneh Torah.json"
+  },
+  "Rabbeinu Bahya": {
+   "main": "Hebrew/Sefaria Vocalized Edition.json"
+  },
+  "Rashba on Gittin": {
+   "main": "Hebrew/Gerlitz edition, published by Oraita.json"
+  },
+  "Rashi on I Kings": {
+   "main": "Hebrew/The Metsudah Tanach series, Lakewood, N.J .json"
+  },
+  "Selichot Nusach Ashkenaz Lita": {
+   "main": "Hebrew/Selichot Nusach Lita -- Wikisource.json"
+  },
+  "Tosefta Menachot": {
+   "main": "Hebrew/Tosefta Menahot - Machon Mamre.json"
+  },
+  "Unetaneh Tokef": {
+   "main": "Hebrew/מבוססים על המחזור של קורן בהגהותיו ובביאוריו של דניאל גולדשמידט .json"
+  },
+  "Yedid Nefesh": {
+   "main": "Hebrew/Original version.json"
+  },
+  "Tze'enah Ure'enah": {
+   "main": "Hebrew/Vilna, 1895.json",
+   "fills": [
+    "Hebrew/Hanau, 1622.json"
+   ],
+   "why": "Merged also holds an AI-assisted translation."
+  },
+  "The Antiquities of the Jews": {
+   "main": "Hebrew/Yemei am olam, trans. Kalman Schulman. Vilna, 1886.json",
+   "fills": [
+    "Hebrew/קדמניות היהודים, תרגום קלמן שולמן.json",
+    "Hebrew/מעובד מהתרגום של צ. ה. פיליפובסקי, בתשלום יוחסין.json"
+   ],
+   "why": "Merged also holds an AI translation. The Greek original is not on Sefaria."
+  },
+  "Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible": {
+   "main": "English/The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020.json",
+   "lang": "en",
+   "second": "Hebrew/merged.json",
+   "second_lang": "he"
+  },
+  "Ceremony and Celebration; Introduction to the Holidays": {
+   "main": "English/Maggid Books, 2017.json",
+   "lang": "en",
+   "second": "Hebrew/merged.json",
+   "second_lang": "he"
+  },
+  "I Believe; A Weekly Reading of the Jewish Bible": {
+   "main": "English/OU Press, The Rabbi Sacks Legacy, Maggid Books, 2022.json",
+   "lang": "en",
+   "second": "Hebrew/merged.json",
+   "second_lang": "he"
+  },
+  "Rav Hirsch on Torah": {
+   "main": "English/Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de].json",
+   "lang": "de",
+   "second": "English/The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989.json",
+   "second_lang": "en",
+   "why": "Merged also holds the German text, where the English one has a gap."
+  },
+  "What is the Talmud": {
+   "main": "English/Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de].json",
+   "lang": "de"
+  },
+  "Eight Chapters": {
+   "main": "Hebrew/The Eight Chapters of Maimonides on Ethics, by Joseph I Gorfinkle.json"
+  },
+  "Peri HaAretz": {
+   "main": "Hebrew/Pri Haaretz, Kopyst 1814.json"
+  },
+  "Metzudat David on II Kings": {
+   "main": "Hebrew/On Your Way.json",
+   "why": "A second version, 'On Your Way ' with a space at the end, is a fragment."
+  }
+ },
+ "accepted": {
+  "Mishnah Berakhot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Peah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Demai": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Kilayim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Sheviit": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Terumot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Maasrot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Maaser Sheni": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Challah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Orlah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Bikkurim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Shabbat": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Eruvin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Pesachim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Shekalim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Yoma": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Sukkah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Beitzah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Rosh Hashanah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Ta'anit": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Megillah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Moed Katan": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Chagigah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Yevamot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Ketubot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Nedarim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Nazir": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Sotah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Gittin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Kiddushin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Bava Kamma": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Bava Metzia": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Bava Batra": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Sanhedrin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Makkot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Shevuot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Eduyot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Avodah Zarah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Horayot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Zevachim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Menachot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Chullin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Bekhorot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Arakhin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Temurah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Keritot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Meilah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Tamid": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Middot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Kinnim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Kelim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Oholot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Negaim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Parah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Tahorot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Mikvaot": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Niddah": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Makhshirin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Zavim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Tevul Yom": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Yadayim": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Mishnah Oktzin": {
+   "finding": "lower priority",
+   "sefaria": "Kehati Mishna; Jerusalem, 2016",
+   "why": "Sefaria's first version (Kehati) is under copyright and not in the export; ours is the next one."
+  },
+  "Rashi on Rosh Hashanah": {
+   "finding": "gone",
+   "sefaria": "Vilna Edition",
+   "why": "Sefaria replaced it with a full Vilna text after the export of 2026-11-30, where Vilna is still a fragment. Change it with the next export."
+  },
+  "I Believe; A Weekly Reading of the Jewish Bible": {
+   "finding": "not primary",
+   "sefaria": "",
+   "why": "Written in English; Sefaria marks no version primary."
+  },
+  "Care of the Critically Ill": {
+   "finding": "not primary",
+   "sefaria": "Responsa of Rav Moshe Feinstein, trans. by Moshe David Tendler; Vol. 1: Care of the Critically Ill, Hoboken, NJ: Ktav, 1996.; Preface - português",
+   "why": "Ours is the Hebrew original; Sefaria shows the English translation first."
+  },
+  "Community of Faith": {
+   "finding": "not primary",
+   "sefaria": "",
+   "why": "Written in English; Sefaria marks no version primary."
+  },
+  "Faith in the Future": {
+   "finding": "not primary",
+   "sefaria": "",
+   "why": "Written in English; Sefaria marks no version primary."
+  },
+  "Giving; The Essential Teaching of the Kabbalah": {
+   "finding": "other first",
+   "sefaria": "Translation by Aryeh Siegel, Urim 2020",
+   "why": "Ours is the Hebrew original; Sefaria's first is an English translation that is not in the export."
+  },
+  "Against Flaccus": {
+   "finding": "other first",
+   "sefaria": "Loeb Classical Library, Harvard University Press, 1941",
+   "why": "Written in Greek, which Sefaria does not have; two translations share the first place."
+  },
+  "Every Good Man is Free": {
+   "finding": "other first",
+   "sefaria": "Loeb Classical Library, Harvard University Press, 1941",
+   "why": "Written in Greek, which Sefaria does not have; two translations share the first place."
+  },
+  "Hypothetica": {
+   "finding": "other first",
+   "sefaria": "Loeb Classical Library, Harvard University Press, 1941",
+   "why": "Written in Greek, which Sefaria does not have; two translations share the first place."
+  }
+ }
+}

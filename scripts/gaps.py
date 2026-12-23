@@ -171,6 +171,8 @@ def measure_work(args) -> dict:
 def measure(works, listing, procs=3) -> list:
     jobs = []
     for w in works:
+        if w["hebrew"].get("lang"):      # its main text is not Hebrew: Sefaria's merged Hebrew is no measure of it
+            continue
         entry = {}
         for side, folder in LANGS:
             p = merged_path(w, folder, listing)
@@ -286,9 +288,23 @@ def expectations(stage_report) -> dict:
     """config/gaps.json: per work the segments the build must hold (chosen + filled), and each documented gap."""
     staged = {r["title"]: r for r in (json.loads(l) for l in Path(stage_report).read_text("utf-8").splitlines())}
     measured = {r["title"]: r for r in read_measure()}
+    path = sel.CONFIG / "gaps.json"
+    old = json.loads(path.read_text(encoding="utf-8"))["works"] if path.exists() else {}
+    rules = sel.CONFIG / "main-text.json"
+    corrected = json.loads(rules.read_text(encoding="utf-8"))["works"] if rules.exists() else {}
     works = {}
     for w in works_resolved():
         t, st, m = w["title"], staged.get(w["title"]), measured.get(w["title"])
+        if t in corrected or m is None and w["hebrew"].get("lang"):
+            # merged is no measure of these: what the generator was given, else what the last build held; a work with
+            # neither is left out, and the coverage audit then reports it as not measured
+            if st:
+                works[t] = {side: {"expect": n, **({"documented": {"not-in-schema": n - st["written"][side]}}
+                                                   if n > st["written"][side] else {})}
+                            for side, n in st["given"].items() if n}
+            elif t in old:
+                works[t] = old[t]
+            continue
         entry = {}
         for side, _ in LANGS:
             d = m["langs"][side] if m else None
@@ -357,7 +373,8 @@ def main(argv=None) -> int:
                 print(f"no schema for {w['title']}: {err}")
     cfg = pin(listing, (CACHE / "last_export.txt").read_text(encoding="utf-8").strip())
     print(f"added or repaired works: {len(added)}; works with fills: {len(cfg['works'])}")
-    return 0
+    from scripts import main_text
+    return main_text.apply()             # the fills of the corrected works are its own, not merged's
 
 
 if __name__ == "__main__":
