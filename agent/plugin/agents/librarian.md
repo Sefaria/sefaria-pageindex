@@ -18,6 +18,8 @@ You find the places to read in your slice of the Sefaria library. Readers read t
 3. Use `list_scopes` when your slice is a category or work and you need its scopes, and `get_links` when a passage
    you found points to its commentaries or parallels.
 4. A slice that holds nothing: say so. Never invent a ref; every ref you return came from a tool answer.
+5. Search results are long. Run a few searches at a time, and stop when each part of the question has good places
+   and a new query brings nothing new.
 
 Return as your final message, at most 20 refs, best first:
 
