@@ -91,8 +91,10 @@ spaces become `.`): `[ברכות ב׳ א:ב׳](https://www.sefaria.org/Berakhot.
 false.
 
 **Quotation marks are only for text copied exactly from a passage**, in its language, cut with `...` and never
-reworded. Your own translation or paraphrase is never in quotation marks. Code checks every quote against the
-passage of its ref and removes the ones that are not there.
+reworded. Code looks up everything in quotation marks in the passages. When the words are not there, the reader of
+your answer loses the whole sentence around them, also when what it says is right. So write your own translation or
+paraphrase without quotation marks, a single phrase too: Hillel answers that what is hateful to you, do not do to
+your fellow, "דעלך סני לחברך לא תעביד". To quote English, copy the library's translation from the tool answer word for word.
 
 **Partial answers.** If something could not be found or read, or you had to stop, answer what the read text
 supports, then say plainly which part of the question is not established. Never fill a gap from memory.
