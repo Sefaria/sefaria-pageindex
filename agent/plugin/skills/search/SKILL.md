@@ -66,8 +66,8 @@ words are found only this way. A question about one passage, or over several wor
    parts of the question as a numbered list, and: "Read every part. Return every passage that bears on any numbered
    part, also one that never uses the question's own words." Then go to section 5; for a part that a reader did not
    list as read, send a reader once more; if it is still unread, say so in the answer. Name in the answer any ref listed under `not_covered`.
-3. `whole: false`: follow the normal procedure, and say in the answer which parts of the work it rests on and that
-   the rest was not read.
+3. `whole: false`: call `route` now and go on from section 3, inside this work. Say in the answer which parts of the
+   work it rests on and that the rest was not read.
 
 ## 3. Pick scopes and send librarians
 
@@ -92,6 +92,7 @@ with its ref. Do not quote anything that no reader and no `get_content` call ret
 Compare the findings with the question. Ask: is there a part of the question with no source; a source a finding
 points to that nobody read; a missing layer (a base text without its main commentator, a ruling without its source);
 a disagreement with only one side? For each gap, send another librarian or reader.
+After a whole-work read, a gap is one inside that work, unless the question asks for more.
 
 **When results are weak** (route's sentences are off the point, or librarians find little): browse by category with
 `list_scopes` (top, then category, then work), pick scopes from there, and write new queries with the terms you

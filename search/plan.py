@@ -17,6 +17,7 @@ from search.refs import join_range
 CAP = 40_000
 MAX_READERS = 8
 MAX_REFS = 40          # of one reader: each is a call of its own
+SLACK = 1.1            # over CAP, for a passage or chapter that cannot be cut
 _CACHE = 64
 
 
@@ -96,9 +97,9 @@ def _even(units: list, n: int) -> list:
     return _pack(units, low)
 
 
-def _groups(units: list, fewest: int = 1) -> list:
+def _groups(units: list) -> list:
     """As few groups under the cap as hold the work. When eight are not enough, chapters are cut inside."""
-    fewest = max(fewest, math.ceil(sum(u.size for u in units) / CAP))
+    fewest = max(1, math.ceil(sum(u.size for u in units) / CAP))
     for over in (None, CAP // 4, 0):
         if over is not None:
             units = [piece for u in units for piece in _cut(u, over)]
@@ -161,7 +162,7 @@ def _ends(first: int, last: int):
 
 
 def _write(lib, refs, nodes: list) -> tuple:
-    """([{ref, parts}], refs that no get_content call reads) for consecutive nodes, in as few refs as resolve."""
+    """([{ref, parts, size}], refs that no get_content call reads) for consecutive nodes, in as few refs as resolve."""
     out, missing, nodes, i = [], [], list(nodes), 0
     while i < len(nodes):
         found = None
@@ -169,7 +170,7 @@ def _write(lib, refs, nodes: list) -> tuple:
             for ref in _candidates(nodes[i], nodes[j]):
                 parts = _parts(lib, refs, ref, nodes[i], nodes[j])
                 if parts:
-                    found = (j, {"ref": ref, "parts": parts})
+                    found = (j, {"ref": ref, "parts": parts, "size": sum(n.size for n in nodes[i:j + 1])})
                     break
             if found:
                 break
@@ -219,26 +220,22 @@ class Planner:
         size = sum(r.size for r in roots)
         if size > limit or not roots:
             return self._too_large(out, size, limit)
-        units, count = [u for r in roots for u in _units(r)], 1
-        while True:
-            groups = _groups(units, count)
-            if max(sum(u.size for u in g) for g in groups) > CAP * 11 // 10:      # long passages: no even division
-                return self._too_large(out, size, limit)
-            readers, missing, most = [], [], 0
-            for group in groups:
-                chosen = set(group)
-                refs, lost = _write(self.lib, self.refs, [n for r in roots for n in _cover(r, chosen)])
-                missing += lost
-                most = max(most, len(refs))
-                if refs:
-                    entry = refs[0] if len(refs) == 1 else {"refs": refs}
-                    readers.append(dict(entry, tokens=sum(u.size for u in group)))
-            if most <= MAX_REFS:
-                break
-            count = max(count + 1, len(groups) + 1, math.ceil(sum(len(r.get("refs") or [r]) for r in readers) / MAX_REFS))
-            if count > MAX_READERS:
-                return dict(out, tokens=size, whole=False, note="Made of too many separate pieces to read whole: "
-                            "search it in the ordinary way, and say in the answer that the work was not read whole.")
+        groups = _groups([u for r in roots for u in _units(r)])
+        if max(sum(u.size for u in g) for g in groups) > CAP * SLACK:             # long passages: no even division
+            return self._too_large(out, size, limit)
+        readers, missing = [], []
+        for group in groups:
+            chosen = set(group)
+            refs, lost = _write(self.lib, self.refs, [n for r in roots for n in _cover(r, chosen)])
+            missing += lost
+            for at in range(0, len(refs), MAX_REFS):
+                some = refs[at:at + MAX_REFS]
+                entry = {k: some[0][k] for k in ("ref", "parts")} if len(some) == 1 else {
+                    "refs": [{k: r[k] for k in ("ref", "parts")} for r in some]}
+                readers.append(dict(entry, tokens=sum(r["size"] for r in some)))
+        if not 0 < len(readers) <= MAX_READERS:
+            return dict(out, tokens=size, whole=False, note="Made of too many separate pieces to read whole: search it in "
+                        "the ordinary way, and say in the answer that the work was not read whole.")
         out.update(tokens=size, whole=True, readers=readers)
         if missing:
             out.update(not_covered=missing,

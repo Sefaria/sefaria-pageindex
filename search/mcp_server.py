@@ -16,7 +16,8 @@ log = logging.getLogger(__name__)
 
 INSTRUCTIONS = ("Search the whole Sefaria library without vectors. Write several queries in Hebrew and English for "
                 "route, open a few scopes with get_structure, then read passages with get_content. Quote only text "
-                "that get_content returned.")
+                "that get_content returned. For a question about one work as a whole, call reading_plan and read "
+                "every range it names.")
 
 
 def build_server(service: registry.Service, transport: str) -> Server:

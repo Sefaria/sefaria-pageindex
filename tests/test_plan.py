@@ -210,12 +210,19 @@ def test_the_cache_keeps_what_was_used_last(service, monkeypatch):
     assert list(service.planner.cache) == ["small-book", "split"]
 
 
-def test_planning_ends_when_more_readers_cannot_help(service, monkeypatch):
-    asked = []
-    units = [plan.Node("s", f"Piece {i}", i, i, 1) for i in range(3)]
-    monkeypatch.setattr(plan, "_groups", lambda _, count=1: asked.append(count) or [units])      # never more than one group
-    monkeypatch.setattr(plan, "_write", lambda lib, refs, nodes: ([{"ref": "x", "parts": 1}] * (plan.MAX_REFS + 1), []))
+def test_a_long_piece_before_many_small_ones_is_split_by_refs(service, cap, monkeypatch):
+    """The groups cannot get smaller than the long piece, so only the list of refs can be cut."""
+    cap(100)
+    nodes = [plan.Node("s", "Letters, Introduction", 1, 1, 90)] + [
+        plan.Node("s", f"Letters, To {name}", n, n, 1) for n, name in enumerate(("Ada", "Ben", "Cid", "Dov", "Eli"), 2)]
+    monkeypatch.setattr(plan, "_trees", lambda lib, scope: nodes)
+    monkeypatch.setattr(plan, "_parts", lambda lib, refs, ref, first, last: 1 if first is last else None)
+    monkeypatch.setattr(plan, "MAX_REFS", 2)
     service.planner.cache.clear()
-    out = service.call("reading_plan", {"work": "gated"})
-    assert out["whole"] is False and asked == sorted(set(asked)) and asked[-1] <= plan.MAX_READERS
+    out = service.call("reading_plan", {"work": "small-book"})
+    assert out["whole"] and [len(r.get("refs") or [r]) for r in out["readers"]] == [2, 2, 2]
+    assert sum(r["tokens"] for r in out["readers"]) == 95
+    monkeypatch.setattr(plan, "MAX_READERS", 2)
+    service.planner.cache.clear()
+    assert service.call("reading_plan", {"work": "small-book"})["whole"] is False
     service.planner.cache.clear()
