@@ -235,7 +235,7 @@ class Planner:
                     readers.append(dict(entry, tokens=sum(u.size for u in group)))
             if most <= MAX_REFS:
                 break
-            count = max(len(groups) + 1, math.ceil(sum(len(r.get("refs") or [r]) for r in readers) / MAX_REFS))
+            count = max(count + 1, len(groups) + 1, math.ceil(sum(len(r.get("refs") or [r]) for r in readers) / MAX_REFS))
             if count > MAX_READERS:
                 return dict(out, tokens=size, whole=False, note="Made of too many separate pieces to read whole: "
                             "search it in the ordinary way, and say in the answer that the work was not read whole.")

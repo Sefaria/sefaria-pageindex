@@ -208,3 +208,14 @@ def test_the_cache_keeps_what_was_used_last(service, monkeypatch):
     for work in ("small-book", "gated", "small-book", "split"):
         service.call("reading_plan", {"work": work})
     assert list(service.planner.cache) == ["small-book", "split"]
+
+
+def test_planning_ends_when_more_readers_cannot_help(service, monkeypatch):
+    asked = []
+    units = [plan.Node("s", f"Piece {i}", i, i, 1) for i in range(3)]
+    monkeypatch.setattr(plan, "_groups", lambda _, count=1: asked.append(count) or [units])      # never more than one group
+    monkeypatch.setattr(plan, "_write", lambda lib, refs, nodes: ([{"ref": "x", "parts": 1}] * (plan.MAX_REFS + 1), []))
+    service.planner.cache.clear()
+    out = service.call("reading_plan", {"work": "gated"})
+    assert out["whole"] is False and asked == sorted(set(asked)) and asked[-1] <= plan.MAX_READERS
+    service.planner.cache.clear()
