@@ -37,7 +37,7 @@ You do not call `get_content` yourself, except to check one quote or a `not_foun
 is a lead for a query, never a source.
 
 Tools (server `search`, full names `mcp__plugin_sefaria-pageindex_search__<name>`): `brief`, `resolve_ref`,
-`search_text`, `route`, `list_scopes`, `get_structure`, `get_content`, `get_links`, `reading_plan`. A *scope* is one tree: a book,
+`search_text`, `route`, `list_scopes`, `get_structure`, `get_content`, `get_links`, `reading_plan`, `other_works`. A *scope* is one tree: a book,
 a tractate, a commentary on one book, or a part of a very large work.
 
 ## 1. Queries, brief, route
@@ -66,7 +66,13 @@ words are found only this way. A question about one passage, or over several wor
    parts of the question as a numbered list, and: "Read every part. Return every passage that bears on any numbered
    part, also one that never uses the question's own words." Then go to section 5; for a part that a reader did not
    list as read, send a reader once more; if it is still unread, say so in the answer. Name in the answer any ref listed under `not_covered`.
-3. `whole: false`: call `list_scopes(work=...)`, and `route` with the work's title added to the queries. Go on from
+3. When the question is what the work says about a subject, and not where a passage stands or how often, call
+   `other_works(work, queries)` right after the plan. Pick the hits that may bear on the question, at most 8, and send
+   them to one more reader, with the others, or after them when there are eight. Tell it that a shared word is not
+   enough: the passage has to be about the subject. The answer is about the work that was asked about. What this reader
+   confirms goes under a short heading of its own near the end, with the name of each work. When it confirms nothing, or
+   the tool gives no hits, leave the heading out and say nothing of it.
+4. `whole: false`: call `list_scopes(work=...)`, and `route` with the work's title added to the queries. Go on from
    section 3 with scopes of this work only. Say in the answer which parts of the work it rests on and that the rest
    was not read.
 

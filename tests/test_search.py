@@ -351,7 +351,7 @@ def test_bad_input_and_token(client, service):
 
 def test_every_tool_is_offered_read_only_on_both_transports(service):
     names = {"brief", "resolve_ref", "search_text", "route", "list_scopes", "get_structure", "get_content",
-             "get_links", "reading_plan"}
+             "get_links", "reading_plan", "other_works"}
     for transport in registry.BOTH:
         assert {t.name for t in registry.offered(transport)} == names
 
