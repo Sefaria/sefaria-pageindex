@@ -175,9 +175,10 @@ def test_expectations_keep_an_unmeasured_work_of_another_language(monkeypatch, t
     # a corrected Hebrew work is measured by what the generator was given, not by merged
     del work["hebrew"]["lang"]
     (tmp_path / "main-text.json").write_text(json.dumps({"works": {"Test Work": {}}}))
-    (tmp_path / "report.jsonl").write_text(json.dumps({"title": "Test Work", "given": {"hebrew": 1, "english": 0},
-                                                       "written": {"hebrew": 1, "english": 0}}))
-    assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {"Test Work": {"hebrew": {"expect": 1}}}
+    (tmp_path / "report.jsonl").write_text(json.dumps({"title": "Test Work", "given": {"hebrew": 5, "english": 0},
+                                                       "written": {"hebrew": 4, "english": 0}}))
+    assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {
+        "Test Work": {"hebrew": {"expect": 5, "documented": {"not-in-schema": 1}}}}
 
 
 @pytest.mark.parametrize("name, machine", [

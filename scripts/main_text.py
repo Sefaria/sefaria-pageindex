@@ -226,7 +226,7 @@ def judge(ours: str, versions: list) -> tuple:
                                                                   if same_name(v["versionTitle"], ours)]
     primary = [v for v in versions if v.get("isPrimary")]
     top = [v for v in primary if priority(v) == max(map(priority, primary))]
-    first = "; ".join(v["versionTitle"] for v in top[:3])
+    first = "; ".join(sorted(v["versionTitle"] for v in top)[:3])
     if not mine:
         return "gone", first, False
     if not any(v.get("isPrimary") for v in mine):

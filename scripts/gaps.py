@@ -299,7 +299,9 @@ def expectations(stage_report) -> dict:
             # merged is no measure of these: what the generator was given, else what the last build held; a work with
             # neither is left out, and the coverage audit then reports it as not measured
             if st:
-                works[t] = {side: {"expect": n} for side, n in st["given"].items() if n}
+                works[t] = {side: {"expect": n, **({"documented": {"not-in-schema": n - st["written"][side]}}
+                                                   if n > st["written"][side] else {})}
+                            for side, n in st["given"].items() if n}
             elif t in old:
                 works[t] = old[t]
             continue

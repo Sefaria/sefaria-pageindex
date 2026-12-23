@@ -104,7 +104,8 @@ class WorkPlan:
         self.removed = sorted(set(self.old) - set(self.new))
         same = sorted(set(self.old) & set(self.new))
         # the sidecar too: a work can keep its words and change the version they are credited to
-        self.changed = [s for s in same if any((self.scopes_dir / (s + suf)).read_bytes()
+        self.changed = [s for s in same if any(not (self.scopes_dir / (s + suf)).exists()
+                                               or (self.scopes_dir / (s + suf)).read_bytes()
                                                != (staging / (s + suf)).read_bytes()
                                                for suf in (".md", ".sidecar.jsonl"))]
         self.old_hash = {s: text_hashes(self.scopes_dir, s) for s in self.old}
