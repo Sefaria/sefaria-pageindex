@@ -104,7 +104,7 @@ class Rows:
 
 def _card_fields(card: dict) -> dict:
     keep = ("id", "level", "slug", "work", "en_title", "he_title", "category_path", "corpus", "author", "author_he",
-            "description", "layout", "nodes", "segments", "scopes", "ref_range")
+            "description", "layout", "nodes", "segments", "scopes", "ref_range", "tokens")
     return {k: card[k] for k in keep if k in card}
 
 

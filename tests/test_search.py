@@ -351,7 +351,7 @@ def test_bad_input_and_token(client, service):
 
 def test_every_tool_is_offered_read_only_on_both_transports(service):
     names = {"brief", "resolve_ref", "search_text", "route", "list_scopes", "get_structure", "get_content",
-             "get_links"}
+             "get_links", "reading_plan"}
     for transport in registry.BOTH:
         assert {t.name for t in registry.offered(transport)} == names
 
@@ -366,7 +366,7 @@ def test_mcp_over_stdio(world):
 
     async def run():
         async with Client(stdio_client(server), read_timeout_seconds=60) as c:
-            assert len((await c.list_tools()).tools) == 8
+            assert len((await c.list_tools()).tools) == 9
             ok = await c.call_tool("get_content", {"ref": "Genesis 1:3"})
             assert "light" in json.loads(ok.content[0].text)["text"]
             assert (await c.call_tool("get_content", {})).is_error

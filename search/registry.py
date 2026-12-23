@@ -6,6 +6,7 @@ from index import keyword as kw
 from index import links
 from search import brief as brief_mod
 from search.library import Browser, Library, NotFound, Structure
+from search.plan import Planner
 from search.refs import Refs, key
 from search.route import MAX_SCOPES, Router
 
@@ -85,6 +86,10 @@ TOOLS = (
          "in numbered parts.",
          {"ref": _s("A ref or range"), "part": _i("Part number of a long passage", 1)},
          ("ref",), "get_content", aliases=(("q", "ref"),)),
+    Tool("reading_plan", "For a question about one whole work: the ranges that cover all of it once, in order, one "
+         "entry for each reader, with the parts get_content answers for each ref. A work too large to read whole "
+         "answers whole: false.",
+         {"work": _s("Slug, English or Hebrew title")}, ("work",), "reading_plan", aliases=(("q", "work"),)),
     Tool("get_links", "Commentaries, parallels and other links of a ref, a page at a time.",
          {"ref": _s("A ref or range"), "type": _s("Only this link type, for example 'commentary'"),
           "category": _s("Only this category of the other side, for example 'Halakhah'"),
@@ -142,6 +147,7 @@ class Service:
         self.router = Router(self.lib, self.refs)
         self.structure = Structure(self.lib)
         self.browser = Browser(self.lib)
+        self.planner = Planner(self.lib, self.refs)
 
     def call(self, name: str, args: dict = None) -> dict:
         tool = BY_NAME.get(name)
@@ -217,6 +223,9 @@ class Service:
             cut = f"Cut to the passages this work has inside {answer['cut_from']}."
             out["note"] = f"{cut} {out['note']}" if "note" in out else cut
         return dict(out, ref=answer["ref"], he_ref=answer["he_ref"])
+
+    def reading_plan(self, work):
+        return self.planner.plan(self._work(work))
 
     def get_links(self, ref, type="", category="", page=1):
         answer = self.refs.resolve(ref)
