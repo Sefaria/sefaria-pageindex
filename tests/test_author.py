@@ -14,6 +14,11 @@ BOOKS = {  # slug: (title, author, passages)
     "short": ("Short Book", "Ramchal", ["הגלגול בא לתקן את הנשמה", "דבר אחר לגמרי"]),
     "foreign": ("Foreign Book", "Someone Else", ["הגלגול והנשמה אצל אחר"]),
     "nameless": ("Nameless Book", "", ["הגלגול בלי שם מחבר"]),
+    "joint": ("Joint Book", "Someone New; Ramchal", ["הגלגול בספר משותף"]),
+    "code-a": ("Big Code, Part A", "Codifier", ["דין הגלגול בשבת"] * 4),
+    "code-b": ("Big Code, Part B", "Codifier", ["דין הגלגול במועד"] * 4),
+    "code-c": ("Big Code, Part C", "Codifier", ["דין הגלגול ביובל"] * 4),
+    "letters": ("Letters", "Codifier", ["אגרת על הגלגול"]),
     "lonely": ("Lonely Book", "Only One", ["הגלגול בספר יחיד"]),
 }
 
@@ -45,10 +50,10 @@ def service(tmp_path_factory):
 
 def test_hits_come_from_the_other_works_of_the_author_and_are_spread(service):
     out = service.call("other_works", {"work": "Asked Book", "queries": ["גלגול", "גלגול הנשמה"]})
-    assert out["author"] == "Ramchal" and out["other_works"] == 2
+    assert out["author"] == "Ramchal" and out["other_works"] == 3
     titles = [h["title"] for h in out["hits"]]
-    assert titles.count("Long Book") == author.PER_WORK and titles.count("Short Book") == 1
-    assert set(titles) == {"Long Book", "Short Book"}
+    assert titles.count("Long Book") == author.PER_BOOK and titles.count("Short Book") == 1
+    assert set(titles) == {"Long Book", "Short Book", "Joint Book"}
     assert len({h["ref"] for h in out["hits"]}) == len(out["hits"])
     for hit in out["hits"]:
         assert "גלגול" in service.call("get_content", {"ref": hit["ref"]})["text"]
@@ -64,3 +69,23 @@ def test_no_match_no_words_and_no_such_work(service):
     assert "note" in service.call("other_works", {"work": "asked", "queries": ["תפוחים"]})
     assert service.call("other_works", {"work": "asked", "queries": [" "]})["not_found"]
     assert service.call("other_works", {"work": "Missing", "queries": ["גלגול"]})["not_found"]
+
+
+def test_a_joint_author_reaches_the_works_of_each(service):
+    out = service.call("other_works", {"work": "Joint Book", "queries": ["גלגול"]})
+    assert {h["title"] for h in out["hits"]} == {"Asked Book", "Long Book", "Short Book"}
+
+
+def test_the_sections_of_one_book_share_its_places(service):
+    out = service.call("other_works", {"work": "Big Code, Part A", "queries": ["גלגול"]})
+    titles = [h["title"] for h in out["hits"]]
+    assert sum(t.startswith("Big Code") for t in titles) == author.PER_BOOK and "Letters" in titles
+
+
+def test_queries_are_trimmed_counted_once_and_bounded(service, monkeypatch):
+    asked = []
+    real = type(service.lib.searcher).page
+    monkeypatch.setattr(type(service.lib.searcher), "page", lambda self, q, *a, **k: asked.append(q) or real(self, q, *a, **k))
+    service.call("other_works", {"work": "asked", "queries": ["גלגול", " גלגול ", "?!"] + [f"מילה{i}" for i in range(50)]})
+    assert asked[0] == "גלגול" and len(asked) == len(set(asked)) == author.MAX_QUERIES
+    assert service.call("other_works", {"work": "nameless", "queries": ["?!"]})["not_found"]

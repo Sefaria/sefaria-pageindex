@@ -651,7 +651,9 @@ class Searcher:
         out = []
         for field, value in (("scope", scope), ("work", work), ("kind", kind), ("corpus", corpus),
                              ("author", author), ("era", era), ("lang", lang)):
-            if value:
+            if isinstance(value, list):          # any of these
+                out.append(tantivy.Query.term_set_query(self.schema, field, value))
+            elif value:
                 out.append(tantivy.Query.term_query(self.schema, field, value))
         if category:
             out.append(tantivy.Query.term_query(self.schema, "cat", _facet(category)))

@@ -61,17 +61,19 @@ says about something, whether, or what depends on what, read the whole work. Pas
 words are found only this way. A question about one passage, or over several works, does not use this.
 
 1. Right after `brief`, call `reading_plan(work)`. `route` is not needed.
-2. `whole: true`: no librarians. Send one `sefaria-pageindex:reader` for each entry of `readers`, all in one
+2. `whole: true`, and the question is what the work says about a subject (not where a passage stands, nor how often):
+   call `other_works(work, queries)` before you send readers. It finds passages on the subject in the author's other
+   works. Pick the hits that may bear on the question, at most 8, for one more reader. When the tool is not offered,
+   fails or has no fitting hit, leave this out and say nothing of it.
+3. `whole: true`: no librarians. Send one `sefaria-pageindex:reader` for each entry of `readers`, all in one
    message. Give each its range (`ref`, or every item of `refs`, with `parts`), the question word for word, the
    parts of the question as a numbered list, and: "Read every part. Return every passage that bears on any numbered
-   part, also one that never uses the question's own words." Then go to section 5; for a part that a reader did not
+   part, also one that never uses the question's own words." Send the reader of the other works in the same message, or
+   after the others when there are eight. Tell it that a shared word is not enough: the passage has to be about the
+   subject. Then go to section 5; for a part that a reader did not
    list as read, send a reader once more; if it is still unread, say so in the answer. Name in the answer any ref listed under `not_covered`.
-3. When the question is what the work says about a subject, and not where a passage stands or how often, call
-   `other_works(work, queries)` right after the plan. Pick the hits that may bear on the question, at most 8, and send
-   them to one more reader, with the others, or after them when there are eight. Tell it that a shared word is not
-   enough: the passage has to be about the subject. The answer is about the work that was asked about. What this reader
-   confirms goes under a short heading of its own near the end, with the name of each work. When it confirms nothing, or
-   the tool gives no hits, leave the heading out and say nothing of it.
+   The answer is about the work that was asked about. What the other works add goes under a short heading of its own
+   near the end, with the name of each work; without anything confirmed there is no such heading.
 4. `whole: false`: call `list_scopes(work=...)`, and `route` with the work's title added to the queries. Go on from
    section 3 with scopes of this work only. Say in the answer which parts of the work it rests on and that the rest
    was not read.
