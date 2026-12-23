@@ -4,7 +4,8 @@ Search the whole Sefaria library through its PageIndex trees, without vectors. A
 `/sefaria-pageindex:search <question>`.
 
 A lead writes queries in Hebrew, Aramaic and English, routes them to scopes, sends librarians (Sonnet) to pick
-places in the trees and readers (Haiku) to quote them, and answers with citations.
+places in the trees and readers (Haiku) to quote them, and answers with citations. A question about one work is
+instead read whole: `reading_plan` cuts it into ranges and up to eight readers cover all of it.
 
 ## Install
 

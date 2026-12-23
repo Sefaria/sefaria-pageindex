@@ -32,9 +32,10 @@ INPUTS = {
     "get_structure": {"scope": "genesis", "query": "light"},
     "get_content": {"ref": "Genesis 1:1"},
     "get_links": {"ref": "Genesis 1:1"},
+    "reading_plan": {"work": "Jonah"},
 }
 # what must not be empty in an answer
-MUST_HOLD = {"get_content": "text", "search_text": "hits"}
+MUST_HOLD = {"get_content": "text", "search_text": "hits", "reading_plan": "readers"}
 
 
 async def run(transport) -> int:

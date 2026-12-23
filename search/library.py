@@ -81,7 +81,7 @@ class Rows:
     """One scope's sidecar: rows in document order, the row of a ref, and each row's parent and children."""
 
     def __init__(self, path: Path):
-        keep = ("ref", "he_ref", "level", "line_start", "line_end", "leaf")
+        keep = ("ref", "he_ref", "level", "line_start", "line_end", "leaf", "tok_est")
         self.rows, self.by_ref, self.parent, self.children = [], {}, [], []
         stack = []
         with open(path, encoding="utf-8") as f:
@@ -104,7 +104,7 @@ class Rows:
 
 def _card_fields(card: dict) -> dict:
     keep = ("id", "level", "slug", "work", "en_title", "he_title", "category_path", "corpus", "author", "author_he",
-            "description", "layout", "nodes", "segments", "scopes", "ref_range")
+            "description", "layout", "nodes", "segments", "scopes", "ref_range", "tokens")
     return {k: card[k] for k in keep if k in card}
 
 
