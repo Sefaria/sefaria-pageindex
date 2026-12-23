@@ -66,8 +66,9 @@ words are found only this way. A question about one passage, or over several wor
    parts of the question as a numbered list, and: "Read every part. Return every passage that bears on any numbered
    part, also one that never uses the question's own words." Then go to section 5; for a part that a reader did not
    list as read, send a reader once more; if it is still unread, say so in the answer. Name in the answer any ref listed under `not_covered`.
-3. `whole: false`: call `route` now and go on from section 3, inside this work. Say in the answer which parts of the
-   work it rests on and that the rest was not read.
+3. `whole: false`: call `list_scopes(work=...)`, and `route` with the work's title added to the queries. Go on from
+   section 3 with scopes of this work only. Say in the answer which parts of the work it rests on and that the rest
+   was not read.
 
 ## 3. Pick scopes and send librarians
 
