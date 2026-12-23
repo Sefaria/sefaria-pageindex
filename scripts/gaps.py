@@ -290,11 +290,18 @@ def expectations(stage_report) -> dict:
     measured = {r["title"]: r for r in read_measure()}
     path = sel.CONFIG / "gaps.json"
     old = json.loads(path.read_text(encoding="utf-8"))["works"] if path.exists() else {}
+    rules = sel.CONFIG / "main-text.json"
+    corrected = json.loads(rules.read_text(encoding="utf-8"))["works"] if rules.exists() else {}
     works = {}
     for w in works_resolved():
         t, st, m = w["title"], staged.get(w["title"]), measured.get(w["title"])
-        if m is None and st is None and w["hebrew"].get("lang"):   # not measured: what the last build held stays
-            works[t] = old.get(t, {})
+        if t in corrected or m is None and w["hebrew"].get("lang"):
+            # merged is no measure of these: what the generator was given, else what the last build held; a work with
+            # neither is left out, and the coverage audit then reports it as not measured
+            if st:
+                works[t] = {side: {"expect": n} for side, n in st["given"].items() if n}
+            elif t in old:
+                works[t] = old[t]
             continue
         entry = {}
         for side, _ in LANGS:

@@ -170,6 +170,14 @@ def test_expectations_keep_an_unmeasured_work_of_another_language(monkeypatch, t
     monkeypatch.setattr(gaps, "read_measure", lambda: [])
     monkeypatch.setattr(gaps, "works_resolved", lambda: [work])
     assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {"Test Work": {"hebrew": {"expect": 7}}}
+    (tmp_path / "gaps.json").write_text(json.dumps({"works": {}}))
+    assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {}          # reported as not measured
+    # a corrected Hebrew work is measured by what the generator was given, not by merged
+    del work["hebrew"]["lang"]
+    (tmp_path / "main-text.json").write_text(json.dumps({"works": {"Test Work": {}}}))
+    (tmp_path / "report.jsonl").write_text(json.dumps({"title": "Test Work", "given": {"hebrew": 1, "english": 0},
+                                                       "written": {"hebrew": 1, "english": 0}}))
+    assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {"Test Work": {"hebrew": {"expect": 1}}}
 
 
 @pytest.mark.parametrize("name, machine", [
@@ -205,12 +213,14 @@ def test_check_reports_new_findings_and_accepts_the_listed(monkeypatch, tmp_path
                 "english": {"path": None}}
     files = {mt.sel.CONFIG / "works.resolved.json": {"works": [work("One", "A"), work("Two", "A")]},
              fl.FILLS_PATH: {"works": {}, "files": {}},
-             mt.RULES: {"accepted": {"One": {"gone": "known"}}}}
+             mt.RULES: {"accepted": {"One": {"finding": "gone", "sefaria": "B", "why": "known"}}}}
     monkeypatch.setattr(mt, "read", lambda p: files[p])
     monkeypatch.setattr(mt, "ask", lambda path: [version("B")])
     assert mt.check(report=tmp_path / "r.json") == 1
     out = capsys.readouterr().out
     assert "gone: Two" in out and "gone: One" not in out and "findings: 1 accepted: 1" in out
+    monkeypatch.setattr(mt, "ask", lambda path: [version("C")])       # another version than the accepted one
+    assert mt.check() == 1 and "gone: One" in capsys.readouterr().out
     monkeypatch.setattr(mt, "ask", lambda path: None)
     assert mt.check() == 1 and "findings: 2 accepted: 0" in capsys.readouterr().out
 
@@ -229,3 +239,14 @@ def test_the_lists_in_the_repository_agree():
         if "/English/" in (w["hebrew"]["path"] or ""):
             assert w["hebrew"].get("lang") and not (w["hebrew"]["lang"] == "en" == w["english"].get("lang", "en")
                                                     and w["english"]["path"]), w["title"]
+
+
+def test_a_fill_is_pinned_as_the_generator_reads_it(export):
+    put, _ = export
+    rel = PRE + "Hebrew/merged.json"
+    old = mt.DEFAULT_DEST / rel
+    old.parent.mkdir(parents=True)
+    old.write_text(json.dumps({"text": [["", "ישן"]], "versionTitle": "merged"}))
+    put(rel, [["", "חדש"]])                                                     # a newer copy in the cache
+    pin = mt.fill_pins([["אחד", ""]], [rel], merged=True)
+    assert pin["sha256"] == hashlib.sha256((fl.cache_dir() / rel).read_bytes()).hexdigest()

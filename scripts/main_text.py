@@ -67,22 +67,25 @@ def get_file(rel: str) -> tuple:
     return json.loads(raw), hashlib.sha256(raw).hexdigest()
 
 
-def cached(rel: str):
-    """Fill files are read from the cache only: copy one there that so far only the snapshot holds."""
+def get_fill(rel: str) -> tuple:
+    """get_file for a file that fills: the generator reads those from the cache only, so that copy is the one used."""
     target = fl.cache_dir() / rel
+    if not target.exists():
+        get_file(rel)
     if not target.exists():
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes((DEFAULT_DEST / rel).read_bytes())
+    raw = target.read_bytes()
+    return json.loads(raw), hashlib.sha256(raw).hexdigest()
 
 
 def fill_pins(chosen, rels: list, merged: bool) -> object:
     """The config/fills.json entry of a main text: the named versions, or merged, that add something to it."""
     pins = []
     for rel in rels:
-        data, sha = get_file(rel)
+        data, sha = get_fill(rel)
         chosen, stats, _, _ = fl.fill(chosen, data.get("text"), gen.clean_text)
         if stats["added"]:
-            cached(rel)
             pins.append({"path": rel, "sha256": sha, **({} if merged else {"version": data["versionTitle"]})})
     return (pins[0] if merged else pins) if pins else None
 
@@ -120,8 +123,12 @@ def correct(work: dict, rule: dict, fills: dict) -> None:
 def once(work: dict, fills: dict) -> bool:
     """A main text that comes from the English folder is not repeated as its own translation. True when changed."""
     main, second = work["hebrew"], work["english"]
-    if not main["path"] or "/English/" not in main["path"] or main.get("lang"):
-        return False                 # not from the English folder, or done before
+    if not main["path"] or "/English/" not in main["path"]:
+        return False
+    if main.get("lang"):             # done before, or set by a rule
+        if not second["path"]:
+            fills["works"].get(work["title"], {}).pop("english", None)
+        return False
     main["lang"] = "en"
     if second["path"]:
         work["english"] = {"path": None, "source": "none"}
@@ -279,12 +286,17 @@ def check(offline=False, report=None, workers=12) -> int:
     works, fills = read(sel.CONFIG / "works.resolved.json")["works"], read(fl.FILLS_PATH)
     accepted = read(RULES).get("accepted", {})
 
+    def reason(title, kind, detail):
+        """Why the finding is accepted; an exception holds only while Sefaria's first version is the one it names."""
+        known = accepted.get(title, {})
+        return known["why"] if known and (known["finding"], known["sefaria"]) == (kind, detail) else ""
+
     def one(work):
         return offline_findings(work, fills) + ([] if offline else online_findings(work))
 
     with ThreadPoolExecutor(workers) as pool:
         rows = [{"title": w["title"], "ours": w["hebrew"]["versionTitle"], "finding": k, "detail": d,
-                 "accepted": accepted.get(w["title"], {}).get(k, "")}
+                 "accepted": reason(w["title"], k, d)}
                 for w, found in zip(works, pool.map(one, works)) for k, d in found]
     if report:
         write(report, rows)
