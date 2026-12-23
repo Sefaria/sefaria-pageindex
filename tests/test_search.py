@@ -441,3 +441,10 @@ def test_search_text_says_when_the_total_is_capped(service, monkeypatch):
     monkeypatch.setattr(kw, "CANDIDATES", 1)
     got = service.call("search_text", {"query": "עכנאי", "limit": 1})
     assert got["total"] == 1 and not got["more"] and "1 best" in got["note"]
+
+
+def test_search_text_has_no_cap_note_when_nothing_was_cut(service, monkeypatch):
+    total = service.call("search_text", {"query": "עכנאי"})["total"]
+    monkeypatch.setattr(kw, "CANDIDATES", total)
+    got = service.call("search_text", {"query": "עכנאי"})
+    assert got["total"] == total and "note" not in got

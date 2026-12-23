@@ -183,7 +183,7 @@ class Service:
             self.lib.scope_card(scope)
         work = self._work(work) if work else None
         size = min(limit, MAX_HITS)
-        hits, total = self.lib.searcher.page(query, size, page, scope=scope or None, work=work,
+        hits, total, capped = self.lib.searcher.page(query, size, page, scope=scope or None, work=work,
                                              category=category.strip("/") or None, kind=kind or None)
         pages = max(1, -(-total // size))
         if page > pages:
@@ -191,7 +191,7 @@ class Service:
         keep = ("ref", "he_ref", "scope", "title", "category", "kind", "score")
         out = {"query": query, "page": page, "total": total, "more": page < pages,
                "hits": [dict({k: h[k] for k in keep}, sentence=h["snippet"]) for h in hits]}
-        if total == kw.CANDIDATES:
+        if capped:
             out["note"] = f"Only the {total} best matches are ranked; narrow with scope, work or category."
         return out
 

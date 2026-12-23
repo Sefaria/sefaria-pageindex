@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 import time
+import typing
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from pathlib import Path
 
@@ -33,7 +34,9 @@ WRITER_HEAP = 384 * 1024 * 1024
 WRITER_THREADS = 2
 COMMIT_EVERY = 400_000
 TYPED_BOOST, SAME_BOOST, VARIANT_BOOST, STEM_BOOST = 2.0, 1.2, 0.8, 0.05   # for _whole_forms
-ARTICLE_SHARE, ARTICLE_MIN = 0.01, 5                                         # for _shin_is_root
+# For _shin_is_root: with the article, root nouns are at least 4.7% of the bare form, true prefixes at most 0.07%.
+ARTICLE_SHARE, ARTICLE_MIN = 0.01, 5
+MAX_FORMS = 32                        # per kind (own forms, other spellings), the most frequent: keeps the time down
 CANDIDATES = 300
 COMMON_SHARE = 0.06                  # a word in more than this share of documents counts only inside phrases
 
@@ -498,6 +501,14 @@ def _q_terms(query: str):
     return he, [nz.stem(w) for w in he], nz.english_stems(query)
 
 
+class Whole(typing.NamedTuple):
+    """A query word matched by its written forms, not by its stem."""
+    boosts: dict                          # {form: boost} of the forms searched, at most MAX_FORMS of each kind
+    same: list                            # every indexed form of the word itself
+    variants: list                        # every indexed form of its other spellings
+    common: bool
+
+
 class Searcher:
     def __init__(self, build_dir=None):
         path = index_path(build_dir).resolve()
@@ -539,7 +550,7 @@ class Searcher:
         return any(df("he", "ה" + f) >= max(ARTICLE_MIN, ARTICLE_SHARE * df("he", f)) for f in forms)
 
     def _whole_forms(self, he: list) -> dict:
-        """{query word: {indexed form: boost}} for the words whose stem may have lost a root letter.
+        """{query word: Whole} for the words whose stem may have lost a root letter.
 
         The word as typed weighs most. A rarer form earns a higher BM25 idf, so its boost is scaled down by the
         ratio: another spelling never weighs more than the typed one only because it is rare."""
@@ -549,29 +560,38 @@ class Searcher:
             if not cut or ("ש" in cut and not self._shin_is_root(word)):
                 continue
             same, variants = nz.query_forms(word)
+            dfs = {form: df for form in same + variants if (df := self.searcher.doc_freq("he", form))}
+            if not dfs:                      # a word the corpus never holds is left to its stem
+                continue
             typed = self._idf(self.searcher.doc_freq("he", word))
-            found = {}
-            for forms, boost in ((same, SAME_BOOST), (variants, VARIANT_BOOST)):
-                for form in forms:
-                    df = self.searcher.doc_freq("he", form)
-                    if df:
-                        found[form] = TYPED_BOOST if form == word else boost * min(1.0, typed / self._idf(df))
-            if found:                        # a word the corpus never holds is left to its stem
-                out[word] = found
+            held = [[form for form in group if form in dfs] for group in (same, variants)]
+            boosts = {}
+            for forms, boost in zip(held, (SAME_BOOST, VARIANT_BOOST)):
+                for form in sorted(forms, key=lambda f: (f != word, -dfs[f]))[:MAX_FORMS]:
+                    boosts[form] = TYPED_BOOST if form == word else boost * min(1.0, typed / self._idf(dfs[form]))
+            out[word] = Whole(boosts, *held, self._common_count(sum(dfs.values())))
         return out
+
+    def _other_spelling_only(self, word: Whole):
+        """The documents that hold another spelling of the word and none of its own forms."""
+        def any_of(forms):
+            return tantivy.Query.boolean_query([(tantivy.Occur.Should, self._term("he", f)) for f in forms])
+        clauses = [(tantivy.Occur.Must, any_of(word.variants))]
+        if word.same:
+            clauses.append((tantivy.Occur.MustNot, any_of(word.same)))
+        return tantivy.Query.boolean_query(clauses)
 
     def _word_clauses(self, he, he_stems, en, whole):
         """One best-field clause per query word; (clause, is_common)."""
         out = []
         for word, s in zip(he, he_stems):
             if word in whole:
-                alts = [self._term("he", form, boost) for form, boost in whole[word].items()]
+                alts = [self._term("he", form, boost) for form, boost in whole[word].boosts.items()]
                 # A cut ש turns one word into another (שמטה, מטה), so it takes no stem match at all. A cut מ mostly
                 # leaves a related word (משכן, שכן): it stays, far below.
                 if "ש" not in nz.root_letters_cut(word):
                     alts += [self._term(field, s, STEM_BOOST) for field in ("he_norm", "title_tok", "note", "toc")]
-                common = self._common_count(sum(self.searcher.doc_freq("he", form) for form in whole[word]))
-                out.append((tantivy.Query.disjunction_max_query(alts, 0.1), common))
+                out.append((tantivy.Query.disjunction_max_query(alts, 0.1), whole[word].common))
                 continue
             alts = [self._term("he", word, 2.0), self._term("he_norm", s, 1.2), self._term("title_tok", s, 0.8),
                     self._term("note", s, 0.8), self._term("toc", s, 0.3)]
@@ -594,9 +614,13 @@ class Searcher:
             should.append((tantivy.Occur.Should, tantivy.Query.boolean_query(
                 [(tantivy.Occur.Must, q) for q in rare])))
         if len(he) > 1:
-            should += [self._phrase("he", he, 0, 3.0), self._phrase("he", he, 4, 1.5),
-                       self._phrase("he_norm", he_stems, 4, 1.0)]
-            should += [self._phrase("he_norm", he_stems[i:i + 2], 1, 0.5) for i in range(len(he) - 1)][:12]
+            should += [self._phrase("he", he, 0, 3.0), self._phrase("he", he, 4, 1.5)]
+            # A stem that may have lost a root letter is another word (על השמטה, על המטה): no stem phrase holds one.
+            trusted = [word not in whole for word in he]
+            if all(trusted):
+                should.append(self._phrase("he_norm", he_stems, 4, 1.0))
+            should += [self._phrase("he_norm", he_stems[i:i + 2], 1, 0.5)
+                       for i in range(len(he) - 1) if trusted[i] and trusted[i + 1]][:12]
         if len(en) > 1:
             should += [self._phrase("en", en, 1, 2.0), self._phrase("en", en, 8, 1.0)]
             should += [self._phrase("en", en[i:i + 2], 1, 0.4) for i in range(len(en) - 1)][:12]
@@ -622,33 +646,46 @@ class Searcher:
         return self.page(query, limit, **filters)[0]
 
     def page(self, query: str, size: int = 10, number: int = 1, **filters) -> tuple:
-        """(hits of page `number`, ranked candidates): the pages slice the best CANDIDATES documents."""
+        """(hits of page `number`, ranked candidates, whether more matched than were ranked).
+
+        The pages slice the best CANDIDATES documents. For a one-word query, a document holding only another spelling
+        comes after every one holding the word itself."""
+        if size < 1 or number < 1:
+            raise ValueError("size and page number start at 1")
         he, he_stems, en = _q_terms(query)
         whole = self._whole_forms(he)
         q = self._query(query, whole)
         if q is None:
-            return [], 0
+            return [], 0, False
         clauses = [(tantivy.Occur.Must, q)]
         clauses += [(tantivy.Occur.Must, tantivy.Query.const_score_query(f, 0.0)) for f in self._filters(**filters)]
-        hits = self.searcher.search(tantivy.Query.boolean_query(clauses), limit=max(size, CANDIDATES),
-                                    count=False).hits
+        pool = max(size, CANDIDATES)
+        hits = self.searcher.search(tantivy.Query.boolean_query(clauses), limit=pool + 1, count=False).hits
+        capped, hits = len(hits) > pool, hits[:pool]
         if not hits:
-            return [], 0
+            return [], 0, False
+        later = set()
+        word = whole.get(he[0]) if len(he) == 1 and not en else None
+        if word and word.variants:
+            only = tantivy.Query.const_score_query(self._other_spelling_only(word), 0.0)
+            found = self.searcher.search(tantivy.Query.boolean_query(clauses + [(tantivy.Occur.Must, only)]),
+                                         limit=pool, count=False).hits
+            later = {(a.segment_ord, a.doc) for _, a in found}
         priors = self.searcher.fast_field_values("prior", [a for _, a in hits])
-        ranked = sorted(((score * p, i, a) for i, ((score, a), p) in enumerate(zip(hits, priors))),
-                        key=lambda t: (-t[0], t[1]))
+        ranked = sorted((((a.segment_ord, a.doc) in later, -score * p, i, a)
+                         for i, ((score, a), p) in enumerate(zip(hits, priors))), key=lambda t: t[:3])
         plain = {s for word, s in zip(he, he_stems) if word not in whole}
-        forms = {form: word for word, found in whole.items() for form in found}
+        forms = {form: w for w, held in whole.items() for form in held.same + held.variants}
         out = []
-        for score, _, address in ranked[(number - 1) * size:number * size]:
+        for _, negated, _, address in ranked[(number - 1) * size:number * size]:
             d = self.searcher.doc(address).to_dict()
             first = {k: (d.get(k) or [""])[0] for k in STORED if k != "text"}
             text = bytes(d["text"][0]).decode("utf-8") if d.get("text") else ""
-            first["score"] = round(score, 3)
+            first["score"] = round(-negated, 3)
             first["snippet"] = (snippet(text, set(he_stems), set(en), plain=plain, forms=forms)
                                 or first["he_ref"] or first["ref"])
             out.append(first)
-        return out, len(ranked)
+        return out, len(ranked), capped
 
 
 _SENTENCE = re.compile(r"(?<=[.!?׃:])\s+|\n+")

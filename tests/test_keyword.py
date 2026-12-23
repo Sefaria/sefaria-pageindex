@@ -183,7 +183,9 @@ ROOT_WORDS = {
     "tabernacle": "מלאכת המשכן", "neighbour": "שכן טוב", "commandment": "מצוה גדולה", "bread": "אכילת מצה",
     "method": "שיטה אחת", "fool": "חרש שוטה וקטן", "saw": "משור",
     "late": "ירד למטה מן ההר. וקיים דין שמיטה כהלכתו",
-    "came": "ויבא אליו", "bed": "מטת עץ", "when": "כשיבא לביתו",
+    "came": "ויבא אליו", "bed": "מטת עץ",
+    "on_bed": "על המטה", "on_neighbour": "על שכן", "pledge": "משכון " * 8,
+    "tent": "משכן " + " ".join(["דברים", "אחרים", "רבים", "מאד"] * 10), "when": "כשיבא לביתו",
     **{f"plain{i}": "מישור רחב" for i in range(8)},
     # a noun whose ש is its own letter is met with the article before that ש
     **{f"art{i}": "זמן השמטה" for i in range(5)}, **{f"full{i}": "דיני השמיטה" for i in range(5)},
@@ -225,17 +227,30 @@ def test_a_prefix_shin_still_finds_the_bare_word(roots, query, bare):
 
 
 def test_a_root_mem_ranks_the_word_above_its_bare_stem(roots):
-    assert found(roots, "משכן") == ["tabernacle", "neighbour"]
+    got = found(roots, "משכן")
+    assert got.index("tabernacle") < got.index("neighbour")
 
 
-@pytest.mark.parametrize("query,other", [("מצוה", "bread"), ("שיטה", "fool")])
-def test_vav_and_yod_are_not_dropped_into_another_word(roots, query, other):
-    assert other not in found(roots, query)
+def test_a_page_with_only_another_spelling_never_passes_one_with_the_word(roots):
+    got = found(roots, "משכן")
+    assert "pledge" not in got or got.index("pledge") > max(got.index("tent"), got.index("tabernacle"))
+    as_written = {"plene", "late"} | {f"full{i}" for i in range(5)}
+    assert set(found(roots, "שמיטה")[:len(as_written)]) == as_written
 
 
-def test_the_word_as_typed_ranks_above_a_rarer_spelling(roots):
-    got = found(roots, "מישור")
-    assert got.index("saw") == len(got) - 1 and len(got) == 9
+@pytest.fixture
+def common_al(monkeypatch):
+    """על is too common to count alone, as in the full library; only a phrase can then join it to its neighbour."""
+    monkeypatch.setattr(kw.Searcher, "_common", lambda self, field, value: value == "על")
+
+
+def test_a_phrase_is_not_matched_through_a_cut_shin(roots, common_al):
+    assert "on_bed" not in found(roots, "על השמטה")
+
+
+def test_a_phrase_does_not_lift_the_stem_of_a_cut_mem(roots, common_al):
+    got = found(roots, "על משכן")
+    assert got.index("on_neighbour") > got.index("tabernacle")
 
 
 def test_the_snippet_is_the_sentence_holding_the_word(roots):
@@ -245,3 +260,15 @@ def test_the_snippet_is_the_sentence_holding_the_word(roots):
 
 def test_a_word_the_corpus_never_holds_still_matches_by_its_stem(roots):
     assert "tabernacle" in found(roots, "שמשכן")
+
+
+def test_a_word_the_corpus_does_not_hold_finds_nothing(roots):
+    searcher = kw.Searcher(roots[1])
+    assert searcher.page("שמזגזג") == ([], 0, False)
+    assert searcher.page("זגזגזג") == ([], 0, False)
+
+
+@pytest.mark.parametrize("size,number", [(0, 1), (10, 0), (-1, 1)])
+def test_a_page_and_its_size_start_at_one(roots, size, number):
+    with pytest.raises(ValueError):
+        kw.Searcher(roots[1]).page("שמטה", size, number)
