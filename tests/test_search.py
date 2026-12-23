@@ -366,7 +366,7 @@ def test_mcp_over_stdio(world):
 
     async def run():
         async with Client(stdio_client(server), read_timeout_seconds=60) as c:
-            assert len((await c.list_tools()).tools) == 9
+            assert len((await c.list_tools()).tools) == 10
             ok = await c.call_tool("get_content", {"ref": "Genesis 1:3"})
             assert "light" in json.loads(ok.content[0].text)["text"]
             assert (await c.call_tool("get_content", {})).is_error
