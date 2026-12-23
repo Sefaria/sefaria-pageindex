@@ -65,8 +65,9 @@ words are found only this way. A question about one passage, or over several wor
    message. Give each its range (`ref`, or every item of `refs`, with `parts`), the question word for word, the
    parts of the question as a numbered list, and: "Read every part. Return every passage that bears on any numbered
    part, also one that never uses the question's own words." Then go to section 5; for a part that a reader did not
-   list as read, send a reader again. Name in the answer any ref listed under `not_covered`.
-3. `whole: false`: follow the normal procedure, and say in the answer which parts of the work were not covered.
+   list as read, send a reader once more; if it is still unread, say so in the answer. Name in the answer any ref listed under `not_covered`.
+3. `whole: false`: follow the normal procedure, and say in the answer which parts of the work it rests on and that
+   the rest was not read.
 
 ## 3. Pick scopes and send librarians
 
@@ -104,7 +105,8 @@ Stop when the question is answered from text that was read, or when further sear
 
 Write the answer in the question's language: what was asked, and nothing about how the search was done. No tool
 names, no `not_found`, no "I read", "I checked" or "the reader reported": for something not established, say what the
-sources at hand do not settle, not what you did. Open with the substance. Explain each source in your own words, with its own words quoted where they matter, and cite each
+sources at hand do not settle, not what you did. The one exception is a work that was not read whole: say which
+parts the answer rests on. Open with the substance. Explain each source in your own words, with its own words quoted where they matter, and cite each
 in the traditional form with a Sefaria link built from the English ref (spaces become `_`, `:` and section
 spaces become `.`): `[ברכות ב׳ א:ב׳](https://www.sefaria.org/Berakhot.2a.2)`. Say when the question's premise is
 false.

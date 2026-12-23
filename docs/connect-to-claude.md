@@ -11,8 +11,8 @@ use it.
 
 | | What you get | Where it works |
 |---|---|---|
-| **Plugin** (recommended) | Eight search tools, the command `/sefaria-pageindex:search`, and helpers that find places and quote them | Claude Code |
-| **MCP server only** | The same eight tools. Claude decides how to use them | Claude Code, or the Claude desktop app |
+| **Plugin** (recommended) | The search tools, the command `/sefaria-pageindex:search`, and helpers that find places and quote them | Claude Code |
+| **MCP server only** | The same tools. Claude decides how to use them | Claude Code, or the Claude desktop app |
 
 ## What you need
 

@@ -173,3 +173,38 @@ def test_a_work_that_does_not_divide_into_readers_is_not_planned(service, cap):
     cap(20)          # the whole work fits eight readers, one of its passages does not fit one
     out = service.call("reading_plan", {"work": "small-book"})
     assert out["tokens"] <= 20 * plan.MAX_READERS and out["whole"] is False and "readers" not in out
+
+
+def test_a_reader_never_gets_more_refs_than_the_limit(service, cap, monkeypatch):
+    size = service.call("reading_plan", {"work": "gated"})["tokens"]
+    for limit in range(size - 1, size // 2, -1):               # a cap under which one reader gets several refs
+        cap(limit)
+        if max(len(r.get("refs", [])) for r in service.call("reading_plan", {"work": "gated"})["readers"]) > 1:
+            break
+    monkeypatch.setattr(plan, "MAX_REFS", 1)
+    service.planner.cache.clear()
+    out = service.call("reading_plan", {"work": "gated"})
+    assert out["whole"] and all("refs" not in r for r in out["readers"])
+    assert read_all(service, out) == work_lines(service, "gated")
+    monkeypatch.setattr(plan, "MAX_READERS", len(out["readers"]) - 1)
+    service.planner.cache.clear()
+    out = service.call("reading_plan", {"work": "gated"})
+    assert out["whole"] is False and "pieces" in out["note"] and "readers" not in out
+    service.planner.cache.clear()
+
+
+def test_ranges_that_never_resolve_cost_a_few_tries_each(service, monkeypatch):
+    tried = []
+    monkeypatch.setattr(plan, "_parts", lambda lib, refs, ref, first, last: tried.append(ref) or (1 if first is last else None))
+    nodes = [plan.Node("s", f"Book {i}", i, i) for i in range(1, 401)]
+    out, missing = plan._write(None, None, nodes)
+    assert [r["ref"] for r in out] == [n.ref for n in nodes] and not missing
+    assert len(tried) < 400 * 20
+
+
+def test_the_cache_keeps_what_was_used_last(service, monkeypatch):
+    monkeypatch.setattr(plan, "_CACHE", 2)
+    service.planner.cache.clear()
+    for work in ("small-book", "gated", "small-book", "split"):
+        service.call("reading_plan", {"work": work})
+    assert list(service.planner.cache) == ["small-book", "split"]

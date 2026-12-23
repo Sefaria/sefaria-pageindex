@@ -16,6 +16,7 @@ from search.refs import join_range
 # 80,000 Haiku tokens of text, and the reader stays under the 100,000 where the price of a request goes up fivefold.
 CAP = 40_000
 MAX_READERS = 8
+MAX_REFS = 40          # of one reader: each is a call of its own
 _CACHE = 64
 
 
@@ -95,9 +96,9 @@ def _even(units: list, n: int) -> list:
     return _pack(units, low)
 
 
-def _groups(units: list) -> list:
+def _groups(units: list, fewest: int = 1) -> list:
     """As few groups under the cap as hold the work. When eight are not enough, chapters are cut inside."""
-    fewest = max(1, math.ceil(sum(u.size for u in units) / CAP))
+    fewest = max(fewest, math.ceil(sum(u.size for u in units) / CAP))
     for over in (None, CAP // 4, 0):
         if over is not None:
             units = [piece for u in units for piece in _cut(u, over)]
@@ -123,10 +124,11 @@ def _candidates(first: Node, last: Node):
     if first is last:
         yield first.ref
         return
-    for a, b in ((first, last), (first.leaf(), last.leaf(-1))):
-        x, y = position(a.ref), position(b.ref)
+    ends = {(first.ref, last.ref): None, (first.leaf().ref, last.leaf(-1).ref): None}          # once when they are leaves
+    for a, b in ends:
+        x, y = position(a), position(b)
         if x and y and x[0] == y[0] and len(x[1]) == len(y[1]):
-            yield join_range(a.ref, b.ref)
+            yield join_range(a, b)
 
 
 def _parts(lib, refs, ref: str, first: Node, last: Node):
@@ -146,12 +148,24 @@ def _parts(lib, refs, ref: str, first: Node, last: Node):
         return None
 
 
+def _ends(first: int, last: int):
+    """Where to try to end a range that starts at `first`: the last eight places, then half the way each time, so
+    that a work whose ranges do not resolve costs a few tries for each start and not one for each pair."""
+    for j in range(last, max(first, last - 8), -1):
+        yield j
+    j = max(first, last - 8)
+    while j > first:
+        yield j
+        j = (first + j) // 2
+    yield first
+
+
 def _write(lib, refs, nodes: list) -> tuple:
     """([{ref, parts}], refs that no get_content call reads) for consecutive nodes, in as few refs as resolve."""
     out, missing, nodes, i = [], [], list(nodes), 0
     while i < len(nodes):
         found = None
-        for j in range(len(nodes) - 1, i - 1, -1):
+        for j in _ends(i, len(nodes) - 1):
             for ref in _candidates(nodes[i], nodes[j]):
                 parts = _parts(lib, refs, ref, nodes[i], nodes[j])
                 if parts:
@@ -184,16 +198,14 @@ class Planner:
             return self._too_large(out, card["tokens"], limit)
         scopes = self.lib.cards.primary(slug)
         stamp = (CAP, MAX_READERS, *(self.lib._page_stamp(s) for s in scopes))
-        with self.lock:
+        with self.lock:                        # one plan at a time: simultaneous calls for a work wait for its first
             hit = self.cache.get(slug)
-        if hit and hit[0] == stamp:
-            return hit[1]
-        out = self._plan(out, scopes, limit)
-        with self.lock:
-            self.cache[slug] = (stamp, out)
+            if not hit or hit[0] != stamp:
+                hit = self.cache[slug] = (stamp, self._plan(out, scopes, limit))
+            self.cache.move_to_end(slug)
             while len(self.cache) > _CACHE:
                 self.cache.popitem(last=False)
-        return out
+            return hit[1]
 
     @staticmethod
     def _too_large(out: dict, size: int, limit: int) -> dict:
@@ -207,17 +219,26 @@ class Planner:
         size = sum(r.size for r in roots)
         if size > limit or not roots:
             return self._too_large(out, size, limit)
-        readers, missing = [], []
-        groups = _groups([u for r in roots for u in _units(r)])
-        if max(sum(u.size for u in g) for g in groups) > CAP * 11 // 10:          # long passages: no even division
-            return self._too_large(out, size, limit)
-        for group in groups:
-            chosen = set(group)
-            refs, lost = _write(self.lib, self.refs, [n for r in roots for n in _cover(r, chosen)])
-            missing += lost
-            if refs:
-                entry = refs[0] if len(refs) == 1 else {"refs": refs}
-                readers.append(dict(entry, tokens=sum(u.size for u in group)))
+        units, count = [u for r in roots for u in _units(r)], 1
+        while True:
+            groups = _groups(units, count)
+            if max(sum(u.size for u in g) for g in groups) > CAP * 11 // 10:      # long passages: no even division
+                return self._too_large(out, size, limit)
+            readers, missing, most = [], [], 0
+            for group in groups:
+                chosen = set(group)
+                refs, lost = _write(self.lib, self.refs, [n for r in roots for n in _cover(r, chosen)])
+                missing += lost
+                most = max(most, len(refs))
+                if refs:
+                    entry = refs[0] if len(refs) == 1 else {"refs": refs}
+                    readers.append(dict(entry, tokens=sum(u.size for u in group)))
+            if most <= MAX_REFS:
+                break
+            count = max(len(groups) + 1, math.ceil(sum(len(r.get("refs") or [r]) for r in readers) / MAX_REFS))
+            if count > MAX_READERS:
+                return dict(out, tokens=size, whole=False, note="Made of too many separate pieces to read whole: "
+                            "search it in the ordinary way, and say in the answer that the work was not read whole.")
         out.update(tokens=size, whole=True, readers=readers)
         if missing:
             out.update(not_covered=missing,
