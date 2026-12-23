@@ -52,7 +52,8 @@ def test_hits_come_from_the_other_works_of_the_author_and_are_spread(service):
     out = service.call("other_works", {"work": "Asked Book", "queries": ["גלגול", "גלגול הנשמה"]})
     assert out["author"] == "Ramchal" and out["other_works"] == 3
     titles = [h["title"] for h in out["hits"]]
-    assert titles.count("Long Book") == author.PER_BOOK and titles.count("Short Book") == 1
+    assert titles.count("Long Book") == 8 and titles.count("Short Book") == 1
+    assert set(titles[:5]) == {"Long Book", "Short Book", "Joint Book"}
     assert set(titles) == {"Long Book", "Short Book", "Joint Book"}
     assert len({h["ref"] for h in out["hits"]}) == len(out["hits"])
     for hit in out["hits"]:
@@ -79,7 +80,7 @@ def test_a_joint_author_reaches_the_works_of_each(service):
 def test_the_sections_of_one_book_share_its_places(service):
     out = service.call("other_works", {"work": "Big Code, Part A", "queries": ["גלגול"]})
     titles = [h["title"] for h in out["hits"]]
-    assert sum(t.startswith("Big Code") for t in titles) == author.PER_BOOK and "Letters" in titles
+    assert sum(t.startswith("Big Code") for t in titles[:4]) == author.PER_BOOK and "Letters" in titles[:4]
 
 
 def test_queries_are_trimmed_counted_once_and_bounded(service, monkeypatch):
@@ -89,3 +90,14 @@ def test_queries_are_trimmed_counted_once_and_bounded(service, monkeypatch):
     service.call("other_works", {"work": "asked", "queries": ["גלגול", " גלגול ", "?!"] + [f"מילה{i}" for i in range(50)]})
     assert asked[0] == "גלגול" and len(asked) == len(set(asked)) == author.MAX_QUERIES
     assert service.call("other_works", {"work": "nameless", "queries": ["?!"]})["not_found"]
+
+
+def test_a_very_long_book_does_not_hide_a_short_one(service, monkeypatch):
+    monkeypatch.setattr(author, "POOL", 5)          # Long Book alone fills it
+    titles = {h["title"] for h in service.call("other_works", {"work": "asked", "queries": ["ענין הגלגול והנשמה חלק"]})["hits"]}
+    assert {"Long Book", "Short Book"} <= titles
+
+
+def test_places_left_over_go_to_the_next_best_hits(service):
+    hits = service.call("other_works", {"work": "Letters", "queries": ["גלגול"]})["hits"]
+    assert len(hits) == author.MAX_HITS and all(h["title"].startswith("Big Code") for h in hits)

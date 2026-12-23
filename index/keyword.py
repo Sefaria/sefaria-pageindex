@@ -663,7 +663,7 @@ class Searcher:
         """Hits (ref, he_ref, scope, work, category, title, kind, score, snippet, source), best first."""
         return self.page(query, limit, **filters)[0]
 
-    def page(self, query: str, size: int = 10, number: int = 1, not_work: str = "", **filters) -> tuple:
+    def page(self, query: str, size: int = 10, number: int = 1, not_work: list = (), **filters) -> tuple:
         """(hits of page `number`, ranked candidates, whether more matched than were ranked).
 
         The pages slice the best CANDIDATES documents. For a one-word query matched by written forms, the documents
@@ -678,7 +678,7 @@ class Searcher:
         clauses = [(tantivy.Occur.Must, q)]
         clauses += [(tantivy.Occur.Must, tantivy.Query.const_score_query(f, 0.0)) for f in self._filters(**filters)]
         if not_work:
-            clauses.append((tantivy.Occur.MustNot, tantivy.Query.term_query(self.schema, "work", not_work)))
+            clauses.append((tantivy.Occur.MustNot, tantivy.Query.term_set_query(self.schema, "work", list(not_work))))
         pool = max(size, CANDIDATES)
         hits = self.searcher.search(tantivy.Query.boolean_query(clauses), limit=pool + 1, count=False).hits
         capped, hits = len(hits) > pool, hits[:pool]

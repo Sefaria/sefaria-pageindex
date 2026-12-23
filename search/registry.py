@@ -91,10 +91,10 @@ TOOLS = (
          "entry for each reader, with the parts get_content answers for each ref. A work too large to read whole "
          "answers whole: false.",
          {"work": _s("Slug, English or Hebrew title")}, ("work",), "reading_plan", aliases=(("q", "work"),)),
-    Tool("other_works", "The best passages in the author's other works, for a question about one work: at most 12, at "
-         "most 3 of one work. A hit only shares words with the query: read it before you use it.",
+    Tool("other_works", "The best passages in the author's other works, for a question about one work: at most 12, "
+         "spread over the author's books. Only the first 6 queries are used. A hit only shares words with the query: read it before you use it.",
          {"work": _s("Slug, English or Hebrew title of the work the question is about"),
-          "queries": _list("2 to 4 wordings of the subject, in Hebrew and English")},
+          "queries": _list("2 to 4 wordings of the subject alone, in Hebrew and English, without the work's title")},
          ("work", "queries"), "other_works", aliases=(("q", "queries"), ("query", "queries"))),
     Tool("get_links", "Commentaries, parallels and other links of a ref, a page at a time.",
          {"ref": _s("A ref or range"), "type": _s("Only this link type, for example 'commentary'"),
