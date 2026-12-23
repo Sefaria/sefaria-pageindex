@@ -137,8 +137,8 @@ Keritot	William Davidson Edition - Vocalized Aramaic
 Meilah	William Davidson Edition - Vocalized Aramaic
 Tamid	William Davidson Edition - Vocalized Aramaic
 Niddah	William Davidson Edition - Vocalized Aramaic
-Mishneh Torah, Transmission of the Oral Law	Mechon Mamre Mishneh Torah
-Mishneh Torah, Positive Mitzvot	Mechon-mamre Mishneh Torah
+Mishneh Torah, Transmission of the Oral Law	Wikisource Mishneh Torah
+Mishneh Torah, Positive Mitzvot	Wikisource Mishneh Torah
 Mishneh Torah, Negative Mitzvot	Wikisource Mishneh Torah
 Mishneh Torah, Overview of Mishneh Torah Contents	Wikisource Mishneh Torah
 Mishneh Torah, Foundations of the Torah	Torat Emet 363
@@ -1047,7 +1047,7 @@ Rashba on Eruvin	Gerlitz edition, published by Oraita
 Rashba on Megillah	Gerlitz edition, published by Oraita
 Rashba on Rosh Hashanah	Gerlitz edition, published by Oraita
 Rashba on Shabbat	Gerlitz edition, published by Oraita
-Rashba on Gittin	Chidushei HaRashba. Warsaw 1883.
+Rashba on Gittin	Gerlitz edition, published by Oraita
 Rashba on Ketubot	Gerlitz edition, published by Oraita
 Rashba on Kiddushin	Gerlitz edition, published by Oraita
 Rashba on Nedarim	Gerlitz edition, published by Oraita
@@ -4572,7 +4572,7 @@ Metzudat David on Haggai	On Your Way
 Metzudat David on Hosea	On Your Way
 Metzudat David on I Kings	On Your Way
 Metzudat David on I Samuel	On Your Way
-Metzudat David on II Kings	On Your Way 
+Metzudat David on II Kings	On Your Way
 Metzudat David on II Samuel	On Your Way
 Metzudat David on Isaiah	On Your Way
 Metzudat David on Jeremiah	On Your Way
@@ -4685,7 +4685,7 @@ Or HaChaim on Numbers	Vocalized Edition
 Palgei Mayim on Lamentations	Alshich on Five Megillot, Warsaw, 1862
 Pardes Yosef	Piotrkow, 1930
 Penei David	Penei David -- Torat Emet
-Rabbeinu Bahya	Midrash Rabbeinu Bachya [ben Asher]. Warsaw, 1878
+Rabbeinu Bahya	Sefaria Vocalized Edition
 Rabbeinu Chananel on Deuteronomy	Migdal Chananel, Berlin, 1876
 Rabbeinu Chananel on Exodus	Migdal Chananel, Berlin, 1876
 Rabbeinu Chananel on Genesis	Migdal Chananel, Berlin, 1876
@@ -4749,7 +4749,7 @@ Rashi on Ezekiel	Sefaria vocalized edition
 Rashi on Habakkuk	Sefaria vocalized edition
 Rashi on Haggai	Sefaria vocalized edition
 Rashi on Hosea	Sefaria vocalized edition
-Rashi on I Kings	On Your Way -- new
+Rashi on I Kings	The Metsudah Tanach series, Lakewood, N.J 
 Rashi on I Samuel	Sefaria vocalized edition
 Rashi on II Kings	The Metsudah Tanach series, Lakewood, N.J
 Rashi on II Samuel	Sefaria vocalized edition
@@ -4783,7 +4783,7 @@ Rashi on Proverbs	Sefaria vocalized edition
 Rashi on Psalms	Sefaria vocalized edition
 Rashi on Ruth	The Metsudah Five Megillot, Lakewood, N.J., 2001
 Rashi on Song of Songs	The Metsudah Five Megillot, Lakewood, N.J., 2001
-Rav Hirsch on Torah	try hebrew
+Rav Hirsch on Torah	Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de]
 Reggio on Torah	Vienna, 1821
 Rishon LeTzion on I Samuel	Jerusalem, 1915
 Rishon LeTzion on II Samuel	Jerusalem, 1915
@@ -4928,7 +4928,7 @@ Introductions to Amoraic Literature	Jerusalem, 1962
 Introductions to Tanaitic Literature	Jerusalem, 1957
 Introductions to the Babylonian Talmud	William Davidson Edition - Hebrew
 Mevo HaTalmud (Chajes)	Mevo HaTalmud, Lemberg 1928
-Avot DeRabbi Natan	Schechter edition, Recension A, Vienna, 1887
+Avot DeRabbi Natan	Talmud Bavli, Vilna 1883 ed.
 Avot DeRabbi Natan, Recension B	Vienna, 1887
 Tractate Avadim	Talmud Bavli, Vilna 1883 ed.
 Tractate Derekh Eretz Rabbah	Talmud Bavli, Vilna 1883 ed.
@@ -4961,7 +4961,7 @@ Ohel Ya'akov on Torah	Jerusalem, 2009
 Ohev Ger	Ohev Ger, Philoxenus sive de Onkelosi, Vienna, 1830
 Ohr Chadash	Ohr Chadash, with footnotes and annotations by Rabbi Yehoshua D. Hartman, Machon Yerushalyim, 2014
 Tevat Gome	Tevat Gome, Frankfurt an der Oder, 1782
-Tze'enah Ure'enah	AI-assisted translation
+Tze'enah Ure'enah	Vilna, 1895
 Aderet Eliyahu	Aderet Eliyahu, Halberstadt, 1860
 Nachal Sorek	Torah Ohr, Livorno 1795
 Rosh David	Rosh David, Mantova 1776
@@ -4982,8 +4982,8 @@ The Torah; A Women's Commentary	<none>
 Tribal Lands	<none>
 Ish Leshivto; on Judges	Rabbi Avraham Remer, Bet El, 1998
 Essays in Ethics; A Weekly Reading of the Jewish Bible	<none>
-I Believe; A Weekly Reading of the Jewish Bible	Ani Ma'amin, trans. by Tsur Ehrlich, Maggid Books, 2024
-Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible	Sefaria Community Translation [he]
+I Believe; A Weekly Reading of the Jewish Bible	OU Press, The Rabbi Sacks Legacy, Maggid Books, 2022
+Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible	The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020
 Lessons in Leadership; A Weekly Reading of the Jewish Bible	<none>
 Lessons in Leadership; Hebrew Edition	Shiurim BeManhigut, trans. by Tsur Ehrlich, Maggid Book, 2023
 Studies in Spirituality; A Weekly Reading of the Jewish Bible	<none>
@@ -5009,11 +5009,11 @@ Jerusalem Talmud Maaser Sheni	The Jerusalem Talmud, edition by Heinrich W. Gugge
 Jerusalem Talmud Challah	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Orlah	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Bikkurim	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
-Jerusalem Talmud Shabbat	Mechon-Mamre
+Jerusalem Talmud Shabbat	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Eruvin	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Pesachim	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Yoma	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
-Jerusalem Talmud Shekalim	Mechon-Mamre
+Jerusalem Talmud Shekalim	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Sukkah	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Rosh Hashanah	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
 Jerusalem Talmud Beitzah	The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015
@@ -5052,7 +5052,7 @@ Tosefta Peah	Tosefta Pei'ah - Machon Mamre
 Tosefta Bava Batra	Tosefta Bava Batra - Machon Mamre
 Tosefta Demai	Tosefta Dem'ai
 Tosefta Kelim Batra	Tosefta Keilim Batra - Machon Mamre
-Tosefta Menachot	Rabbi Mike Feuer
+Tosefta Menachot	Tosefta Menahot - Machon Mamre
 Tosefta Nedarim	Tosefta Nedarim - Machon Mamre
 Tosefta Pesachim	Tosefta Pesachim
 Tosefta Bekhorot	Tosefta Bekhorot - Machon Mamre
@@ -5133,7 +5133,7 @@ Tosefta Moed Katan (Lieberman)	The Tosefta according to to codex Vienna. Third A
 Tosefta Chagigah (Lieberman)	The Tosefta according to to codex Vienna. Third Augmented Edition, JTS 2001
 Tur	Orach Chaim, Vilna, 1923
 Zohar	Vocalized Zohar, Israel 2013
-Eight Chapters	Wikisource
+Eight Chapters	The Eight Chapters of Maimonides on Ethics, by Joseph I Gorfinkle
 Orot HaKodesh	Orot HaKodesh -- Wikitext
 Mekor Mayim Chayim on Baal Shem Tov	Sefer Baal Shem Tov. Lodz, 1938
 Sources and References on Likkutei Torah	Kehot Publication Society
@@ -5989,7 +5989,7 @@ Ketonet Pasim	Eichen edition. Jerusalem, 2011
 Maggid Devarav leYaakov	Maggid Devarav leYa'akov, Koretz, 1781
 Me'or Einayim	Me'or Einayim -- OYW
 Noam Elimelekh	 Noam Elimelech, Lvov, 1788.
-Peri HaAretz	Pri Haaretz -- wikisource
+Peri HaAretz	Pri Haaretz, Kopyst 1814
 Toldot Yaakov Yosef	Eichen edition. Jerusalem, 2011
 Tzava'at HaRivash	Warsaw, 1913
 Tzofnat Paneach	Eichen edition. Jerusalem, 2011
@@ -6220,11 +6220,11 @@ Man and God	Detroit: Wayne State University Press, 1969
 The Scientific and the Religious World View	The Scientific and the Religious World View
 Towards Historic Judaism	Oxford: East and West Library, 1943
 Unity in Judaism	Jewish perspectives, Jewish communal Affairs Department, NY. 1986
-What is the Talmud	Translated from the English by Avraham Berkovits, Jerusalem, 2013
+What is the Talmud	Berlin: Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]
 With God in Hell	New York: Sanhedrin Press, c1979
 Arguments for the Sake of Heaven	Arguments for the Sake of Heaven, Maggid Books, 2023
 Ceremony and Celebration Family Edition, The Hagim	Ceremony & Celebration Family Edition, Maggid Books, 2023
-Ceremony and Celebration; Introduction to the Holidays	Moadim Lesicha, trans. by Tsur Ehrlich, Maggid Books, 2019
+Ceremony and Celebration; Introduction to the Holidays	Maggid Books, 2017
 Community of Faith	Maggid Books, 2024
 Crisis and Covenant; Jewish Thought after the Holocaust	Crisis and Covenant, Maggid Books, 2023
 Faith in the Future	Maggid Books, 2024
@@ -6329,14 +6329,14 @@ Machzor Yom Kippur Sefard	Machzor Yom Kippur
 Rabbi Sacks on Rosh HaShana Mahzor	<none>
 Rabbi Sacks on Yom Kippur Mahzor	<none>
 Selichot Edot HaMizrach	Selichot Edot HaMizrach - Torat Emet
-Selichot Nusach Ashkenaz Lita	Nusach Chabad -- Based on text from Wikisource
+Selichot Nusach Ashkenaz Lita	Selichot Nusach Lita -- Wikisource
 Selichot Nusach Lita Linear	The Metsudah Selichos: Hebrew text, Metsudah Publications, 1986
 Selichot Nusach Polin	Selichot Nusach Polin -- Wikisource
 The Koren Rosh HaShana Mahzor; Ashkenaz	<merged>
 The Koren Yom Kippur Mahzor; Ashkenaz	<merged>
-Unetaneh Tokef	Goldshmidt with ms emendation
+Unetaneh Tokef	מבוססים על המחזור של קורן בהגהותיו ובביאוריו של דניאל גולדשמידט 
 Akdamut Milin	According to the NLI Piyyut database
-Birkat Hamazon	Birkat Hamazon -- Ari
+Birkat Hamazon	Birkat Hamazon -- Ashkenaz
 Hadran	Wikipedia Hadran
 Hadran for Tanakh	Rav Yona Reiss's version
 Hallel	Public Domain
@@ -6356,7 +6356,7 @@ Keter Malkhut	Mahberet miShire Kodesh, I. Davidson. JPS, Philadelphia, 1923
 Lekha Dodi	Wikisource
 Shalom Aleichem	Shalom Alechem
 Shir HaKavod	Davkawriter
-Yedid Nefesh	Contemporary Version 
+Yedid Nefesh	Original version
 Rabbi Sacks on Siddur	<none>
 Shabbat Siddur Sefard Linear	The Metsudah Siddur, Metsudah Publications, 1981 - HE
 The Koren Shalem Siddur; Ashkenaz	<merged>
@@ -6539,7 +6539,7 @@ The Book of Susanna	Leipzig, 1830, Wikisource
 The Testaments of the Twelve Patriarchs	Tsavaat HaShevatim -- Wikisource
 The Wisdom of Solomon	Chokhmat Shlomo, Warsaw 1885
 Against Apion	Kadmut haYehudim -- ed. Simhoni, Berlin 1928 -- Wikisource
-The Antiquities of the Jews	AI Translation
+The Antiquities of the Jews	Yemei am olam, trans. Kalman Schulman. Vilna, 1886
 The War of the Jews	The Jewish Wars, trans. Y.N. Simhoni, Warsaw, 1923
 Against Flaccus	Tel Aviv, 1936
 Allegorical Interpretation of Genesis	<none>

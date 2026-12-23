@@ -2,6 +2,10 @@
 
 Markdown rules (plan "Markdown rules"):
   * `# <scope title>` on line 1; only ATX `#` headings at contiguous levels; the heading text is the English ref.
+  * the main text is the work's original where the export has it. For most works that is Hebrew or Aramaic and the
+    second text is English. A book written in another language has that text first (works.resolved.json: `lang` of
+    the "hebrew" entry, which is the main text whatever its language) and a translation second. The fields named
+    he_* and en_* of the sidecar are those of the main and of the second text.
   * a leaf body = the cleaned Hebrew paragraph, a blank line, the cleaned English paragraph (a language that is
     empty is dropped; a leaf exists when either is non-empty). Every body paragraph is ONE line.
   * cleaning: English inline footnotes (`<sup class="footnote-marker">` and `<i class="footnote">` incl. nested tags)
@@ -169,7 +173,7 @@ class Inputs:
 def source_hash(shas: dict, fills: dict) -> str:
     """Hash of the inputs of a work; merged fill files join it only when the work has them."""
     parts = [shas["hebrew"] or "-", shas["english"] or "-", shas["schema"] or "-"]
-    parts += [f"fill-{k}:{fills[k]['sha256']}" for k in ("hebrew", "english") if k in fills]
+    parts += [f"fill-{k}:{p['sha256']}" for k in ("hebrew", "english") if k in fills for p in fl.pins(fills[k])]
     return hashlib.sha256("|".join(parts).encode()).hexdigest()
 
 
@@ -202,6 +206,13 @@ def input_paths(work, snapshot=DEFAULT_DEST) -> dict:
     }
 
 
+def languages(work) -> dict:
+    """{main_lang, other_lang} of a work whose main text is not Hebrew or Aramaic; empty for every other work."""
+    main = work["hebrew"].get("lang")
+    return {"main_lang": main, "other_lang": work["english"].get("lang", "en") if work["english"]["path"] else None
+            } if main else {}
+
+
 def _read_text(snapshot, rel):
     if not rel:
         return None
@@ -228,13 +239,17 @@ def load_inputs(work, snapshot=DEFAULT_DEST, manifest=None) -> Inputs:
     shas = input_shas(work, snapshot, manifest, fills_cfg)
     text = {lang: _read_text(snapshot, paths[lang]) for lang in ("hebrew", "english")}
     fills = {}
-    for lang, pin in fills_cfg["works"].get(work["title"], {}).items():
-        raw = (fl.cache_dir() / pin["path"]).read_bytes()
-        if hashlib.sha256(raw).hexdigest() != pin["sha256"]:
-            raise ValueError(f"{pin['path']}: cached merged file differs from config/fills.json")
-        text[lang], stats, _, _ = fl.fill(text[lang], json.loads(raw).get("text"), clean_text)
-        if stats["added"]:
-            fills[lang] = {"path": pin["path"], "sha256": pin["sha256"], **stats}
+    for lang, entry in fills_cfg["works"].get(work["title"], {}).items():
+        done = []
+        for pin in fl.pins(entry):
+            raw = (fl.cache_dir() / pin["path"]).read_bytes()
+            if hashlib.sha256(raw).hexdigest() != pin["sha256"]:
+                raise ValueError(f"{pin['path']}: cached fill file differs from config/fills.json")
+            text[lang], stats, _, _ = fl.fill(text[lang], json.loads(raw).get("text"), clean_text,
+                                              pin.get("version", "merged"))
+            done.append({**pin, **stats})
+        if any(d["added"] for d in done):
+            fills[lang] = done if isinstance(entry, list) else done[0]
     hv = work["hebrew"]["versionTitle"]
     he_version = {"<merged>": "merged", "<none>": None}.get(hv, hv)
     if "hebrew" in fills and he_version is None:
@@ -251,7 +266,7 @@ def flatten(text, path=(), out=None) -> dict:
     if isinstance(text, str):
         c = clean_text(text)
         if c:
-            out[path] = fl.Filled(c) if isinstance(text, fl.Filled) else c
+            out[path] = fl.Filled.of(c, text.version) if isinstance(text, fl.Filled) else c
     elif isinstance(text, list):
         for i, x in enumerate(text):
             flatten(x, path + (i,), out)
@@ -316,7 +331,7 @@ def attach_array(target: Node, base_ref: str, base_he: str, snode: dict, he_t, e
         del stack[len(p) - 1:]
         leaf = make(p, True)
         leaf.he, leaf.en = hm.get(p, ""), em.get(p, "")
-        leaf.he_fill, leaf.en_fill = isinstance(leaf.he, fl.Filled), isinstance(leaf.en, fl.Filled)
+        leaf.he_fill, leaf.en_fill = getattr(leaf.he, "version", ""), getattr(leaf.en, "version", "")
         parent.kids.append(leaf)
         last_leaf = (p, leaf, parent)
 
@@ -520,9 +535,9 @@ def render(root: Node, he_version, en_version, source_sha256) -> tuple:
             row["amud"] = True
         row["he_version"], row["en_version"], row["source_sha256"] = he_version, en_version, source_sha256
         if node.he_fill:
-            row["he_version"] = "merged"
+            row["he_version"] = node.he_fill
         if node.en_fill:
-            row["en_version"] = "merged"
+            row["en_version"] = node.en_fill
         lines.append("#" * level + " " + node.ref.strip())
         lines.append("")
         if node.leaf:
@@ -680,6 +695,7 @@ def write_work(res: dict, out_dir=DEFAULT_OUT) -> dict:
         "work": inp.title, "slug": slug, "stub": res["stub"], "gen_version": GEN_VERSION,
         "source_sha256": inp.source_sha256, "sources": input_paths(inp.work) | {"sha256": inp.shas},
         "he_version": inp.he_version, "en_version": inp.en_version,
+        **{k: v for k, v in languages(inp.work).items() if v},
         **({"fills": inp.fills} if inp.fills else {}),
         "unsplit": {"nodes": root.n, "depth": root.depth, "outline_tokens": sp.outline_tokens(root),
                     "by_perek_nodes": res["perek_root"].n if res["perek_root"] else None},

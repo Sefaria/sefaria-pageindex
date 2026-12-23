@@ -171,6 +171,8 @@ def measure_work(args) -> dict:
 def measure(works, listing, procs=3) -> list:
     jobs = []
     for w in works:
+        if w["hebrew"].get("lang"):      # its main text is not Hebrew: Sefaria's merged Hebrew is no measure of it
+            continue
         entry = {}
         for side, folder in LANGS:
             p = merged_path(w, folder, listing)
@@ -306,6 +308,10 @@ def expectations(stage_report) -> dict:
             if expect or why:
                 entry[side] = {"expect": expect, **({"documented": why} if why else {})}
         works[t] = entry
+    old = json.loads((sel.CONFIG / "gaps.json").read_text(encoding="utf-8"))["works"]
+    for w in works_resolved():           # not measured above: what the last build held stays the expectation
+        if w["hebrew"].get("lang") and w["title"] not in staged:
+            works[w["title"]] = old.get(w["title"], {})
     out = {"export": (CACHE / "last_export.txt").read_text(encoding="utf-8").strip(),
            "reasons": {"duplicate": "merged holds the passage under another index; the chosen version already has it",
                        "mismatch": "merged splits the text differently from the chosen version (string against list)",
@@ -357,7 +363,8 @@ def main(argv=None) -> int:
                 print(f"no schema for {w['title']}: {err}")
     cfg = pin(listing, (CACHE / "last_export.txt").read_text(encoding="utf-8").strip())
     print(f"added or repaired works: {len(added)}; works with fills: {len(cfg['works'])}")
-    return 0
+    from scripts import main_text
+    return main_text.apply()             # the fills of the corrected works are its own, not merged's
 
 
 if __name__ == "__main__":

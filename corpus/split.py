@@ -37,6 +37,7 @@ WRAPPER_COST = 20 + SUMMARY_RESERVE   # outline line of a range root + its own r
 MAX_SLUG = 200
 
 NIKKUD = re.compile("[֑-ׇ]")
+HEBREW = re.compile("[א-ת]")
 
 _ratios = None
 _enc = None
@@ -71,14 +72,11 @@ def count_tokens(text: str) -> int:
 
 
 def est_text_tokens(he: str, en: str) -> float:
-    """Estimated tokens of one leaf's Hebrew + English text (see module docstring)."""
+    """Estimated tokens of one leaf's main text + second text (see module docstring). Each is rated by its own
+    script: the main text of a book written in English is English, and its second text may be a Hebrew translation."""
     r = ratios()
-    t = 0.0
-    if he:
-        t += len(he) / (r["he_voc"] if NIKKUD.search(he) else r["he_unvoc"])
-    if en:
-        t += len(en) / r["en"]
-    return t
+    return sum(len(t) / r["he_voc" if NIKKUD.search(t) else "he_unvoc" if HEBREW.search(t) else "en"]
+               for t in (he, en) if t)
 
 
 def slugify(text: str) -> str:
@@ -117,8 +115,8 @@ class Node:
     en: str = ""
     leaf: bool = False
     anchor: bool = False
-    he_fill: bool = False      # this leaf's Hebrew / English came from merged, not from the chosen version
-    en_fill: bool = False
+    he_fill: str = ""          # the version this leaf's text was filled from, when it is not the chosen version
+    en_fill: str = ""
     # filled by finalize()
     he_chars: int = 0
     en_chars: int = 0

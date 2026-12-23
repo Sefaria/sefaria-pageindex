@@ -179,6 +179,7 @@ def run_select(compare=None, data_dir=DEFAULT_DATA, config_dir=CONFIG, refresh=F
     print(f"hebrew source: {src}; english merged: {en}")
     if missing:
         print(f"WARNING: {len(missing)} pinned versions gone from this export (merged used or none), e.g. {missing[:3]}")
+    print("now run: python scripts/main_text.py apply (the corrections of config/main-text.json)")
     if compare:
         diffs = compare_versions(config_dir, load_versions(compare))
         for d in diffs:
