@@ -208,6 +208,33 @@ def test_a_fragment_with_nearly_the_same_name_is_not_ours():
     assert (kind, detail) == ("lower priority", "On Your Way")
 
 
+def test_check_limits_public_api_concurrency_by_default(monkeypatch):
+    work = {"title": "Test Work", "hebrew": {"path": None, "versionTitle": "A", "source": "pinned"},
+            "english": {"path": None}}
+    files = {mt.sel.CONFIG / "works.resolved.json": {"works": [work]},
+             fl.FILLS_PATH: {"works": {}, "files": {}}, mt.RULES: {}}
+    monkeypatch.setattr(mt, "read", lambda p: files[p])
+    monkeypatch.setattr(mt, "ask", lambda path: [version("A")])
+    workers = []
+
+    class ImmediatePool:
+        def __init__(self, count):
+            workers.append(count)
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def map(self, fn, items):
+            return map(fn, items)
+
+    monkeypatch.setattr(mt, "ThreadPoolExecutor", ImmediatePool)
+    assert mt.check() == 0
+    assert workers == [3]
+
+
 def test_check_reports_new_findings_and_accepts_the_listed(monkeypatch, tmp_path, capsys):
     def work(title, name):
         return {"title": title, "hebrew": {"path": None, "versionTitle": name, "source": "pinned"},

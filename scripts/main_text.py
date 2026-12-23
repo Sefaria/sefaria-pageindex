@@ -1,7 +1,7 @@
 """The main text of every work: apply the corrections of config/main-text.json, and check the choice against Sefaria.
 
   python scripts/main_text.py apply     download the files the corrections name; write them into the work lists and fills
-  python scripts/main_text.py check     every pinned work against Sefaria's versions (public API, about 6 minutes);
+  python scripts/main_text.py check     every pinned work against Sefaria's versions (public API, three requests at a time);
                                         exit 1 when a work has a finding that config/main-text.json does not accept,
                                         or could not be checked. Run it before every library release. It needs the
                                         export files (snapshot and merged cache) and the generated library.
@@ -282,7 +282,7 @@ def online_findings(work: dict) -> list:
     return []
 
 
-def check(offline=False, report=None, workers=12) -> int:
+def check(offline=False, report=None, workers=3) -> int:
     works, fills = read(sel.CONFIG / "works.resolved.json")["works"], read(fl.FILLS_PATH)
     accepted = read(RULES).get("accepted", {})
 
