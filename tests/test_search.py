@@ -421,3 +421,23 @@ def test_suggest_from_many_threads(service):
     with ThreadPoolExecutor(8) as pool:
         answers = list(pool.map(service.refs.suggest, ["Genesiss"] * 32))
     assert all(a == answers[0] for a in answers)
+
+
+def test_search_text_pages_the_ranked_candidates(service):
+    every = service.call("search_text", {"query": "עכנאי", "limit": 30})
+    assert (every["page"], every["total"], every["more"]) == (1, len(every["hits"]), False)
+    assert every["total"] >= 2 and "note" not in every
+    pages = [service.call("search_text", {"query": "עכנאי", "limit": 1, "page": n})
+             for n in range(1, every["total"] + 1)]
+    assert [p["hits"][0]["ref"] for p in pages] == [h["ref"] for h in every["hits"]]
+    assert [p["more"] for p in pages] == [True] * (every["total"] - 1) + [False]
+    past = service.call("search_text", {"query": "עכנאי", "limit": 1, "page": every["total"] + 1})
+    assert past["not_found"] and f"of {every['total']} does not exist" in past["error"]
+    nothing = service.call("search_text", {"query": "zzzz"})
+    assert (nothing["hits"], nothing["total"], nothing["more"]) == ([], 0, False)
+
+
+def test_search_text_says_when_the_total_is_capped(service, monkeypatch):
+    monkeypatch.setattr(kw, "CANDIDATES", 1)
+    got = service.call("search_text", {"query": "עכנאי", "limit": 1})
+    assert got["total"] == 1 and not got["more"] and "1 best" in got["note"]

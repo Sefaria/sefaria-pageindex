@@ -2,6 +2,7 @@
 import json
 from dataclasses import dataclass
 
+from index import keyword as kw
 from index import links
 from search import brief as brief_mod
 from search.library import Browser, Library, NotFound, Structure
@@ -55,11 +56,15 @@ TOOLS = (
          "missing ref answers not_found with the nearest real refs.",
          {"query": _s("For example 'Berakhot 2a:3', 'ברכות ב.', 'Rashi on Genesis 1:1'")},
          ("query",), "resolve_ref", aliases=(("q", "query"), ("ref", "query"))),
-    Tool("search_text", "Keyword (BM25) search over every passage, section and card of the library. No vectors.",
+    Tool("search_text", "Keyword (BM25) search over every passage, section and card of the library. No vectors. "
+         "Hebrew words are matched with their attached prefixes and common spellings. The answer has total and more: "
+         f"ask for the next page while more is true. Only the best {kw.CANDIDATES} matches are ranked, so total stops "
+         "there.",
          {"query": _s("Words to find, Hebrew or English"), "limit": _i("At most 30", 10),
           "scope": _s("Only this scope"), "work": _s("Only this work (slug, English or Hebrew title)"),
           "category": _s("Only this category path, for example 'Talmud/Bavli'"),
-          "kind": {"type": "string", "enum": ["leaf", "node", "card"]}},
+          "kind": {"type": "string", "enum": ["leaf", "node", "card"]},
+          "page": _i("Page number; a page holds `limit` hits", 1)},
          ("query",), "search_text", aliases=(("q", "query"),)),
     Tool("route", "Find where to look. Give 3 to 6 queries in Hebrew, Aramaic and English; get up to 30 candidate "
          "scopes, each with its matching sentence. Open at most 8 of them.",
@@ -173,15 +178,22 @@ class Service:
     def route(self, queries, limit=MAX_SCOPES):
         return self.router.route(queries, limit)
 
-    def search_text(self, query, limit=10, scope="", work="", category="", kind=""):
+    def search_text(self, query, limit=10, scope="", work="", category="", kind="", page=1):
         if scope:
             self.lib.scope_card(scope)
         work = self._work(work) if work else None
-        hits = self.lib.searcher.search(query, limit=min(limit, MAX_HITS), scope=scope or None, work=work,
-                                        category=category.strip("/") or None, kind=kind or None)
+        size = min(limit, MAX_HITS)
+        hits, total = self.lib.searcher.page(query, size, page, scope=scope or None, work=work,
+                                             category=category.strip("/") or None, kind=kind or None)
+        pages = max(1, -(-total // size))
+        if page > pages:
+            raise NotFound(f"page {page} of {pages} does not exist")
         keep = ("ref", "he_ref", "scope", "title", "category", "kind", "score")
-        return {"query": query,
-                "hits": [dict({k: h[k] for k in keep}, sentence=h["snippet"]) for h in hits]}
+        out = {"query": query, "page": page, "total": total, "more": page < pages,
+               "hits": [dict({k: h[k] for k in keep}, sentence=h["snippet"]) for h in hits]}
+        if total == kw.CANDIDATES:
+            out["note"] = f"Only the {total} best matches are ranked; narrow with scope, work or category."
+        return out
 
     def list_scopes(self, category="", corpus="", work="", page=1):
         return self.browser.list(category, corpus, self._work(work) if work else "", page)
