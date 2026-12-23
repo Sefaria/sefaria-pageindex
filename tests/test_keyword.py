@@ -183,7 +183,10 @@ ROOT_WORDS = {
     "tabernacle": "מלאכת המשכן", "neighbour": "שכן טוב", "commandment": "מצוה גדולה", "bread": "אכילת מצה",
     "method": "שיטה אחת", "fool": "חרש שוטה וקטן", "saw": "משור",
     "late": "ירד למטה מן ההר. וקיים דין שמיטה כהלכתו",
+    "came": "ויבא אליו", "bed": "מטת עץ", "when": "כשיבא לביתו",
     **{f"plain{i}": "מישור רחב" for i in range(8)},
+    # a noun whose ש is its own letter is met with the article before that ש
+    **{f"art{i}": "זמן השמטה" for i in range(5)}, **{f"full{i}": "דיני השמיטה" for i in range(5)},
 }
 
 
@@ -204,13 +207,21 @@ def found(roots, query):
     return refs(search(roots, query, limit=30, kind="leaf"))
 
 
+SHEMITA_LEAVES = sorted(["article", "late", "plene", "plural"] + [f"{a}{i}" for a in ("art", "full") for i in range(5)])
+
+
 @pytest.mark.parametrize("query", ["שמטה", "שמיטה", "שמיטות"])
-def test_a_root_shin_is_not_read_as_a_prefix(roots, query):
-    assert sorted(found(roots, query)) == ["article", "late", "plene", "plural"]
+def test_a_shin_met_after_the_article_is_the_words_own_letter(roots, query):
+    assert sorted(found(roots, query)) == SHEMITA_LEAVES
 
 
-def test_a_true_prefix_shin_finds_the_word_with_its_prefixes(roots):
-    assert sorted(found(roots, "שנאמר")) == ["below", "quote"]
+def test_a_construct_form_takes_no_article_so_its_he_ending_is_tried(roots):
+    assert "bed" not in found(roots, "שמטת")
+
+
+@pytest.mark.parametrize("query,bare", [("שנאמר", "said"), ("כשיבא", "came")])
+def test_a_prefix_shin_still_finds_the_bare_word(roots, query, bare):
+    assert bare in found(roots, query)
 
 
 def test_a_root_mem_ranks_the_word_above_its_bare_stem(roots):

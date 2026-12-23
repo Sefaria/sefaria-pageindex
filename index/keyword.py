@@ -33,6 +33,7 @@ WRITER_HEAP = 384 * 1024 * 1024
 WRITER_THREADS = 2
 COMMIT_EVERY = 400_000
 TYPED_BOOST, SAME_BOOST, VARIANT_BOOST, STEM_BOOST = 2.0, 1.2, 0.8, 0.05   # for _whole_forms
+ARTICLE_SHARE, ARTICLE_MIN = 0.01, 5                                         # for _shin_is_root
 CANDIDATES = 300
 COMMON_SHARE = 0.06                  # a word in more than this share of documents counts only inside phrases
 
@@ -527,6 +528,16 @@ class Searcher:
     def _idf(self, df: int) -> float:
         return math.log1p((self.searcher.num_docs - df + 0.5) / (df + 0.5))
 
+    def _shin_is_root(self, word: str) -> bool:
+        """Whether the ש the stemmer cut is the word's own letter, as the corpus writes it.
+
+        A noun takes the article before its root (השמטה); a prefix ש never follows one (not השנאמר). Construct and
+        plural forms rarely take it, so the ה ending of a ת or ות word is tried too."""
+        rest = word[word.index("ש"):]
+        forms = [rest] + [rest[:-len(end)] + "ה" for end in ("ת", "ות") if rest.endswith(end)]
+        df = self.searcher.doc_freq
+        return any(df("he", "ה" + f) >= max(ARTICLE_MIN, ARTICLE_SHARE * df("he", f)) for f in forms)
+
     def _whole_forms(self, he: list) -> dict:
         """{query word: {indexed form: boost}} for the words whose stem may have lost a root letter.
 
@@ -534,7 +545,8 @@ class Searcher:
         ratio: another spelling never weighs more than the typed one only because it is rare."""
         out = {}
         for word in he:
-            if not nz.root_letters_cut(word):
+            cut = nz.root_letters_cut(word)
+            if not cut or ("ש" in cut and not self._shin_is_root(word)):
                 continue
             same, variants = nz.query_forms(word)
             typed = self._idf(self.searcher.doc_freq("he", word))
