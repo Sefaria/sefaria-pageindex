@@ -20,7 +20,8 @@ import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-DEFAULT_FROM = os.environ.get("SPI_RELEASE_URL") or "https://github.com/Sefaria/sefaria-pageindex/releases/latest/download"
+RELEASE = "v0.2.0"       # the release that release.sha256 describes: the two change together
+DEFAULT_FROM = os.environ.get("SPI_RELEASE_URL") or "https://github.com/Sefaria/sefaria-pageindex/releases/download/" + RELEASE
 
 
 def sums() -> dict:
