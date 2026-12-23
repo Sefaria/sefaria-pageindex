@@ -14,6 +14,10 @@ from functools import lru_cache
 import tantivy
 
 PREFIXES = "והבכלמשד"
+ROOT_PREFIXES = "שמ"                # stripped as prefixes, yet often the first letter of a root: שמטה, משכן
+ARTICLES = "והבכל"
+ATTACHED = ("", "ו", "ה", "ב", "כ", "ל", "מ", "ש", "ד", "וה", "וב", "וכ", "ול", "ומ", "וש", "שב", "שה", "של", "שמ",
+            "מה", "מש", "כש", "וכש", "דה", "וד", "ושה")
 MIN_LETTERS = 3
 NORMALISER_VERSION = "1"
 
@@ -97,3 +101,29 @@ def spelling_variants(word_stem: str, limit: int = 12) -> list:
             out.insert(0, word_stem[:-1] + ("מ" if word_stem[-1] == "נ" else "נ"))
     seen = dict.fromkeys(v for v in out if v != word_stem)
     return list(seen)[:limit]
+
+
+def root_letters_cut(word: str) -> str:
+    """The letters of ROOT_PREFIXES that `stem` took off `word`, so that it may have cut into the root."""
+    cut = word[:len(word) - len(stem(word))]
+    return "".join(c for c in ROOT_PREFIXES if c in cut)
+
+
+def query_forms(word: str) -> tuple:
+    """(same, variants): the written forms of a query word that are matched whole, without stemming.
+
+    `same` is the word without its article, with the ה, ת and ות endings; `variants` are the plene and defective
+    spellings of those. Both carry every usual attached prefix. A spelling shorter than 4 letters is left out:
+    dropping a ו or י there makes another word (מצוה and מצה, שיטה and שטה)."""
+    base = word
+    while len(base) > MIN_LETTERS + 1 and base[0] in ARTICLES:
+        base = base[1:]
+    bases = [base]
+    if base.endswith("ה") and len(base) > MIN_LETTERS:
+        bases += [base[:-1] + "ת", base[:-1] + "ות"]
+    elif base.endswith("ות") and len(base) > MIN_LETTERS + 1:
+        bases += [base[:-2] + "ה", base[:-2] + "ת"]
+    spelled = [v for b in bases for v in spelling_variants(b, 24) if len(v) > MIN_LETTERS]
+    same = dict.fromkeys([word] + [a + b for b in bases for a in ATTACHED])
+    variants = dict.fromkeys(a + v for v in spelled for a in ATTACHED)
+    return list(same), [v for v in variants if v not in same]

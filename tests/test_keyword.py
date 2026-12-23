@@ -175,3 +175,62 @@ def test_interrupted_build_resumes_without_duplicates(library, monkeypatch, tmp_
     assert said[0].startswith("resume: 1 works")
     res = kw.parity(data, tmp_path)
     assert (res["missing"], res["mismatches"]) == (0, 0)
+
+
+ROOT_WORDS = {
+    "plene": "דין שמיטה בשנה השביעית", "article": "מצות השמטה נוהגת בארץ", "plural": "ושמטות ויובלות",
+    "below": "שנאמר למטה המטה מטה", "quote": "ושנאמר בתורה", "said": "כך נאמר בתורה",
+    "tabernacle": "מלאכת המשכן", "neighbour": "שכן טוב", "commandment": "מצוה גדולה", "bread": "אכילת מצה",
+    "method": "שיטה אחת", "fool": "חרש שוטה וקטן", "saw": "משור",
+    "late": "ירד למטה מן ההר. וקיים דין שמיטה כהלכתו",
+    **{f"plain{i}": "מישור רחב" for i in range(8)},
+}
+
+
+@pytest.fixture(scope="module")
+def roots(tmp_path_factory):
+    base = tmp_path_factory.mktemp("roots")
+    data, build = base / "data", base / "build"
+    root = data / "scopes"
+    root.mkdir(parents=True)
+    leaves = [leaf(name, he, "") for name, he in ROOT_WORDS.items()]
+    write_work(root, "Roots", "roots",
+               [write_scope(root, "roots", "default", ("Roots", "", None, leaves, {}))])
+    kw.build(data, build, workers=0, report=lambda m: None)
+    return data, build
+
+
+def found(roots, query):
+    return refs(search(roots, query, limit=30, kind="leaf"))
+
+
+@pytest.mark.parametrize("query", ["שמטה", "שמיטה", "שמיטות"])
+def test_a_root_shin_is_not_read_as_a_prefix(roots, query):
+    assert sorted(found(roots, query)) == ["article", "late", "plene", "plural"]
+
+
+def test_a_true_prefix_shin_finds_the_word_with_its_prefixes(roots):
+    assert sorted(found(roots, "שנאמר")) == ["below", "quote"]
+
+
+def test_a_root_mem_ranks_the_word_above_its_bare_stem(roots):
+    assert found(roots, "משכן") == ["tabernacle", "neighbour"]
+
+
+@pytest.mark.parametrize("query,other", [("מצוה", "bread"), ("שיטה", "fool")])
+def test_vav_and_yod_are_not_dropped_into_another_word(roots, query, other):
+    assert other not in found(roots, query)
+
+
+def test_the_word_as_typed_ranks_above_a_rarer_spelling(roots):
+    got = found(roots, "מישור")
+    assert got.index("saw") == len(got) - 1 and len(got) == 9
+
+
+def test_the_snippet_is_the_sentence_holding_the_word(roots):
+    hits = {h["ref"]: h["snippet"] for h in search(roots, "שמטה", limit=30)}
+    assert "שמיטה" in hits["late"] and "למטה" not in hits["late"]
+
+
+def test_a_word_the_corpus_never_holds_still_matches_by_its_stem(roots):
+    assert "tabernacle" in found(roots, "שמשכן")
