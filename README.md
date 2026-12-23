@@ -91,6 +91,8 @@ uv run spi mcp                           # the same tools as an MCP server (stdi
 
 ## Ask a question
 
+To set this up with Claude's help, as a plugin or an MCP server, see [Connect PageIndex to Claude](docs/connect-to-claude.md).
+
 In Claude Code, from the clone:
 
 ```
