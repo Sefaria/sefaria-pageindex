@@ -105,6 +105,14 @@ Stop when the question is answered from text that was read, or when further sear
 
 ## 6. The answer
 
+**From findings to answer.** Before you write, put every finding the readers returned under the part of the question
+it answers, and use it; leave one out only when it does not bear on the question, and do not mention that you did.
+When several places make one point, make the point once, quote the strongest and name every other one beside it with
+its link. The person asking uses your answer as the full record and will not read the reports, so a place you leave
+out is lost to them. Let the answer be as long as its findings need; when it has several parts, open with a short
+summary of what they come to. No conclusion is wider than the passages under it, and every example shows the claim it
+stands under.
+
 Write the answer in the question's language: what was asked, and nothing about how the search was done. No tool
 names, no `not_found`, no "I read", "I checked" or "the reader reported": for something not established, say what the
 sources at hand do not settle, not what you did. The one exception is a work that was not read whole: say which
