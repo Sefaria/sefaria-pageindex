@@ -25,7 +25,8 @@ class Node:
     ref: str
     first_line: int
     last_line: int
-    size: int = 0
+    size: int = 0          # estimated tokens of its text and headings, as get_content returns them
+    heads: int = 0         # of the headings alone
     kids: list = field(default_factory=list)
 
     def leaf(self, end: int = 0) -> "Node":
@@ -43,8 +44,12 @@ def _trees(lib, scope: str) -> list:
         row = rows.rows[i]
         out = Node(scope, row["ref"], row["line_start"], row["line_end"])
         out.kids = [node(k) for k in rows.children[i]]
-        own_end = out.kids[0].first_line - 1 if out.kids else out.last_line
-        out.size = tokens("\n".join(lines[out.first_line - 1:own_end])) + sum(k.size for k in out.kids)
+        # the passages as the cards count them (the sidecar), plus the headings, which the cards leave out
+        own = lines[out.first_line - 1:out.kids[0].first_line - 1 if out.kids else out.last_line]
+        out.heads = tokens("\n".join(x for x in own if x.startswith("#"))) + sum(k.heads for k in out.kids)
+        text = row["tok_est"] or tokens("\n".join(x for x in lines[out.first_line - 1:out.last_line]
+                                                  if not x.startswith("#")))
+        out.size = text + out.heads
         return out
 
     return [node(i) for i, parent in enumerate(rows.parent) if parent is None]
@@ -100,7 +105,9 @@ def _groups(units: list) -> list:
             groups = _even(units, n)
             if max(sum(u.size for u in g) for g in groups) <= CAP:
                 return groups
-    return _even(units, MAX_READERS)          # a single passage over the cap
+    # a single passage over the cap goes alone, and the others stay under it when eight readers allow
+    groups = _pack(units, CAP)
+    return groups if len(groups) <= MAX_READERS else _even(units, MAX_READERS)
 
 
 def _cover(node: Node, chosen: set) -> list:
@@ -124,7 +131,7 @@ def _candidates(first: Node, last: Node):
 
 def _parts(lib, refs, ref: str, first: Node, last: Node):
     """The parts get_content answers for `ref`, or None when it does not read exactly `first` to `last`."""
-    answer = refs.resolve(ref)
+    answer = refs.resolve(ref, near=False)
     if answer.get("not_found") or answer["type"] == "work":
         return None
     try:
@@ -191,16 +198,20 @@ class Planner:
     @staticmethod
     def _too_large(out: dict, size: int, limit: int) -> dict:
         return dict(out, tokens=size, whole=False,
-                    note=f"Too large to read whole (over {limit} tokens): search it in the ordinary way, and say "
-                         "in the answer which parts of the work were not covered.")
+                    note=f"Too large to read whole (at most {MAX_READERS} ranges of {CAP} tokens, {limit} together): "
+                         "search it in the ordinary way, and say in the answer which parts of the work were not "
+                         "covered.")
 
     def _plan(self, out: dict, scopes: list, limit: int) -> dict:
         roots = [r for s in scopes for r in _trees(self.lib, s)]
-        size = sum(r.size for r in roots)          # with the headings, which the card's count leaves out
+        size = sum(r.size for r in roots)
         if size > limit or not roots:
             return self._too_large(out, size, limit)
         readers, missing = [], []
-        for group in _groups([u for r in roots for u in _units(r)]):
+        groups = _groups([u for r in roots for u in _units(r)])
+        if max(sum(u.size for u in g) for g in groups) > CAP * 11 // 10:          # long passages: no even division
+            return self._too_large(out, size, limit)
+        for group in groups:
             chosen = set(group)
             refs, lost = _write(self.lib, self.refs, [n for r in roots for n in _cover(r, chosen)])
             missing += lost

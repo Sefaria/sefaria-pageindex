@@ -472,14 +472,16 @@ class Refs:
         a = dict(a, kind="node")
         return a, b
 
-    def resolve(self, q: str) -> dict:
-        q = " ".join((q or "").replace("_", " ").split())[:300]
-        found = self._exists(q) if q else None
+    def resolve(self, q: str, near: bool = True) -> dict:
+        """`near` False leaves the nearest refs out of a not_found answer: looking for them is slow."""
+        q = " ".join((q or "").replace("_", " ").split())
+        found = self._exists(q) if q else None          # before the cut: some real refs are very long
         if found:
             return self._answer(found)
+        q = q[:300]
         inner = re.search(r"\(([^()]*\d[^()]*[-–][^()]+)\)$", q)          # "Aliyah 1 (Genesis 6:9-6:22)"
         if inner:
-            answer = self.resolve(inner.group(1))
+            answer = self.resolve(inner.group(1), near)
             if not answer.get("not_found"):
                 return answer
         missing = None
@@ -501,6 +503,8 @@ class Refs:
             if missing:
                 break
         out = {"not_found": True, "query": q}
+        if not near:
+            return out
         if missing:
             out["tried"] = missing[0]
             out["nearest"] = self.nearest(*missing)

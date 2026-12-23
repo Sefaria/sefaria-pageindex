@@ -81,7 +81,7 @@ class Rows:
     """One scope's sidecar: rows in document order, the row of a ref, and each row's parent and children."""
 
     def __init__(self, path: Path):
-        keep = ("ref", "he_ref", "level", "line_start", "line_end", "leaf")
+        keep = ("ref", "he_ref", "level", "line_start", "line_end", "leaf", "tok_est")
         self.rows, self.by_ref, self.parent, self.children = [], {}, [], []
         stack = []
         with open(path, encoding="utf-8") as f:

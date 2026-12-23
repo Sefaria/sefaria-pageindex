@@ -42,6 +42,9 @@ def service(tmp_path_factory):
             "split--one": ("Split, One", [chapter("Split, One", n) for n in (1, 2)]),
             "split--two": ("Split, Two", [chapter("Split, Two", n) for n in (1, 2)])}),
     }
+    long_name = "Deep, " + "A Case Study of a Very Long Section Title; " * 8 + "End"          # over 300 characters
+    books["deep"] = ("Deep", "עמוק", {"deep": [(long_name, "עמוק א", [(f"{long_name} {i}", f"עמוק {i}", body(f"deep-{i}"))
+                                                                   for i in (1, 2)])]})
     cards = []
     for slug, (title, he, parts) in books.items():
         total, rows = 0, []
@@ -105,7 +108,7 @@ def work_lines(service, slug) -> list:
     return out
 
 
-@pytest.mark.parametrize("slug", ["long-book", "small-book", "gated", "split"])
+@pytest.mark.parametrize("slug", ["long-book", "small-book", "gated", "split", "deep"])
 @pytest.mark.parametrize("limit", [700, 1500, 100_000])
 def test_the_ranges_hold_every_passage_once_in_order(service, cap, slug, limit):
     cap(limit)
@@ -152,3 +155,21 @@ def test_the_limit_counts_what_the_readers_would_get_headings_too(service, cap, 
     monkeypatch.setitem(service.lib.cards.works["long-book"], "tokens", 10)          # the card counts no heading
     out = service.call("reading_plan", {"work": "long-book"})
     assert out["whole"] is False and out["tokens"] > 101 * plan.MAX_READERS
+
+
+def test_a_ref_longer_than_a_typed_query_is_still_read(service):
+    ref = service.lib.rows("deep").rows[-1]["ref"]
+    assert len(ref) > 300 and "deep-2" in service.call("get_content", {"ref": ref})["text"]
+
+
+def test_one_passage_over_the_cap_does_not_stretch_the_other_readers(cap):
+    cap(100)
+    units = [plan.Node("s", f"Book {i}", i, i, size) for i, size in enumerate([150, 60, 60, 60, 60, 60], 1)]
+    groups = plan._groups(units)
+    assert [sum(u.size for u in g) for g in groups] == [150, 60, 60, 60, 60, 60]
+
+
+def test_a_work_that_does_not_divide_into_readers_is_not_planned(service, cap):
+    cap(20)          # the whole work fits eight readers, one of its passages does not fit one
+    out = service.call("reading_plan", {"work": "small-book"})
+    assert out["tokens"] <= 20 * plan.MAX_READERS and out["whole"] is False and "readers" not in out
