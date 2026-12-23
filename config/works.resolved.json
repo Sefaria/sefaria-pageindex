@@ -103195,8 +103195,10 @@
 "lang": "de"
 },
 "english": {
-"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/merged.json",
-"source": "merged"
+"path": "json/Tanakh/Acharonim on Tanakh/Rav Hirsch on Torah/English/The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989.json",
+"source": "pinned",
+"versionTitle": "The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989",
+"lang": "en"
 }
 },
 {

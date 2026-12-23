@@ -80,7 +80,10 @@
   },
   "Rav Hirsch on Torah": {
    "main": "English/Der Pentateuch. Übersetzt und erläutert von Samson Raphael Hirsch, 1903 [de].json",
-   "lang": "de"
+   "lang": "de",
+   "second": "English/The Pentateuch, rendered into English by Isaac Levy. Gateshead; Judaica Press, 1989.json",
+   "second_lang": "en",
+   "why": "Merged also holds the German text, where the English one has a gap."
   },
   "What is the Talmud": {
    "main": "English/Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de].json",

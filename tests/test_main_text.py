@@ -103,16 +103,73 @@ def test_fills_join_the_source_hash_one_by_one():
 def test_an_english_main_text_is_not_repeated():
     work = new_work()
     work["hebrew"]["path"] = PRE + "English/Book.json"
-    assert mt.once(work) and not mt.once(work)
+    cfg = {"works": {"Test Work": {"english": {"path": "x", "sha256": "y"}}}}
+    assert mt.once(work, cfg) and not mt.once(work, cfg)
+    assert cfg["works"]["Test Work"] == {}
     assert work["english"] == {"path": None, "source": "none"} and work["hebrew"]["lang"] == "en"
-    assert not mt.once(new_work())
+    assert not mt.once(new_work(), cfg)
 
 
-def test_each_text_is_rated_by_its_own_script():
+def test_each_text_is_rated_by_its_language():
     r = sp.ratios()
-    assert sp.est_text_tokens("plain English", "") == pytest.approx(13 / r["en"])
-    assert sp.est_text_tokens("", "עברית") == pytest.approx(5 / r["he_unvoc"])
     assert sp.est_text_tokens("עברית", "word") == pytest.approx(5 / r["he_unvoc"] + 4 / r["en"])
+    assert sp.est_text_tokens("", quoting := "quotes עִבְרִית") == pytest.approx(len(quoting) / r["en"])
+    assert sp.est_text_tokens("quotes עב", "עברית", ("de", "he")) == pytest.approx(9 / r["en"] + 5 / r["he_unvoc"])
+
+
+def test_a_changed_language_makes_the_work_stale(export, tmp_path):
+    put, build = export
+    put(PRE + "Hebrew/old.json", [["one"]], "old")
+    work = new_work()
+    work["english"] = {"path": None, "source": "none"}
+    build(work, {"works": {}, "files": {}})
+    args = (tmp_path / "out", tmp_path / "snap", {"files": {}})
+    assert gen.is_current(work, *args)
+    work["hebrew"]["lang"] = "en"
+    assert not gen.is_current(work, *args)
+
+
+def test_a_merged_second_text_that_holds_the_main_version_is_found(export):
+    put, _ = export
+    work = new_work()
+    work["hebrew"].update(path=PRE + "English/G.json", versionTitle="German [de]", lang="de")
+    assert mt.offline_findings(work, {"works": {}}) == [("not checked", PRE + "English/merged.json")]
+    put(PRE + "English/merged.json", [["x"]], versions=[["Levy", ""], ["German [de]", ""]])
+    assert mt.offline_findings(work, {"works": {}}) == [("twice", PRE + "English/merged.json")]
+    put(PRE + "English/merged.json", [["x"]], versions=[["Levy", ""]])
+    assert mt.offline_findings(work, {"works": {}}) == []
+
+
+def test_machine_text_inside_a_merged_fill_is_found_and_a_missing_one_is_not_passed(export):
+    put, _ = export
+    rel = PRE + "Hebrew/merged.json"
+    cfg = {"works": {"Test Work": {"hebrew": {"path": rel, "sha256": "y"}}}}
+    assert mt.offline_findings(new_work(), cfg) == [("not checked", rel)]
+    put(rel, [["x"]], versions=[["AI Translation", "g"]])
+    assert [k for k, _ in mt.offline_findings(new_work(), cfg)] == ["machine"]
+
+
+@pytest.mark.parametrize("refs, shown, finding", [
+    ([], None, "not checked"), (["r"], None, "not checked"), (["r"], {}, "not checked"),
+    (["r"], {"versions": [version("B")]}, "other first"), (["r"], {"versions": [version("old")]}, "")])
+def test_a_tie_that_could_not_be_looked_up_does_not_pass(monkeypatch, refs, shown, finding):
+    monkeypatch.setattr(mt, "sample_refs", lambda title: refs)
+    monkeypatch.setattr(mt, "ask", lambda p: [version("old"), version("B")] if p.startswith("texts/versions/") else shown)
+    assert [k for k, _ in mt.online_findings(new_work())] == ([finding] if finding else [])
+
+
+def test_expectations_keep_an_unmeasured_work_of_another_language(monkeypatch, tmp_path):
+    from scripts import gaps
+    work = new_work()
+    work["hebrew"]["lang"] = "en"
+    (tmp_path / "gaps.json").write_text(json.dumps({"works": {"Test Work": {"hebrew": {"expect": 7}}}}))
+    (tmp_path / "last_export.txt").write_text("e")
+    (tmp_path / "report.jsonl").write_text("")
+    monkeypatch.setattr(gaps.sel, "CONFIG", tmp_path)
+    monkeypatch.setattr(gaps, "CACHE", tmp_path)
+    monkeypatch.setattr(gaps, "read_measure", lambda: [])
+    monkeypatch.setattr(gaps, "works_resolved", lambda: [work])
+    assert gaps.expectations(tmp_path / "report.jsonl")["works"] == {"Test Work": {"hebrew": {"expect": 7}}}
 
 
 @pytest.mark.parametrize("name, machine", [
@@ -155,7 +212,7 @@ def test_check_reports_new_findings_and_accepts_the_listed(monkeypatch, tmp_path
     out = capsys.readouterr().out
     assert "gone: Two" in out and "gone: One" not in out and "findings: 1 accepted: 1" in out
     monkeypatch.setattr(mt, "ask", lambda path: None)
-    assert mt.check() == 1 and "without an answer: 2" in capsys.readouterr().out
+    assert mt.check() == 1 and "findings: 2 accepted: 0" in capsys.readouterr().out
 
 
 def test_the_lists_in_the_repository_agree():

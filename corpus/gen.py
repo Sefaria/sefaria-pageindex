@@ -254,7 +254,7 @@ def load_inputs(work, snapshot=DEFAULT_DEST, manifest=None) -> Inputs:
     he_version = {"<merged>": "merged", "<none>": None}.get(hv, hv)
     if "hebrew" in fills and he_version is None:
         he_version = "merged"
-    en_version = "merged" if paths["english"] or "english" in fills else None
+    en_version = work["english"].get("versionTitle", "merged") if paths["english"] or "english" in fills else None
     return Inputs(work, schema, text["hebrew"], text["english"], shas, he_version, en_version, fills)
 
 
@@ -423,6 +423,10 @@ def build_tree(inp: Inputs) -> tuple:
     root = Node(ref=title, he_ref=he_title, kind="root", slug_part=sp.slugify(title))
     commentary = inp.schema.get("dependence") == "Commentary"
     add_schema_node(root, inp.schema["schema"], inp.he, inp.en, title, he_title, commentary, warnings, is_root=True)
+    lang = languages(inp.work)
+    if lang:
+        for node, _ in sp.walk(root):
+            node.langs = (lang["main_lang"], lang["other_lang"] or "en")
     sp.finalize_tree(root)
     return root, warnings
 
@@ -646,6 +650,8 @@ def is_current(work, out_dir=DEFAULT_OUT, snapshot=DEFAULT_DEST, manifest=None) 
                       fills_cfg["works"].get(work["title"], {}))
     rec = read_scopes_json(out_dir, work_slug(work["title"]))
     if not rec or rec.get("gen_version") != GEN_VERSION or rec.get("source_sha256") != sha:
+        return False
+    if any(rec.get(k) != languages(work).get(k) for k in ("main_lang", "other_lang")):
         return False
     newest = max((input_file(snapshot, p).stat().st_mtime for p in paths.values()
                   if p and input_file(snapshot, p).exists()), default=0)

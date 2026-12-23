@@ -47,8 +47,8 @@ the text: the original first (Hebrew or Aramaic in nearly every book), then a tr
   added, and were not measured again on these archives.
 - **Which version is the main text:** the original, in the version Sefaria shows first among its primary ones, never a
   machine translation. [config/main-text.json](config/main-text.json) lists the corrections and the accepted
-  exceptions with their reasons. `python scripts/main_text.py check` compares every work with sefaria.org; run it
-  before a library release. A few second texts (translations) in Sefaria's export are machine-made.
+  exceptions with their reasons. `python scripts/main_text.py check` compares every work that has one chosen
+  version with sefaria.org; run it before a library release. A few second texts (translations) in Sefaria's export are machine-made.
 - **Known weak spot: topic questions in Hebrew.** A question that describes a subject in other words than the
   text's often does not reach the passage.
 

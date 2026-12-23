@@ -1,25 +1,31 @@
 """The main text of every work: apply the corrections of config/main-text.json, and check the choice against Sefaria.
 
   python scripts/main_text.py apply     download the files the corrections name; write them into the work lists and fills
-  python scripts/main_text.py check     every work against Sefaria's versions (public API, about 4 minutes); exit 1 when
-                                        a work has a finding that config/main-text.json does not accept. Run it before
-                                        every library release.
+  python scripts/main_text.py check     every pinned work against Sefaria's versions (public API, about 6 minutes);
+                                        exit 1 when a work has a finding that config/main-text.json does not accept,
+                                        or could not be checked. Run it before every library release. It needs the
+                                        export files (snapshot and merged cache) and the generated library.
   python scripts/main_text.py check --offline     only the checks that need no network
+A work read from Sefaria's merged text has no version of its own to compare; such works are counted, not compared.
 
 Findings of check:
   machine     the main text, or a file that fills it, is a machine translation
-  twice       main and second text are the same file or language, so every passage would be printed twice
+  twice       main and second text are the same file or language, or the second is merged and holds the main version,
+              so passages would be printed twice
   not primary / lower priority      Sefaria has a primary version with a higher priority, or ours is not primary
   other first      several primary versions share the first place, ours is one, and Sefaria shows another
+  not checked      a file or an answer the check needs is missing
   gone        Sefaria has no version of that name (and none that differs only in "Sefaria", case or punctuation)
 """
 import argparse
 import collections
 import hashlib
+import http.client
 import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -91,8 +97,10 @@ def correct(work: dict, rule: dict, fills: dict) -> None:
     fills["files"][rel] = sha
     if "second" in rule:
         second = prefix + rule["second"]
-        fills["files"][second] = get_file(second)[1]
-        work["english"] = {"path": second, "source": "merged", "lang": rule["second_lang"]}
+        data2, fills["files"][second] = get_file(second)
+        named2 = {} if rule["second"].endswith("/merged.json") else {"versionTitle": data2["versionTitle"]}
+        work["english"] = {"path": second, "source": "pinned" if named2 else "merged", **named2,
+                           "lang": rule["second_lang"]}
     named = rule.get("fills")
     if named is None:
         rels = [f"{prefix}{'English' if lang == 'en' else 'Hebrew'}/merged.json"] if lang in (None, "en") else []
@@ -109,7 +117,7 @@ def correct(work: dict, rule: dict, fills: dict) -> None:
         fills["works"][work["title"]] = entry
 
 
-def once(work: dict) -> bool:
+def once(work: dict, fills: dict) -> bool:
     """A main text that comes from the English folder is not repeated as its own translation. True when changed."""
     main, second = work["hebrew"], work["english"]
     if not main["path"] or "/English/" not in main["path"] or main.get("lang"):
@@ -117,6 +125,7 @@ def once(work: dict) -> bool:
     main["lang"] = "en"
     if second["path"]:
         work["english"] = {"path": None, "source": "none"}
+    fills["works"].get(work["title"], {}).pop("english", None)
     return True
 
 
@@ -129,7 +138,7 @@ def apply() -> int:
         raise SystemExit(f"not in the work list: {unknown}")
     for title, rule in rules.items():
         correct(by[title], rule, fills)
-    single = [w["title"] for w in doc["works"] if once(w)]
+    single = [w["title"] for w in doc["works"] if once(w, fills)]
     write(sel.CONFIG / "works.resolved.json", doc)
     write(fl.FILLS_PATH, fills, sort_keys=True)
     for name in ("all", "core", "stress"):
@@ -143,13 +152,17 @@ def apply() -> int:
 # ---------------------------------------------------------------- check
 
 def ask(path: str):
-    """The API's answer, or None after three failures."""
+    """The API's answer, {} when it knows no such text, or None after three failures."""
     for attempt in range(3):
         try:
             req = urllib.request.Request(API + path, headers={"User-Agent": "sefaria-pageindex version check"})
             with urllib.request.urlopen(req, timeout=20) as r:
                 return json.load(r)
-        except (OSError, ValueError):
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return {}
+            time.sleep(1.5 * (attempt + 1))
+        except (OSError, ValueError, http.client.HTTPException):
             time.sleep(1.5 * (attempt + 1))
     return None
 
@@ -165,20 +178,33 @@ def same_name(a: str, b: str) -> bool:
     return norm(a) == norm(b)
 
 
+def merged_versions(rel):
+    """[[version title, source], ...] of a merged file; [] for any other file, None when it is not on this machine."""
+    if not rel or not rel.endswith("/merged.json"):
+        return []
+    path = gen.input_file(DEFAULT_DEST, rel)
+    return (read(path).get("versions") or []) if path.exists() else None
+
+
 def offline_findings(work: dict, fills: dict) -> list:
     out = []
     main, second = work["hebrew"], work["english"]
     pins = fills["works"].get(work["title"], {}).get("hebrew")
     names = [main["versionTitle"]] + [p.get("version", "") for p in (fl.pins(pins) if pins else [])]
     for rel in [main["path"]] + [p["path"] for p in (fl.pins(pins) if pins else [])]:
-        if rel and rel.endswith("merged.json") and gen.input_file(DEFAULT_DEST, rel).exists():
-            names += [" ".join(map(str, v)) for v in read(gen.input_file(DEFAULT_DEST, rel)).get("versions") or []]
+        held = merged_versions(rel)
+        if held is None:
+            out.append(("not checked", rel))
+        names += [" ".join(map(str, v)) for v in held or []]
     hit = next((n for n in names if n and MACHINE.search(n)), None)
     if hit:
         out.append(("machine", hit[:120]))
     if main["path"] and second["path"]:
         langs = [main.get("lang") or ("en" if "/English/" in main["path"] else "he"), second.get("lang", "en")]
-        if main["path"] == second["path"] or langs[0] == langs[1]:
+        held = merged_versions(second["path"]) if main.get("lang") else []
+        if held is None:
+            out.append(("not checked", second["path"]))
+        elif main["path"] == second["path"] or langs[0] == langs[1] or main["versionTitle"] in [v[0] for v in held]:
             out.append(("twice", second["path"]))
     return out
 
@@ -204,11 +230,13 @@ def judge(ours: str, versions: list) -> tuple:
 
 
 def first_shown(refs: list) -> list:
-    """The version titles Sefaria's API gives first at these passages."""
+    """The version titles Sefaria's API gives first at these passages; None when a passage got no answer."""
     out = []
     for ref in refs:
         got = ask(f"v3/texts/{quoted(ref)}?version=primary")
-        if got and got.get("versions"):
+        if got is None:
+            return None
+        if got.get("versions"):
             out.append(got["versions"][0]["versionTitle"])
     return out
 
@@ -231,14 +259,18 @@ def online_findings(work: dict) -> list:
         return []
     versions = ask("texts/versions/" + quoted(work["title"]))
     if not isinstance(versions, list):
-        return [("no answer", "")]
+        return [("not checked", "no answer from Sefaria")]
     ours = work["hebrew"]["versionTitle"]
     kind, detail, tied = judge(ours, versions)
     if kind:
         return [(kind, detail)]
     if tied:
-        shown = first_shown(sample_refs(work["title"]))
-        if shown and not any(same_name(s, ours) for s in shown):
+        refs = sample_refs(work["title"])
+        shown = first_shown(refs)
+        if not shown:
+            why = "the library is not on this machine" if not refs else "no answer from Sefaria for its passages"
+            return [("not checked", why)]
+        if not any(same_name(s, ours) for s in shown):
             return [("other first", collections.Counter(shown).most_common(1)[0][0])]
     return []
 
@@ -256,13 +288,13 @@ def check(offline=False, report=None, workers=12) -> int:
                 for w, found in zip(works, pool.map(one, works)) for k, d in found]
     if report:
         write(report, rows)
-    unanswered = sum(r["finding"] == "no answer" for r in rows)
-    new = [r for r in rows if not r["accepted"] and r["finding"] != "no answer"]
+    new = [r for r in rows if not r["accepted"]]
+    merged = sum(w["hebrew"]["source"] == "merged-fallback" for w in works)
     for r in new:
         print(f"{r['finding']}: {r['title']} | ours: {r['ours'][:70]} | Sefaria: {r['detail'][:120]}")
     print(f"main text: works {len(works)} findings: {len(new)} accepted: "
-          f"{sum(bool(r['accepted']) for r in rows)} without an answer: {unanswered}")
-    return 1 if new or unanswered else 0
+          f"{sum(bool(r['accepted']) for r in rows)} read from merged, not compared: {merged}")
+    return 1 if new else 0
 
 
 def main(argv=None) -> int:

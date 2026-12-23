@@ -37,7 +37,6 @@ WRAPPER_COST = 20 + SUMMARY_RESERVE   # outline line of a range root + its own r
 MAX_SLUG = 200
 
 NIKKUD = re.compile("[֑-ׇ]")
-HEBREW = re.compile("[א-ת]")
 
 _ratios = None
 _enc = None
@@ -71,12 +70,12 @@ def count_tokens(text: str) -> int:
     return len(encoder().encode_ordinary(text))
 
 
-def est_text_tokens(he: str, en: str) -> float:
-    """Estimated tokens of one leaf's main text + second text (see module docstring). Each is rated by its own
-    script: the main text of a book written in English is English, and its second text may be a Hebrew translation."""
+def est_text_tokens(he: str, en: str, langs=("he", "en")) -> float:
+    """Estimated tokens of one leaf's main text + second text (see module docstring), each at the rate of its own
+    language: `langs` differs from (Hebrew, English) for a book written in another language."""
     r = ratios()
-    return sum(len(t) / r["he_voc" if NIKKUD.search(t) else "he_unvoc" if HEBREW.search(t) else "en"]
-               for t in (he, en) if t)
+    return sum(len(t) / r["en" if lang != "he" else "he_voc" if NIKKUD.search(t) else "he_unvoc"]
+               for t, lang in zip((he, en), langs) if t)
 
 
 def slugify(text: str) -> str:
@@ -117,6 +116,7 @@ class Node:
     anchor: bool = False
     he_fill: str = ""          # the version this leaf's text was filled from, when it is not the chosen version
     en_fill: str = ""
+    langs: tuple = ("he", "en")    # languages of the main text and of the second text
     # filled by finalize()
     he_chars: int = 0
     en_chars: int = 0
@@ -143,7 +143,7 @@ def finalize_tree(root: Node) -> Node:
         if not node.kids:
             if node.leaf:
                 node.he_chars, node.en_chars = len(node.he), len(node.en)
-                node.tok = est_text_tokens(node.he, node.en)
+                node.tok = est_text_tokens(node.he, node.en, node.langs)
             node.n, node.depth, node.resv = 1, 1, 0
         else:
             node.he_chars = sum(k.he_chars for k in node.kids)

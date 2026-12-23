@@ -288,9 +288,14 @@ def expectations(stage_report) -> dict:
     """config/gaps.json: per work the segments the build must hold (chosen + filled), and each documented gap."""
     staged = {r["title"]: r for r in (json.loads(l) for l in Path(stage_report).read_text("utf-8").splitlines())}
     measured = {r["title"]: r for r in read_measure()}
+    path = sel.CONFIG / "gaps.json"
+    old = json.loads(path.read_text(encoding="utf-8"))["works"] if path.exists() else {}
     works = {}
     for w in works_resolved():
         t, st, m = w["title"], staged.get(w["title"]), measured.get(w["title"])
+        if m is None and st is None and w["hebrew"].get("lang"):   # not measured: what the last build held stays
+            works[t] = old.get(t, {})
+            continue
         entry = {}
         for side, _ in LANGS:
             d = m["langs"][side] if m else None
@@ -308,10 +313,6 @@ def expectations(stage_report) -> dict:
             if expect or why:
                 entry[side] = {"expect": expect, **({"documented": why} if why else {})}
         works[t] = entry
-    old = json.loads((sel.CONFIG / "gaps.json").read_text(encoding="utf-8"))["works"]
-    for w in works_resolved():           # not measured above: what the last build held stays the expectation
-        if w["hebrew"].get("lang") and w["title"] not in staged:
-            works[w["title"]] = old.get(w["title"], {})
     out = {"export": (CACHE / "last_export.txt").read_text(encoding="utf-8").strip(),
            "reasons": {"duplicate": "merged holds the passage under another index; the chosen version already has it",
                        "mismatch": "merged splits the text differently from the chosen version (string against list)",
