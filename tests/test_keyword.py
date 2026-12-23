@@ -175,3 +175,122 @@ def test_interrupted_build_resumes_without_duplicates(library, monkeypatch, tmp_
     assert said[0].startswith("resume: 1 works")
     res = kw.parity(data, tmp_path)
     assert (res["missing"], res["mismatches"]) == (0, 0)
+
+
+ROOT_WORDS = {
+    "plene": "דין שמיטה בשנה השביעית", "article": "מצות השמטה נוהגת בארץ", "plural": "ושמטות ויובלות",
+    "below": "שנאמר למטה המטה מטה", "quote": "ושנאמר בתורה", "said": "כך נאמר בתורה",
+    "tabernacle": "מלאכת המשכן", "neighbour": "שכן טוב", "commandment": "מצוה גדולה", "bread": "אכילת מצה",
+    "method": "שיטה אחת", "fool": "חרש שוטה וקטן", "saw": "משור",
+    "late": "ירד למטה מן ההר. וקיים דין שמיטה כהלכתו",
+    "came": "ויבא אליו", "bed": "מטת עץ",
+    "on_bed": "על המטה", "on_neighbour": "על שכן", "pledge": "משכון " * 8,
+    "tent": "משכן " + " ".join(["דברים", "אחרים", "רבים", "מאד"] * 10), "when": "כשיבא לביתו",
+    **{f"plain{i}": "מישור רחב" for i in range(8)},
+    # a noun whose ש is its own letter is met with the article before that ש
+    **{f"art{i}": "זמן השמטה" for i in range(5)}, **{f"full{i}": "דיני השמיטה" for i in range(5)},
+}
+
+
+@pytest.fixture(scope="module")
+def roots(tmp_path_factory):
+    base = tmp_path_factory.mktemp("roots")
+    data, build = base / "data", base / "build"
+    root = data / "scopes"
+    root.mkdir(parents=True)
+    leaves = [leaf(name, he, "") for name, he in ROOT_WORDS.items()]
+    write_work(root, "Roots", "roots",
+               [write_scope(root, "roots", "default", ("Roots", "", None, leaves, {}))])
+    kw.build(data, build, workers=0, report=lambda m: None)
+    return data, build
+
+
+def found(roots, query):
+    return refs(search(roots, query, limit=30, kind="leaf"))
+
+
+SHEMITA_LEAVES = sorted(["article", "late", "plene", "plural"] + [f"{a}{i}" for a in ("art", "full") for i in range(5)])
+
+
+@pytest.mark.parametrize("query", ["שמטה", "שמיטה", "שמיטות"])
+def test_a_shin_met_after_the_article_is_the_words_own_letter(roots, query):
+    assert sorted(found(roots, query)) == SHEMITA_LEAVES
+
+
+def test_a_construct_form_takes_no_article_so_its_he_ending_is_tried(roots):
+    assert "bed" not in found(roots, "שמטת")
+
+
+@pytest.mark.parametrize("query,bare", [("שנאמר", "said"), ("כשיבא", "came")])
+def test_a_prefix_shin_still_finds_the_bare_word(roots, query, bare):
+    assert bare in found(roots, query)
+
+
+def test_a_root_mem_ranks_the_word_above_its_bare_stem(roots):
+    got = found(roots, "משכן")
+    assert got.index("tabernacle") < got.index("neighbour")
+
+
+def test_a_page_with_only_another_spelling_never_passes_one_with_the_word(roots):
+    # the word's own forms, then another spelling, then what only the stem matches
+    assert found(roots, "משכן") == ["tabernacle", "tent", "pledge", "neighbour", "on_neighbour"]
+    as_written = {"plene", "late"} | {f"full{i}" for i in range(5)}
+    assert set(found(roots, "שמיטה")[:len(as_written)]) == as_written
+
+
+@pytest.fixture
+def common_al(monkeypatch):
+    """על is too common to count alone, as in the full library; only a phrase can then join it to its neighbour."""
+    monkeypatch.setattr(kw.Searcher, "_common", lambda self, field, value: value == "על")
+
+
+def test_a_phrase_is_not_matched_through_a_cut_shin(roots, common_al):
+    assert "on_bed" not in found(roots, "על השמטה")
+
+
+def test_a_phrase_does_not_lift_the_stem_of_a_cut_mem(roots, common_al):
+    got = found(roots, "על משכן")
+    assert got.index("on_neighbour") > got.index("tabernacle")
+
+
+def test_the_snippet_is_the_sentence_holding_the_word(roots):
+    hits = {h["ref"]: h["snippet"] for h in search(roots, "שמטה", limit=30)}
+    assert "שמיטה" in hits["late"] and "למטה" not in hits["late"]
+
+
+def test_a_word_the_corpus_never_holds_still_matches_by_its_stem(roots):
+    assert "tabernacle" in found(roots, "שמשכן")
+
+
+def test_a_word_the_corpus_does_not_hold_finds_nothing(roots):
+    searcher = kw.Searcher(roots[1])
+    assert searcher.page("שמזגזג") == ([], 0, False)
+    assert searcher.page("זגזגזג") == ([], 0, False)
+
+
+@pytest.mark.parametrize("size,number", [(0, 1), (10, 0), (-1, 1)])
+def test_a_page_and_its_size_start_at_one(roots, size, number):
+    with pytest.raises(ValueError):
+        kw.Searcher(roots[1]).page("שמטה", size, number)
+
+
+@pytest.mark.parametrize("query", ["דשמיטה", "שבשמיטה", "שהשמטה", "כשהשמטה"])
+def test_prefixes_before_a_root_shin_are_taken_off(roots, query):
+    assert sorted(found(roots, query)) == SHEMITA_LEAVES
+
+
+def test_every_own_form_is_matched_beyond_the_cap(roots, monkeypatch):
+    every = found(roots, "שמטה")
+    monkeypatch.setattr(kw, "MAX_FORMS", 1)
+    capped = found(roots, "שמטה")
+    own = {"article", "plural"} | {f"art{i}" for i in range(5)}
+    assert own <= set(capped) <= set(every)
+
+
+def test_the_forms_of_a_word_are_looked_up_once_per_searcher(roots, monkeypatch):
+    calls, real = [], kw.nz.query_forms
+    monkeypatch.setattr(kw.nz, "query_forms", lambda *a: calls.append(a[0]) or real(*a))
+    searcher = kw.Searcher(roots[1])
+    first = searcher.search("שמטה")
+    assert searcher.search("שמטה") == first and len(calls) == 1
+    assert kw.Searcher(roots[1]).search("שמטה") == first and len(calls) == 2

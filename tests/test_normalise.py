@@ -42,3 +42,27 @@ def test_spelling_variants():
     assert "תפילינ" in nz.spelling_variants("תפלינ")
     assert "תפלינ" in nz.spelling_variants("תפילינ")
     assert "ערבימ" in nz.spelling_variants("ערבינ")
+
+
+def forms(word):
+    same, variants = nz.query_forms(nz.words(word)[0])
+    return {*same}, {*variants}
+
+
+@pytest.mark.parametrize("word,letters", [("שמטה", "ש"), ("שמיטות", "שמ"), ("משכן", "מ"), ("שנאמר", "ש"),
+                                          ("בשמים", "ש"), ("משה", ""), ("בארץ", ""), ("מצה", "")])
+def test_root_letters_the_stemmer_may_have_cut(word, letters):
+    assert nz.root_letters_cut(nz.words(word)[0]) == letters
+
+
+def test_query_forms_keep_the_word_its_endings_and_attached_prefixes():
+    same, variants = forms("השמטה")
+    assert {"השמטה", "שמטה", "שמטת", "שמטות", "ושמטה", "בשמטה"} <= same
+    assert not {"מטה", "למטה", "המטה"} & (same | variants)
+    assert {"שמיטה", "השמיטה", "שמיטות"} <= variants and not same & variants
+
+
+@pytest.mark.parametrize("word,other", [("מצוה", "מצה"), ("שיטה", "שוטה"), ("שיטה", "שטה"), ("מילה", "מלה")])
+def test_query_forms_never_shorten_to_another_word(word, other):
+    same, variants = forms(word)
+    assert other not in same | variants
