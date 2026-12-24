@@ -10,7 +10,7 @@
 
     uv run python eval/grade.py answer.md --question sefer-hakanah --data DATA_DIR \
         --cost 0.53 --seconds 156 --dropped 5 --run 1 --service-commit SHA --plugin-ref REF \
-        --model-lead claude-opus-5-5 --model-librarian claude-sonnet-5-5 --model-reader claude-haiku-4-5-20251001 \
+        --model-lead claude-opus-5-6 --model-librarian claude-haiku-5-5 --model-reader claude-haiku-5-5 \
         --marks marks.json --json result.json
 
 The answer is markdown, with or without a ```` ```citations ```` block. `--data` holds `scopes/<scope>.md` (default:
@@ -48,7 +48,8 @@ The table has one row per question and point and one column per variant, with th
 case above it. There is no total score.
 
 **One model set.** Results are compared only within one set of models. The baseline set is fixed: lead
-`claude-sonnet-5-6`, librarian `claude-sonnet-5-6`, reader `claude-haiku-5-5` (the app's defaults since 2026-12-23).
+`claude-opus-5-6`, librarian `claude-haiku-5-5`, reader `claude-haiku-5-5` (since 2026-12-24; before that Sonnet 5.6 led
+and was the librarian). The maintainers hold this set's first results. `spi ask` leads with Sonnet unless `--model` says otherwise.
 A change of any of them needs a new baseline. Answers made with older sets are not the baseline.
 
 The command also refuses (exit 3) when a result records no models, when the two files hold different questions, when

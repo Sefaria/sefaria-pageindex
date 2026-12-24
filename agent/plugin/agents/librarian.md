@@ -1,7 +1,7 @@
 ---
 name: librarian
 description: Finds where to read, for /sefaria-pageindex:search. Given a slice of scopes, the question and queries, it browses the PageIndex trees and returns the refs a reader should open. It reads no text.
-model: sonnet
+model: haiku
 tools: mcp__plugin_sefaria-pageindex_search__get_structure, mcp__plugin_sefaria-pageindex_search__search_text, mcp__plugin_sefaria-pageindex_search__resolve_ref, mcp__plugin_sefaria-pageindex_search__list_scopes, mcp__plugin_sefaria-pageindex_search__get_links
 ---
 
