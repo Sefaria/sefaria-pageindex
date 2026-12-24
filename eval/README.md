@@ -49,7 +49,7 @@ case above it. There is no total score.
 
 **One model set.** Results are compared only within one set of models. The baseline set is fixed: lead
 `claude-opus-5-6`, librarian `claude-haiku-5-5`, reader `claude-haiku-5-5` (since 2026-12-24; before that Sonnet 5.6 led
-and was the librarian).
+and was the librarian). The maintainers hold this set's first results. `spi ask` leads with Sonnet unless `--model` says otherwise.
 A change of any of them needs a new baseline. Answers made with older sets are not the baseline.
 
 The command also refuses (exit 3) when a result records no models, when the two files hold different questions, when
